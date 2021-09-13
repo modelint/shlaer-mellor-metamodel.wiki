@@ -3,6 +3,7 @@
 ### [[Class Metamodel]]
 #### Class and Attributes Subsystem
 ##### Classes
++ [[Alias]]
 + [[Attribute]]
 + [[Attribute In Derivation]]
 + [[Class]]
