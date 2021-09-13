@@ -1,4 +1,4 @@
-Welcome to the shlaer-mellor-metamodel wiki!
+Welcome to the Shlaer-Mellor metamodel wiki!
 
 This is a very early phase of assembling a complete metamodel from existing sources as well as a lot of new stuff for the Process Model facet.
 
