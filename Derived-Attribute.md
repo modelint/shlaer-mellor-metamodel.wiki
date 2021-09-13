@@ -34,6 +34,9 @@ The algorithm, concatenation or other processing necessary to compute the curren
     Flying time = self->fueled by->Fuel Tank.Quantity / Consumption rate
 
 The text symbols employed in the above examples are entirely informal.
+
 When is a Formula executed?  In the example above Flying time could be computed upon each read access or, instead, each time the fuel quantity is updated.  The choice is entirely implementation specific.  Platform performance features must be taken into account to make the right choice.  From an analysis perspective, the only thing that matters is that a correct value is obtained whenever \Flying_time is accessed.  Consequently, there is no need to express the time of execution for a Formula.  It suffices to simply associate it with a Derived Attribute.
+
 IMPORTANT:  Each Attribute contributing in a Formula must be instantiated as an Attribute_in_Derivation for the Derived Attribute.  In other words, no Attribute that is not an Attribute_in_Derivation where the Derived Attribute is the target may be used in the Derived Attribute’s Formula.
+
 Type: Description
