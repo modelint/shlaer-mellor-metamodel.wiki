@@ -1,4 +1,4 @@
-“An attribute is the abstraction of a single characteristic possessed by all the entities that were, themselves, abstracted as a Class.” [MB]().
+“An attribute is the abstraction of a single characteristic possessed by all the entities that were, themselves, abstracted as a Class.” [Mellor, Balcer](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources).
 
 [[images/attribute-10.png]]
 
