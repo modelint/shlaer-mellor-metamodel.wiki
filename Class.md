@@ -24,6 +24,7 @@ An alias is optional since some developers may wish to just use full class names
 
 `Aircraft13: Request clearance( N31809Q )`
 
-Consequently, this attribute cannot take part in a uniqueness constraint since many Alias values may be blank (and, hence, duplicate) in any given metamodel population.  This also means that where Aliases are employed, there is the possibility of seeing duplicate labels:  X3 defining an Event on a Class named Flot and X3 also referring to an Event on another Class named “Fragmetizer”.  (A lazy modeler may have used X as an Alias default).  Consider Aliases as purely ornamental.  The uniqueness of the two aforementioned Events would be established using fully qualified Class names such as Flot.X3.
+Consequently, this attribute cannot take part in a uniqueness constraint since many Alias values may be blank (and, hence, duplicate) in any given metamodel population.  This also means that where Aliases are employed, there is the possibility 
+of seeing duplicate labels: X3 defining an Event on a Class named Flot and X3 also referring to an Event on another Class named “Fragmetizer”.  (A lazy modeler may have used X as an Alias default).  Consider Aliases as purely ornamental.  The uniqueness of the two aforementioned Events would be established using fully qualified Class names such as `Flot.X3`.
 
 Type: Short Name
