@@ -5,6 +5,7 @@
 ##### Classes
 + [[Attribute]]
 + [[Attribute In Derivation]]
++ [[Class]]
 ##### Relationships
 + [[R20]]
 + [[R21]]
