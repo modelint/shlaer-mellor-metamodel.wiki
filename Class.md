@@ -13,4 +13,4 @@ A Class is represented symbolically on a miUML class diagram as a rectangle with
 #### Name
 This is the name that appears inside the top compartment of a class rectangle on a class diagram.  Naturally, the name may appear many other places.  It should be descriptive relative to the domain subject matter.
 
-Type: Name
+Type: Class Name (suggest initial caps only, space or underscore delimiter, must start with an alpha character)
