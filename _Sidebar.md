@@ -12,7 +12,7 @@
 ---
 ### State Metamodel
 ---
-### [[Process Model Metamodel]]
+### [[Process Metamodel]]
 #### Flow Subsystem
 ---
 ### [[Resources]]
