@@ -2,7 +2,7 @@
 
 [[images/identifier-10.png]]
 
-An Identifier is not simply a means of locating an instance.  Identity is a constraint that ensures that no two instances share certain values.  To express a rule that two chess pieces may not be placed on the same square, for example, tag the attribute pair (rank, file) as an Identifier. 
+An Identifier is not simply a means of locating an instance. Identity is a constraint that ensures that no two instances share certain values. To express a rule that two chess pieces may not be placed on the same square, for example, tag the attribute pair (rank, file) as an Identifier. 
 
 [[images/identifier-20.png]]
 
