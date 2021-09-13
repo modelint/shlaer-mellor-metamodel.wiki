@@ -14,6 +14,7 @@
 + [[Independent Attribute]]
 + [[Modeled Identifier]]
 + [[Non Referential Attribute]]
++ [[Non Specialized Class]]
 + [[Referential Attribute]]
 ##### Relationships
 + [[R20]]
