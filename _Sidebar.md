@@ -1,14 +1,14 @@
-## [[Class Model Metamodel]]
-### Class and Attributes Subsystem
-#### Classes
+### [[Class Model Metamodel]]
+#### Class and Attributes Subsystem
+##### Classes
 + [[Attribute]]
 + [[Attribute In Derivation]]
-#### Relationships
+##### Relationships
 + [[R20]]
 + [[R21]]
 + [[R26]]
-## State Metamodel
-## [[Process Model Metamodel]]
-### Flow Subsystem
-### 
+### State Metamodel
+### [[Process Model Metamodel]]
+#### Flow Subsystem
+### [[Resources]]
 
