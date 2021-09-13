@@ -1,0 +1,1 @@
+An optional short name for a class.
