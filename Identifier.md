@@ -15,4 +15,5 @@ Identifiers are numbered uniquely within a Class.
 #### Number
 
 A Class’s Identifiers are numbered sequentially starting from one.  By convention, a preferred Identifier is numbered first as {I} (one omitted on the class diagram).  Subsequent Identifiers are {I2}, {I3} and so on.  Identifier number one is, by default, but not necessarily, the target of any References.  In fact, each Identifier of a class is just as good as any other, from an analysis perspective and there is nothing special about a preferred identifier.
+
 Type: ID Number
