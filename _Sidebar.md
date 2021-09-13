@@ -13,6 +13,7 @@
 + [[Identifier Attribute]]
 + [[Independent Attribute]]
 + [[Modeled Identifier]]
++ [[Native Attribute]]
 ##### Relationships
 + [[R20]]
 + [[R21]]
