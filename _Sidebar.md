@@ -4,6 +4,7 @@
 #### Class and Attributes Subsystem
 ##### Classes
 + [[Alias]]
++ [[Aliased Class]]
 + [[Attribute]]
 + [[Attribute In Derivation]]
 + [[Class]]
@@ -11,6 +12,7 @@
 + [[R20]]
 + [[R21]]
 + [[R26]]
++ [[R28]]
 ---
 ### State Metamodel
 ---
