@@ -14,11 +14,13 @@
 + [[Independent Attribute]]
 + [[Modeled Identifier]]
 + [[Native Attribute]]
++ [[Referential Attribute]]
 ##### Relationships
 + [[R20]]
 + [[R21]]
 + [[R22]]
 + [[R23]]
++ [[R24]]
 + [[R26]]
 + [[R27]]
 + [[R28]]
