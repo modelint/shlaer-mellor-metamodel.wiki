@@ -11,6 +11,7 @@
 + [[Derived Attribute]]
 + [[Identifier]]
 + [[Identifier Attribute]]
++ [[Independent Attribute]]
 ##### Relationships
 + [[R20]]
 + [[R21]]
