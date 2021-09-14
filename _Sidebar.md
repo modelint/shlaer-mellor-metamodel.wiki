@@ -1,7 +1,7 @@
 ### [[Content Overview]]
 ---
 ### [[Class Metamodel]]
-#### Class and Attributes Subsystem
+#### [[Class and Attributes Subsystem]]
 ##### Classes
 + [[Alias]]
 + [[Aliased Class]]
