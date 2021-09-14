@@ -16,6 +16,7 @@
 + [[Non Referential Attribute]]
 + [[Non Specialized Class]]
 + [[Referential Attribute]]
++ [[Referential Role]]
 ##### Relationships
 + [[R20]]
 + [[R21]]
