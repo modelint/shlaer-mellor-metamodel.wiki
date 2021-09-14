@@ -4,7 +4,9 @@ Here are some links to documents that inform the metamodel development.
 
 [MB] [Executable UML: A Foundation for Model Driven Architecture, Stephen Mellor, Mark Balcer, Addison-Wesley 2002](https://www.amazon.com/Executable-UML-Foundation-Model-Driven-Architecture/dp/0201748045/ref=sr_1_1?dchild=1&keywords=executable+UML&qid=1631492191&sr=8-1)
 
-[HTBCM] [How to Build Executable Class Models, Leon Starr, Prentice-Hall]()
+[HTBCM] Executable UML: How to Build Class Models, Leon Starr, Prentice-Hall, 2002
+
+[SM1] Object-Oriented Systems Analysis, Modeling the World in Data, Sally Shlaer, Stephen J. Mellor, Yourdon Press, 1988
 
 [MTC] [Models to Code, Leon Starr, Andrew Mangogna, Stephen Mellor](https://modelstocode.com)
 
