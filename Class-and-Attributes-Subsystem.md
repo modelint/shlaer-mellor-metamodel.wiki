@@ -1,0 +1,1 @@
+These descriptions explain the model elements in [this class diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-attribute-subsystem-diagram.pdf).
