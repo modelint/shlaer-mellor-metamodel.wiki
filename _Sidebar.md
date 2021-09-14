@@ -2,6 +2,7 @@
 ---
 ### [[Class Metamodel]]
 #### [[Class and Attributes Subsystem]]
+##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-attribute-subsystem-diagram.pdf)
 ##### Classes
 + [[Alias]]
 + [[Aliased Class]]
