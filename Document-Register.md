@@ -2,7 +2,7 @@ All models, technical notes, backround documents and other documentation are org
 
 ## Document ID
 
-Every document has a unique document identifier.
+For tracking and reference purposes, every document has a unique document identifier. This identifier remains valid regardless of configuration management system organization, path name or web location.
 
 To make the table easy to read in this wiki we only show the document number and not the full document id. 
 
