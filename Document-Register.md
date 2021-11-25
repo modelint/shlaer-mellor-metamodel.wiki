@@ -26,7 +26,7 @@ Documents under formal review. Typically these are incorporated into code artifa
 
 
   
-## Technical Notes
+## [Technical Notes](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/technical-notes)
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
 
