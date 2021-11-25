@@ -34,7 +34,7 @@
 ---
 ### State Metamodel
 ---
-### [[Process Metamodel]]
+### [[Action Metamodel]]
 #### Flow Subsystem
 ---
 ### [[Resources]]
