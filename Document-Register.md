@@ -4,7 +4,7 @@ All models, technical notes, backround documents and other documentation are org
 
 For tracking and reference purposes, every document has a unique document identifier. This identifier remains valid regardless of configuration management system organization, path name or web location.
 
-To make the table easy to read in this wiki we only show the document number and not the full document id. 
+To make the table easy to read in this wiki we show only the document number and not the full document id. 
 
 The prefix for all documents in the Shlaer-Mellor metamodel Action Subsystem is:  `mint.sm-meta.action.<doc_type>.<num>`
 
@@ -19,3 +19,11 @@ Documents under formal review. Typically these are incorporated into code artifa
 | 2 | Flow Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 |    
 | 3 | Access Action Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.5.0 |
 | 5 | Action Subsystem Class Model | Leon Starr | 2021-11-87 | 2021-11-7 | 0.1.0 |
+
+## Technical Notes
+
+Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
+
+| Num | Title | Author | Creation date | Modification date | Version |
+| :----- | :---- | :----- | :------------ | :---------------- | :------ |
+| 2 | Flow Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 |  
