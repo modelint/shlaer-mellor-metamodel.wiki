@@ -7,7 +7,7 @@ So, in the title block of a Technical Document document type, you would see: `mi
 
 Documents under formal review. Typically these are incorporated into code artifacts.
 
-| Doc num | Title | Author | Creation date | Modification date | Version |
+| Doc | Title | Author | Creation date | Modification date | Version |
 | :----- | :---- | :----- | :------------ | :---------------- | :------ |
 | 2 | Flow Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 |    
 | 3 | Access Action Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.5.0 |
