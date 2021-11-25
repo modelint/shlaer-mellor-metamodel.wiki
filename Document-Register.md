@@ -14,15 +14,17 @@ So, in the title block of a Technical Document document type, the full document 
 
 Documents under formal review. Typically these are incorporated into code artifacts.
 
-| #   | Title | Author | Creation date | Modification date | Version |
-| :-: | :---- | :----- | :------------ | :---------------- | :------ |
-| 1   | Signal Action Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-7 | 0.3.0 |    
-| 2   | Flow Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 |    
-| 3   | Access Action Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.5.0 |
-| 4   | Link Action Subsystem Class Model | Leon Starr | 2021-11-7 | 2021-11-23 | 0.5.1 |
-| 5   | Action Subsystem Class Model | Leon Starr | 2021-11-87 | 2021-11-7 | 0.1.0 |
-| 6   | Navigation Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-13 | 0.1.0 |
-| 7   | Migrate Subsystem Class Model | Leon Starr | 2021-9-25 | 2021-11-25 | 0.1.0 |
+Native format is typically Flatland (F)
+
+| #   | Title | Author | Creation date | Modification date | Version | Native |
+| :-: | :---- | :----- | :------------ | :---------------- | :------ | :--    |
+| 1   | Signal Action Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-7 | 0.3.0 | F |    
+| 2   | Flow Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 | F |    
+| 3   | Access Action Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.5.0 | F |
+| 4   | Link Action Subsystem Class Model | Leon Starr | 2021-11-7 | 2021-11-23 | 0.5.1 | F |
+| 5   | Action Subsystem Class Model | Leon Starr | 2021-11-87 | 2021-11-7 | 0.1.0 | F |
+| 6   | Navigation Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-13 | 0.1.0 | F |
+| 7   | Migrate Subsystem Class Model | Leon Starr | 2021-9-25 | 2021-11-25 | 0.1.0 | F |
 
 
   
@@ -30,6 +32,8 @@ Documents under formal review. Typically these are incorporated into code artifa
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
 
-| #   | Title | Author | Creation date | Modification date | Version | Format |
+The Native format is often OmniGraffle (OG)
+
+| #   | Title | Author | Creation date | Modification date | Version | Native |
 | :-: | :---- | :----- | :------------ | :---------------- | :------ | :----- |
-| 1   | Action Data Flow Diagrams | Leon Starr | 2021-11-1 | 2021-11-24 | 0.1.1 | Omnigraffle |  
+| 1   | Action Data Flow Diagrams | Leon Starr | 2021-11-1 | 2021-11-24 | 0.1.1 | OG |  
