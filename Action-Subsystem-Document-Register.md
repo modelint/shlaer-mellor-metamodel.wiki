@@ -14,6 +14,8 @@ So, in the title block of a Technical Document document type, the full document 
 
 Documents under formal review. Typically these are incorporated into code artifacts.
 
+For class models the **Other** column shows the relationship numbering range.
+
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
 | 1   | Signal Action Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2021-11-7 | 0.3.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/signal-action-subsystem) |    
