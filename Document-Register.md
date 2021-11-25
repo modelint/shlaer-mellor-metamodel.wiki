@@ -1,7 +1,13 @@
 All models, technical notes, backround documents and other documentation are organized in this document register.
 
+## Document ID
+
+Every document has a unique document identifier.
+
 To make the table easy to read in this wiki we only show the document number and not the full document id. 
+
 We prepend all documents in the following tables with:  `mint.sm-meta.action.<doc_type>.<num>`
+
 So, in the title block of a Technical Document document type, you would see: `mint.sm-meta.action.td.2` for the Flow Subsystem Class Model
 
 ## Technical Documents
