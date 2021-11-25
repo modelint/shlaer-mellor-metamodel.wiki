@@ -1,6 +1,6 @@
 All models, technical notes, backround documents and other documentation are organized in this document register.
 
-The full document ID for each
+We prepend all documents in the following tables with mint.sm-meta-action.<doc_type>.<num>
 
 ## Technical Documents
 
