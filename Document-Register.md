@@ -1,6 +1,6 @@
 All models, technical notes, backround documents and other documentation are organized in this document register.
 
-| Tech doc number | Title | Author | Creation Date | Modification Date | Version |
+| Num | Title | Author | Creation Date | Modification Date | Version |
 | :----- | :---- | :----- | :------------ | :---------------- | :------ |
 | 2 | Flow Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 |    
 | 3 | Access Action Subsystem Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.5.0 |
