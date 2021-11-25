@@ -14,8 +14,6 @@ So, in the title block of a Technical Document document type, the full document 
 
 Documents under formal review. Typically these are incorporated into code artifacts.
 
-Native format is typically Flatland (F)
-
 | #   | Title | Author | Creation date | Modification date | Version | Native |
 | :-: | :---- | :----- | :------------ | :---------------- | :------ | :--    |
 | 1   | Signal Action Subsystem Class Model | Leon Starr | 2021-9-10 | 2021-11-7 | 0.3.0 | Flatland |    
@@ -31,8 +29,6 @@ Native format is typically Flatland (F)
 ## Technical Notes
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
-
-The Native format is often OmniGraffle (OG)
 
 | #   | Title | Author | Creation date | Modification date | Version | Native |
 | :-: | :---- | :----- | :------------ | :---------------- | :------ | :----- |
