@@ -33,7 +33,7 @@
 + [[R32]]
 ---
 #### [[Relationship Subsystem]]
-##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-attribute-subsystem-diagram.pdf)
+##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/relationship-subsystem/relationship-subsystem-cd.pdf)
 ##### Classes
 ### State Metamodel
 ---
