@@ -1,7 +1,7 @@
 ### [[Content Overview]]
 ---
 ### [[Class Metamodel]]
-#### [[Class and Attributes Subsystem]]
+#### [[Class and Attribute Subsystem]]
 ##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-attribute-subsystem-diagram.pdf)
 ##### Classes
 + [[Alias]]
@@ -32,6 +32,9 @@
 + [[R31]]
 + [[R32]]
 ---
+#### [[Relationship Subsystem]]
+##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-attribute-subsystem-diagram.pdf)
+##### Classes
 ### State Metamodel
 ---
 ### [[Action Metamodel]]
