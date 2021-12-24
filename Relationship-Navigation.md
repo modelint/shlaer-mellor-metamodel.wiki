@@ -11,3 +11,9 @@ We start with an instance set typed by class A. In other words we have a set of 
 In Scrall we could initialize this variable as follows:
 
     Aset ..= A(*) // Get all instances of A
+
+To avoid referring to any attributes, we just go ahead and select all of the instances currently in A’s population as our selection criteria doesn’t matter for this particular study.
+
+Now we would like to initialize another instance variable with the set of instances references typed by the B class related to all of the instances (if any) referenced in our Aset variable obtained by traversing R1. We can do this in Scrall like so:
+
+    Bset ..= Aset/R1  // Assign instance references across R1
