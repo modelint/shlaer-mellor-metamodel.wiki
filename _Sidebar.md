@@ -40,7 +40,7 @@
 ### [[Action Metamodel]]
 [[Action Subsystem Document Register]]
 #### Flow Subsystem
-#### Navigation Subsystem
+#### [[Navigation Subsystem]]
 ---
 ### [[Resources]]
 
