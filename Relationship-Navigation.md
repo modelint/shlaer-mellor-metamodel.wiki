@@ -1,0 +1,13 @@
+Relationship navigation refers to the specification of a traversal path on the class model of some subject matter domain.
+
+Here we have three classes {A, B, C} and two associations {R1, R2}:
+
+[[image/mint-sm-meta-action-tn-2-image-10]]
+
+Multiplicity, conditionality and attributes are omitted since they are not immediately relevant for our purposes of traversal specification.
+
+We start with an instance set typed by class A. In other words we have a set of instance references to a subset, not necessarily a proper subset, of class A’s instance population.  We can think of these existing an instance flow originating from A. In a textual action language this will most  likely be represented as a variable of type ‘Class A instance reference’.
+
+In Scrall we could initialize this variable as follows:
+
+    Aset ..= A(*) // Get all instances of A
