@@ -46,6 +46,7 @@
 + [[Association Hop]]
 + [[Hop]]
 + [[Path]]
++ [[Straight Hop]]
 ##### Relationships
 + [[R925]]
 + [[R926]]
