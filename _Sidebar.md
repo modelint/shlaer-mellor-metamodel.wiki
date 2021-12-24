@@ -45,6 +45,10 @@
 ##### Classes
 + [[Hop]]
 + [[Path]]
+##### Relationships
++ [[R927]]
++ [[R940]]
+
 ---
 ### [[Resources]]
 
