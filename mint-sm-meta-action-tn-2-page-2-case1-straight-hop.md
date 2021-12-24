@@ -1,4 +1,4 @@
-### Straight Hop
+### Case 1: Straight Hop
 
 Each hop in the path is specified by the relationship name (rnum)
 
