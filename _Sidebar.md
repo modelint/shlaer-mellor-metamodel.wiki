@@ -50,6 +50,7 @@
 ##### [Case 7: Ordinal Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-7:-Ordinal-Hop)
 ##### [Case 8: To Superclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-8:-To-Superclass-Hop)
 ##### [Case 9: Subclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-9:-Subclass-Hop)
+##### [Summary](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Summary)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
 ##### Class Diagram – to be uploaded
