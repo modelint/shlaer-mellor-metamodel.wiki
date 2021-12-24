@@ -10,5 +10,5 @@ In your action language you can express this semantic with two choices:
 
 1. Use notation to indicate the type of hop, for example:
     `Aset/R1|-R2`
-2. Just specify the destination class (Scrall does this)
+2. Just specify the destination class (Scrall does this):
     `Aset/R1/R2/D`
