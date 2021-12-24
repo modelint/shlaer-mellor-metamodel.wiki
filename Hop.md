@@ -9,3 +9,16 @@ For example, hopping from a superclass instance in a Generalization Relationship
 [[images/hop-10.png]]
 
 Each type of Hop can be described by its own data flow diagram indicating the input necessary to execute an unambiguous traversal.
+
+### Identifiers
+
+1. **Path** + **Number** + **Domain**
+
+Since the same Relationship may appear more than once in a Path, the Relationship number does not form part of an Identifier. (Not an irreducible one, at any rate).
+
+### Attributes
+
+#### Number
+Each Hop is numbered in sequence within its Path starting at 1. A Path traversing Relationships `/R7/R13/R8/Aircraft` consists of three Hops numbered 1, 2, 3 proceeding left to right.
+
+Type: Ordinal
