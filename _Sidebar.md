@@ -44,7 +44,7 @@
 ##### [Case 1: Straight Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/mint-sm-meta-action-tn-2-page-2-case1-straight-hop)
 ##### [Case 2: To Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-2:-To-Association-Class-Hop)
 ##### [Case 3: From Asymmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-3:-From-Asymmetric-Association-Class-Hop)
-#### [Case 4: From Symmetric Association Class Hop]()
+#### [Case 4: From Symmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-4:-From-Symmetric-Association-Class-Hop)
 ##### [Case 5: Symmetric Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-5:-Symmetric-Hop)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
