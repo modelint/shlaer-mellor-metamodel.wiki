@@ -49,7 +49,7 @@
 ##### [Case 6: Asymmetric Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-6:-Asymmetric-Hop)
 ##### [Case 7: Ordinal Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-7:-Ordinal-Hop)
 ##### [Case 8: To Superclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-8:-To-Superclass-Hop)
-##### [Case 9: Subclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/_new)
+##### [Case 9: Subclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-9:-Subclass-Hop)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
 ##### Class Diagram – to be uploaded
