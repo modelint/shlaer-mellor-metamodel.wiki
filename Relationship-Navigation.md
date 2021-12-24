@@ -17,3 +17,5 @@ To avoid referring to any attributes, we just go ahead and select all of the ins
 Now we would like to initialize another instance variable with the set of instances references typed by the B class related to all of the instances (if any) referenced in our Aset variable obtained by traversing R1. We can do this in Scrall like so:
 
     Bset ..= Aset/R1  // Assign instance references across R1
+
+We can see that there is no ambiguity in the expression since traversal from A across R1 has class B as its only possible destination.
