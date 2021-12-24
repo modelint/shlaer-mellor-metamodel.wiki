@@ -41,8 +41,8 @@
 [[Action Subsystem Document Register]]
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
-##### Classes
 ##### Class Diagram – to be uploaded
+##### Classes
 + [[Hop]]
 ---
 ### [[Resources]]
