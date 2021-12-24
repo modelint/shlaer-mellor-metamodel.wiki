@@ -41,6 +41,7 @@
 [[Action Subsystem Document Register]]
 #### Technical Notes
 ##### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-–-Intro)
+##### [Case 1: Straight Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/mint-sm-meta-action-tn-2-page-2-case1-straight-hop)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
 ##### Class Diagram – to be uploaded
