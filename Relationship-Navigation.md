@@ -19,3 +19,11 @@ Now we would like to initialize another instance variable with the set of instan
     Bset ..= Aset/R1  // Assign instance references across R1
 
 We can see that there is no ambiguity in the expression since traversal from A across R1 has class B as its only possible destination.
+
+In fact, we can go a step further to get all related C instances via both R1 and R1 like so:
+
+    Cset ..= Aset/R1/R2
+
+Again, there is no ambiguity in this specification. If you hop across R1 from a set of A instance references to a set of B instance references and from there across R2 you must land on the C class and hence a set of C instance references.  Note that if any hop yields an empty set, all subsequent hops will yield empty sets.
+
+We can refer to each traversal across an association as a _hop_.
