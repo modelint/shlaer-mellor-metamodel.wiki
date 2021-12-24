@@ -27,3 +27,15 @@ In fact, we can go a step further to get all related C instances via both R1 and
 Again, there is no ambiguity in this specification. If you hop across R1 from a set of A instance references to a set of B instance references and from there across R2 you must land on the C class and hence a set of C instance references.  Note that if any hop yields an empty set, all subsequent hops will yield empty sets.
 
 We can refer to each traversal across an association as a _hop_.
+
+We can define a _path_ as a sequence of hops from an originating instance set.
+
+Each action language may use a different syntax for specifying the semantics of path and hop. For consistency, we will use Scrall for this exploration, but our focus will always be on identifying the semantics that can be supported by any action language syntax.
+
+The question we wish to explore in this technical note is:
+
+_What is the minimum amount of information necessary to specify an unambiguous path across a sequence of relationships on a class model?_
+
+For association relationships that are not formalized by association classes where each association connects two distinct classes, i.e non-reflexive associations, we can see that a sequence of relationship names, R1, R2, etc. following an initial instance set suffices.
+
+But what minimal set of information must we supply when we traverse a mix of generalization relationships, association classes, reflexive relationships and so forth?  Let’s find out!
