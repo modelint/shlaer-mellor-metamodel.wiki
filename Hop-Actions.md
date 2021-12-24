@@ -1,0 +1,1 @@
+[[images/mint-sm-meta-action-tn-2-image-120.png]]
