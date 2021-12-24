@@ -2,7 +2,7 @@ Relationship navigation refers to the specification of a traversal path on the c
 
 Here we have three classes {A, B, C} and two associations {R1, R2}:
 
-[[images/mint-sm-meta-action-tn-2-image-10]]
+[[images/mint-sm-meta-action-tn-2-image-10.png]]
 
 Multiplicity, conditionality and attributes are omitted since they are not immediately relevant for our purposes of traversal specification.
 
