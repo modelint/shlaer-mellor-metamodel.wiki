@@ -46,6 +46,7 @@
 ##### [Case 3: From Asymmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-3:-From-Asymmetric-Association-Class-Hop)
 #### [Case 4: From Symmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-4:-From-Symmetric-Association-Class-Hop)
 ##### [Case 5: Symmetric Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-5:-Symmetric-Hop)
+##### [Case 6: Asymmetric Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-6:-Asymmetric-Hop)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
 ##### Class Diagram – to be uploaded
