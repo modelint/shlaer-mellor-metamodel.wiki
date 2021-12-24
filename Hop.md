@@ -6,6 +6,6 @@ The information required to make an unambiguous traversal depends on the type of
 
 For example, hopping from a superclass instance in a Generalization Relationship requires both the Relationship name (the Rnum) and the name of the target Subclass. This can be visualized as a data flow diagram:
 
-[[image]]
+[[images/hop-10.png]]
 
 Each type of Hop can be described by its own data flow diagram indicating the input necessary to execute an unambiguous traversal.
