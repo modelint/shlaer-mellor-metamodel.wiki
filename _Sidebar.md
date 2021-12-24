@@ -40,7 +40,7 @@
 ### [[Action Metamodel]]
 [[Action Subsystem Document Register]]
 #### Technical Notes
-##### [[Relationship Navigation]]
+##### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-–-Intro)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
 ##### Class Diagram – to be uploaded
