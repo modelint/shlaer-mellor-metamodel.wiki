@@ -59,6 +59,7 @@
 ##### Classes
 + [[Association Class Hop]]
 + [[Association Hop]]
++ [[Asymmetric Circular Hop]]
 + [[Circular Hop]]
 + [[From Symmetric Association Class Hop]]
 + [[Generalization Hop]]
@@ -66,6 +67,7 @@
 + [[Ordinal Hop]]
 + [[Path]]
 + [[Straight Hop]]
++ [[Symmetric Hop]]
 + [[To Association Class Hop]]
 + [[To Superclass Hop]]
 + [[To Subclass Hop]]
