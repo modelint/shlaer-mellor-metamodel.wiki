@@ -6,7 +6,7 @@ OR6 is formalized by the Height and Tower stack attributes. Increasing values of
 
 Instead of using referential attributes, an Ordinal Relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset to obtain the next highest floor.
 
-Traversal in one direction or the other requires the relationship name and either the next ascending or descending value as indicated by the perspective name.
+Traversal in one direction or the other requires the relationship name (Rnum) and either the next ascending or descending value as indicated by the perspective name.
 
     next highest floor .= my floor/OR1/higher
 
