@@ -10,8 +10,7 @@ Traversal in one direction or the other requires the relationship name (Rnum) an
 
 This traversal can be expressed in Scrall like so:
 
-    next highest floor .= my floor/OR1/higher
-
+    next highest floor .= my floor/OR6/higher
 ### Identifiers
 1. **Number** + **Path** + **Domain**
 
