@@ -62,6 +62,7 @@
 + [[From Symmetric Association Class Hop]]
 + [[Generalization Hop]]
 + [[Hop]]
++ [[Ordinal Hop]]
 + [[Path]]
 + [[Straight Hop]]
 + [[To Association Class Hop]]
