@@ -63,6 +63,8 @@
 + [[Hop]]
 + [[Path]]
 + [[Straight Hop]]
++ [[To Superclass Hop]]
++ [[To Subclass Hop]]
 ##### Relationships
 + [[R925]]
 + [[R926]]
