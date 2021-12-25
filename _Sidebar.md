@@ -63,6 +63,7 @@
 + [[Hop]]
 + [[Path]]
 + [[Straight Hop]]
++ [[To Association Class Hop]]
 + [[To Superclass Hop]]
 + [[To Subclass Hop]]
 ##### Relationships
