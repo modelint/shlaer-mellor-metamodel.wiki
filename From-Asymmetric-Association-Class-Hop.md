@@ -1,8 +1,6 @@
-When navigating from an asymmetric (two distinct perspective) association formalized by an association class, there is more than one choice of destination starting from the association class and working outward.
+If the Association is Asymmetric it has two distinct Perspectives, so you need to specify which one is the destination of the Hop.
 
-Starting from the association class it is necessary to specify either the destination class or perspective (verb phrase).
-
-If the Association has two distinct Perspectives, i.e. it is Asymmetric, you need to specify the destination Perspective which establishes the destination Class of the Hop.
+In any action language, therefore, it is sufficient to specify either Perspective name (verb phrase) or destination Class for a Non Reflexive Association. In the case of a Reflexive Association, however, the Perspective must be supplied (since the Class is the same on either side).
 
 [[images/from-asymmetric-association-class-hop-10.png]]
 
