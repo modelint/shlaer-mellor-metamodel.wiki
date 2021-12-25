@@ -66,6 +66,7 @@
 + [[Hop]]
 + [[Ordinal Hop]]
 + [[Path]]
++ [[Perspective Hop]]
 + [[Straight Hop]]
 + [[Symmetric Hop]]
 + [[To Association Class Hop]]
