@@ -26,5 +26,3 @@ Or perhaps all Waypoints up ahead:
 The above examples are illustrated with Scrall syntax, but the semantic is that a circular hop additionally specifies 
 
 Type: First Last All :: `[ first | last | all ]`
-
-No non-referential attributes
