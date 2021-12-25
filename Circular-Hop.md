@@ -11,4 +11,20 @@ In the asymmetric cases there is a distinct Perspective on each side of the Asso
 
 ### Attributes
 
+#### Aggregation
+
+With any Circular Hop (Symmetric, Asymmetric or Ordinal) there is the possibility of repeatedly hopping until one or more instances are found that meet some condition.
+
+For example, you might want to keep hopping through connected Waypoints to find the one that is furthest rather than the one that is nearest.
+
+    `furthest waypoint .= current waypoint/R1/is visited after~|`
+
+Or perhaps all Waypoints up ahead:
+
+    `upcoming waypoints ..= current waypoint/R1/is visited after/`
+
+The above examples are illustrated with Scrall syntax, but the semantic is that a circular hop additionally specifies 
+
+Type: First Last All :: `[ first | last | all ]`
+
 No non-referential attributes
