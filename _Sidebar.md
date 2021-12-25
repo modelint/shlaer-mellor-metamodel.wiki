@@ -61,6 +61,7 @@
 + [[Association Hop]]
 + [[Asymmetric Circular Hop]]
 + [[Circular Hop]]
++ [[From Asymmetric Association Class Hop]]
 + [[From Symmetric Association Class Hop]]
 + [[Generalization Hop]]
 + [[Hop]]
