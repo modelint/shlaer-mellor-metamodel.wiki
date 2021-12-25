@@ -8,6 +8,8 @@ Instead of using referential attributes, an Ordinal Relationship uses a relation
 
 Traversal in one direction or the other requires the relationship name (Rnum) and either the next ascending or descending value as indicated by the Perspective.
 
+This traversal can be expressed in Scrall like so:
+
     next highest floor .= my floor/OR1/higher
 
 ### Identifiers
