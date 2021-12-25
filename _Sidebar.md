@@ -59,6 +59,7 @@
 ##### Classes
 + [[Association Class Hop]]
 + [[Association Hop]]
++ [[Generalization Hop]]
 + [[Hop]]
 + [[Path]]
 + [[Straight Hop]]
