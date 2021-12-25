@@ -1,4 +1,4 @@
-An ordinal hop is just like an Asymmetric hop since it also has two perspectives.
+An Ordinal Hop is just like an Asymmetric Circular Hop since it also has two Perspectives.
 
 [[images/ordinal-hop-10.png]]
 
