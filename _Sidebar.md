@@ -55,7 +55,7 @@
 ##### [Hop Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Actions)
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
-##### Class Diagram – to be uploaded
+##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/navigation-subsystem/nav-cd.pdf)
 ##### Classes
 + [[Association Class Hop]]
 + [[Association Hop]]
