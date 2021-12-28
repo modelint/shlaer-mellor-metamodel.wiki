@@ -18,4 +18,6 @@ In this technical note we won't come up with formal answers to these questions, 
 
 Let's begin by understanding what's going on in our `Logging In` State Activity.
 
-1. An instance set variable named “my station” is assigned a reference to an instance of Duty Station found by selecting the instance whose Number attribute holds the value provided by the input parameter Station seen on the incoming transition.
+#### (1)
+
+An instance set variable named “my station” is assigned a reference to an instance of Duty Station found by selecting the instance whose Number attribute holds the value provided by the input parameter Station seen on the incoming transition.
