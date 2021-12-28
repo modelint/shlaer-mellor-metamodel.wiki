@@ -40,7 +40,7 @@ Looking at the class model we see that two integrity constraints must be satisfi
 
 The parenthesized clause in our action language statement obtains the current date and time value and supplies it for the `Time logged in` attribute. The `Date.Now hms` part takes the default value of the `Date` data type. In Scrall, each data type (we just call them types actually) each type returns a default value. So if the default value of the Integer type is 0, `n = Integer` will set `n` to `0`. But we also apply the `Now hms` operation defined on the `Date` type which gives us a nice timestamp value.
 
-To get the referential attribute for R3, `On Duty Controller.Station`, we use the `&R3` operator. In Scrall we don't need to manipulate the referential attributes directly, but we assume that the `&<Rnum>` action will result in setting them correctly. Oh, and the `>>` operator which effects the migration is understood to set the `ID` referential attribute so that it references the superclass instance.
+To get the referential attribute for R3, `On Duty Controller.Station`, we use the `&R3` action. In Scrall we don't need to manipulate the referential attributes directly, but we assume that the `&<Rnum>` action will result in setting them correctly. Oh, and the `>>` operator which effects the migration is understood to set the `ID` referential attribute so that it references the superclass instance.
 
 
 
