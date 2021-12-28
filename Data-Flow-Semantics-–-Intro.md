@@ -20,6 +20,6 @@ Let's begin by understanding what's going on in our `Logging In` State Activity.
 
 #### (1)
 
-`my station .= Duty Station( Number: in.Station )`
+`my station .= Duty Station( Number: in.station )`
 
-An instance set variable named “my station” is assigned a reference to an instance of Duty Station found by selecting the instance whose Number attribute holds the value provided by the input parameter Station seen on the incoming transition.
+Here, an instance set variable named `my station` is assigned a reference to an instance of the `Duty Station` class found by selecting the instance whose `Number` attribute holds the value provided by the input parameter `station` seen on the incoming transition.
