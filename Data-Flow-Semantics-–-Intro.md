@@ -12,6 +12,6 @@ In other words, we want to answer a few broad questions:
 
 1. What exactly is an Action? For example: _How many Actions are in our example state activity? What are they?_
 2. In what order must they execute? We want the execution order required on all platforms, not some arbitrary ordering.
-3. How do Actions communicate and coordinate with each other?
+3. How do Actions communicate and coordinate with one another?
 
 In this technical note we won't come up with formal answers to these questions, but we hope to explore the questions as a precursor to incorporating a formal solution in our Action Language Metamodel.
