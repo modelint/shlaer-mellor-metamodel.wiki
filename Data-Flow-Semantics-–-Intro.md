@@ -15,3 +15,7 @@ In other words, we want to answer a few broad questions:
 3. How do Actions communicate and coordinate with one another?
 
 In this technical note we won't come up with formal answers to these questions, but we hope to explore the questions as a precursor to incorporating a formal solution in our Action Language Metamodel.
+
+Let's begin by understanding what's going on in our `Logging In` State Activity.
+
+1. An instance set variable named “my station” is assigned a reference to an instance of Duty Station found by selecting the instance whose Number attribute holds the value provided by the input parameter Station seen on the incoming transition.
