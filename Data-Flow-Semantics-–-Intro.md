@@ -34,6 +34,6 @@ The ‘>>’ symbol means ‘migrate to’ aka `reclassify`. The local `Air Traf
 
 But not so fast! We will break relational integrity if we violate certain constraints laid down on our class diagram. Let's take a look at the relevant portion:
 
-
+[[images/mint-sm-meta-action-tn-3-image-20.png]]
 
 
