@@ -36,4 +36,12 @@ But not so fast! We will break relational integrity if we violate certain constr
 
 [[images/mint-sm-meta-action-tn-3-image-20.png]]
 
+Looking at the class model we see that two integrity constraints must be satisfied as part of this migration. Since each attribute of a class must have a meaningful value upon creation, we need to supply a value for the Time logged in attribute. And since an On Duty Controller is required to be logged into a Duty Station, we must link to an instance of Duty Station on R3 using the my station variable previously assigned. In fact, if we simply ensure that each attribute in the destination subclass has a value, the R1 and R3 relationships are automatically ensured since they are each formalized by local referential attributes.
+
+The parenthesized clause in our action language statement obtains the current date and time value and supplies it for the `Time logged in` attribute. The `Date.Now hms` part takes the default value of the `Date` data type. In Scrall, each data type (we just call them types actually) each type returns a default value. So if the default value of the Integer type is 0, `n = Integer` will set `n` to `0`. But we also apply the `Now hms` operation defined on the `Date` type which gives us a nice timestamp value.
+
+To get the referential attribute for R3, `On Duty Controller.Station`, we use the &R3 operator. In Scrall we don't need to manipulate the referential attributes directly, but we assume that the `&<Rnum>` action will result in setting them correctly. Oh, and the `>>` operator which effects the migration is understood to set the `ID` referential attribute so that it references the superclass instance.
+
+
+
 
