@@ -53,7 +53,9 @@ To answer our three initial questions, we need a more helpful representation of 
 
 (1) `my station .= Duty Station( Number: in.station )`
 
-Two things are going on here. On the right hand side (RHS), there is a selection of a set of instance references based on a query and on the left hand side (LHS) there is an assignment to a temporary instance set variable. Let's start with the RHS.
+Two things are going on here. On the right hand side (RHS), there is a selection of a set of instance references based on a query and on the left hand side (LHS) there is an assignment to a temporary instance set variable.
+
+We'll propose a standard Action named **Instance filter** and illustrate its data inputs and outputs:
 
 [[images/mint-sm-meta-action-tn-3-image-30.png]]
 
