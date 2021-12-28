@@ -2,7 +2,7 @@ A complete, executable Shlaer-Mellor domain is modeled in three facets: Class Mo
 
 When we talk about Actions we typically think about the computational text written inside of a State in its Activity compartment. Here is one such example taken from the Air Traffic Controller state machine in the book Models to Code (MTC).
 
-[[images/tn2-10.png]]
+[[images/mint-sm-meta-action-tn-3-image-10.png]]
 
 The example above is a State Activity and there are other possible uses of action language such as a Class Method Activity or External Entity Operation.
 
