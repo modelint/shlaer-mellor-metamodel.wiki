@@ -43,7 +43,7 @@ The parenthesized clause in our action language statement obtains the current da
 To get the referential attribute for R3, `On Duty Controller.Station`, we use the `&R3` action. In Scrall we don't need to manipulate the referential attributes directly, but we assume that the `&<Rnum>` action will result in setting them correctly. Oh, and the `>>` operator, which effects the migration, is understood to set the `ID` referential attribute so that it references the superclass instance.
 
 #### (3)
-The final two statements each generate a signal. The `Logged in` signal is addressed to the local instance (me) while the `In use` signal is addressed to the `my station` instanced assigned in (1).
+The final two statements each generate a signal. The `Logged in` signal is addressed to the local instance (me) while the `In use` signal is addressed to the `my station` instanced assigned in statement (1).
 
 
 
