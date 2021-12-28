@@ -48,5 +48,17 @@ To get the referential attribute for R3, `On Duty Controller.Station`, we use th
 
 The final two statements each generate a signal. The `Logged in` signal is addressed to the local instance (me) while the `In use` signal is addressed to the `my station` instanced assigned in statement (1).
 
+#### Now, back to our questions
+To answer our three initial questions, we need a more helpful representation of the actions and their data dependencies. This is best illustrated with a data flow diagram. Let's work our way, statement by statement, and see what we get.
+
+(1) `my station .= Duty Station( Number: in.station )`
+
+Two things are going on here. On the right hand side (RHS), there is a selection of a set of instance references based on a query and on the left hand side (LHS) there is an assignment to a temporary instance set variable. Let's start with the RHS.
+
+[[images/mint-sm-meta-action-tn-3-image-30.png]]
+
+
+
+
 
 
