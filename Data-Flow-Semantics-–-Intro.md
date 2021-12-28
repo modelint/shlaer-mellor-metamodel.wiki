@@ -22,4 +22,7 @@ Let's begin by understanding what's going on in our `Logging In` State Activity.
 
 `my station .= Duty Station( Number: in.station )`
 
-Here, an instance set variable named `my station` is assigned a reference to an instance of the `Duty Station` class found by selecting the instance whose `Number` attribute holds the value provided by the input parameter `station` seen on the incoming transition.
+Here, an instance set variable named `my station` is assigned a reference to an instance of the `Duty Station` class found by selecting the instance whose `Number` attribute holds the value provided by the input parameter `station` seen on the incoming transition. On the class diagram (not shown yet) note that `Number` is an Identifier on the `Duty Station` class. So, we know that zero or one instance will be selected. For the purposes of our example we will assume that our instance population is fixed at compile time so we don't need to worry about not finding the instance. So we assume that a single instance will always be selected.
+
+#### (2)
+
