@@ -97,5 +97,9 @@ Now let's tackle the create action. For the moment we'll focus on the action and
 
 [[images/mint-sm-meta-action-tn-3-image-50.png]]
 
+To create an instance (of a Class) we really only need two things: The name of the class (shown as incoming metamodel information) and a value for EACH of its Attributes. In the relational, not to be confused with database, world, 'null value' is an oxymoron.
 
+From the class diagram we can see that we must supply an `ID`, `Time logged in` and a `Station` value for our new subclass instance. For our example we can use the values shown. We'll figure out how to obtain those value next. 
+
+The create action yields a single instance reference which may or may not be of use elsewhere in our Activity.
 
