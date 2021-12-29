@@ -77,6 +77,17 @@ We might ask, "Why aren't we supplying the criteria as a predicate such as: `Dut
 
 We don't because the subject matter required to build a logical comparison predicate is outside our metamodel domain. Our goal is simply to identify what inputs are required and then delegate the predicate assembly to a service domain. We can then maintain an implicit correspondence (bridge) between our filter action and the assembled predicate along with implicit correspondences between our criteria input and predicate tokens. This also avoids the problem of having our metamodel impose a predicate specification syntax on action language designers.
 
+Next up:
+
+`>> On Duty Controller(Time logged in: Date.Now hms) &R3 my station`
+
+To migrate a subclass instance we need to do the following:
+
+1. Delete the old subclass instance
+2. Create the new subclass instance
+3. Ensure all attributes are set to the correct values during creation
+
+We can break this down into a delete and a create action.
 
 
 
