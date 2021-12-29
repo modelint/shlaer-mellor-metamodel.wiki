@@ -99,7 +99,7 @@ Now let's tackle the create action. For the moment we'll focus on the action and
 
 To create an instance (of a Class) we really only need two things: The name of the class (shown as incoming metamodel information) and a value for EACH of its Attributes. In the relational, not to be confused with database, world, 'null value' is an oxymoron.
 
-From the class diagram we can see that we must supply an `ID`, `Time logged in` and a `Station` value for our new subclass instance. We don't use the solid arrow scalar notation since what we have here is a row of a table and, hence, a table value. The header of the table has a column for each attribute name and type with a single row in the body of the table holding a value for each of the attributes. We'll use the fork notation to indicate the flow of a table value. 
+From the class diagram we can see that we must supply an `ID`, `Time logged in` and a `Station` value for our new subclass instance. We don't use the solid arrow scalar notation since what we have here is a row of a table and, hence, a table value, aka 'relation'. The header of the table has a column for each attribute name and type with a single row in the body of the table holding a value for each of the attributes. We'll use the fork notation to indicate the flow of a table value. 
 
 The create action yields a single instance reference which may or may not be of use elsewhere in our Activity. Note that the instance reference is actually a table value as well, but we hold instance references in a special regard and thus the special hollow arrow notation. It is helpful to remember that instances are just a special usage of a table value.
 
