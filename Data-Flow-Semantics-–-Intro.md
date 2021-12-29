@@ -87,7 +87,9 @@ To migrate a subclass instance we need to do the following:
 2. Create the new subclass instance
 3. Ensure all attributes are set to the correct values during creation
 
-We can break this down into a delete and a create action.
+We can break this down into a delete and a create action. Delete seems like the low hanging fruit so let's start there:
+
+[[images/mint-sm-meta-action-tn-3-image-40.png]]
 
 
 
