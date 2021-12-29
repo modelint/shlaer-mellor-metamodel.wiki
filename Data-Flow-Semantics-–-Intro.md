@@ -93,6 +93,9 @@ We can break this down into a delete and a create action. Delete seems like the 
 
 We simply feed the Delete action with an Instance Flow and those instances get deleted. There is no flow exiting the action since no data is yielded by it. The incoming flow tells us which Class to access and what instances to delete, so no other inputs are required.
 
+Now let's tackle the create action. For the moment we'll focus on the action and the data it needs and afterward we'll figure out how to produce that data.
+
+[[images/mint-sm-meta-action-tn-3-image-50.png]]
 
 
 
