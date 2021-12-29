@@ -103,3 +103,5 @@ From the class diagram we can see that we must supply an `ID`, `Time logged in` 
 
 The create action yields a single instance reference which may or may not be of use elsewhere in our Activity. Note that the instance reference is actually a table value as well, but we hold instance references in a special regard and thus the special hollow arrow notation. It is helpful to remember that instances are just a special usage of a table value.
 
+Now let's focus on the source of those initial attribute values.
+
