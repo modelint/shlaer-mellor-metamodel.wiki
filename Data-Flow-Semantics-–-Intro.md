@@ -73,6 +73,7 @@ Also we will use italicized green text to represent data conducted through a flo
 
 With all that said, we can interpret our diagram as extracting the instance population of the `Duty Station` class, applying filtering criteria that includes the `Duty Station.Number` attribute and the incoming `station` event parameter and yielding a Single Instance Flow in this case because, as previously indicated, our criteria attribute is an identifier.
 
+We might ask, "Why aren't we supplying the criteria as a predicate such as: `Duty Station.Number == station` ??"
 
 
 
