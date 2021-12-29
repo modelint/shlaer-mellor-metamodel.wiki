@@ -69,6 +69,8 @@ A scalar (non-relational) value is represented with a solid arrow.
 
 And metamodel information such as a relationship number or an attribute name will flow with an open stick arrow.
 
+Also we will use italicized green text to represent data conducted through a flow for a specific example.
+
 
 
 
