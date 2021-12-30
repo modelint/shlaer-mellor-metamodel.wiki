@@ -89,9 +89,17 @@ To migrate a subclass instance we need to do the following:
 
 We can break this down into a delete and a create action. Delete seems like the low hanging fruit so let's start there:
 
-[[images/mint-sm-meta-action-tn-3-image-40.png]]
+[[images/mint-sm-meta-action-tn-3-image-38.png]]
 
 We simply feed the Delete action with an Instance Flow and those instances get deleted. There is no flow exiting the action since no data is yielded by it. The incoming flow tells us which Class to access and what instances to delete, so no other inputs are required.
+
+But how do we produce that incoming flow? Remember that our local instance is the superclass. So we need to traverse the generalization, get a reference to the old subclass instance and then delete it. You don't see this in the Scrall action language since it is built into the migrate action. But we're spelling it all out here, so we'll need to perform the traversal and selection explicitly. Were we to write it in Scrall, it would look like this:
+
+`!* /R1/Off Duty Class` // Delete the instance of Off Duty Class related to me across R1
+
+Graphically, we can introduce the navigate action and feed its output into our delete action.
+
+[[images/mint-sm-meta-action-tn-3-image-40.png]]
 
 Now let's tackle the create action. For the moment we'll focus on the action and the data it needs and afterward we'll figure out how to produce that data.
 
