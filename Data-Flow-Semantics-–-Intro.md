@@ -107,3 +107,5 @@ Now let's focus on the source of those initial attribute values.
 
 We need to make a single column table value whose header is the name of the referential attribute in the `On Duty Controller` subclass which is: `Station`. It refers to `Duty Station.Number`. Given a simple association (one without an association class) and an instance reference representing the instance that is being referenced, along with information available in our class subsystem metamodel that maps a referring attribute name in one class to a referenced attribute in another class, we have all the information we need to devise a fundamental action to do the work. Here it is:
 
+[[images/mint-sm-meta-action-tn-3-image-60.png]]
+
