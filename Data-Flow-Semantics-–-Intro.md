@@ -155,8 +155,22 @@ And here is the complete Activity:
 
 So now let's assess the essential execution order in view of one simple rule.
 
-Any process can execute as soon as all of its inputs are available.
+**Any process can execute as soon as all of its inputs are available.**
 
+We just need to clarify what we mean by an 'available input'.
+
+A data input (instance, scalar or table flow) is available as soon as it is assigned a value.
+Some data inputs are considered to be available at all times. These are:
+
+* Class populations and their attribute values
+* Input parameters (any data passed into a method, operation or state activity)
+* Type operations (obtaining a default or selected value, e.g. Time.Now(), Rational.Pi, and so forth)
+
+These 'always available' inputs are depicted as an arrow or action with no source.
+
+All other data inputs emanate from some action and are not considered available until that action has completed execution.
+
+We can now apply this logic to work out the platform independent execution order of our Activity.
 
 
 
