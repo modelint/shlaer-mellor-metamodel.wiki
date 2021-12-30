@@ -176,7 +176,11 @@ We can now apply this logic to work out the platform independent execution order
 
 All of the one's can execute immediately, in any order. We can see that the order doesn't matter since there are no data dependencies among those actions.
 
-Any two action can execute as soon as it's related one(s) have completed. And, finally, there's a three in there which must execute last.
+Any two action can execute as soon as it's related one(s) have completed. And, finally, there's a three in there which must execute after its three input actions have completed.
+
+Note that the three action isn't necessarily executed last. The lone signal generation, for example, might be executed last in a given implementation. Regardless, the three action can't execute until all three of its inputs are available.
+
+This our execution order specifies execution order based on data dependency only. Any given implementation must respect that sequence, but may otherwise shuffle the ordering around using concurrency or not as appropriate to the target platform.
 
 
 
