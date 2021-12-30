@@ -97,5 +97,15 @@ Now let's tackle the create action. For the moment we'll focus on the action and
 
 [[images/mint-sm-meta-action-tn-3-image-50.png]]
 
+To create an instance (of a Class) we really only need two things: The name of the class (shown as incoming metamodel information) and a value for EACH of its Attributes. In the relational, not to be confused with database, world, 'null value' is an oxymoron.
 
+From the class diagram we can see that we must supply an `ID`, `Time logged in` and a `Station` value for our new subclass instance. We don't use the solid arrow scalar notation since what we have here is a row of a table and, hence, a table value, aka 'relation'. The header of the table has a column for each attribute name and type with a single row in the body of the table holding a value for each of the attributes. We'll use the fork notation to indicate the flow of a table value. 
+
+The create action yields a single instance reference which may or may not be of use elsewhere in our Activity. Note that the instance reference is actually a table value as well, but we hold instance references in a special regard and thus the special hollow arrow notation. It is helpful to remember that instances are just a special usage of a table value.
+
+Now let's focus on the source of those initial attribute values.
+
+We need to make a single column table value whose header is the name of the referential attribute in the `On Duty Controller` subclass which is: `Station`. It refers to `Duty Station.Number`. Given a simple association (one without an association class) and an instance reference representing the instance that is being referenced, along with information available in our class subsystem metamodel that maps a referring attribute name in one class to a referenced attribute in another class, we have all the information we need to devise a fundamental action to do the work. Here it is:
+
+[[images/mint-sm-meta-action-tn-3-image-60.png]]
 
