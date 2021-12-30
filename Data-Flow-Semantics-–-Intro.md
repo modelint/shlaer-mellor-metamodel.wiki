@@ -113,5 +113,8 @@ One down, two to go. Let's try a similar trick to obtain the referential attribu
 
 [[images/mint-sm-meta-action-tn-3-image-70.png]]
 
-Finally, we need to obtain a value for our `Time logged in` attribute.
+Finally, we need to obtain a value for our `Time logged in` attribute. We've already describe the process by which we obtain the data value, so we just need to represented it as an action.
+
+[[images/mint-sm-meta-action-tn-3-image-80.png]]
+
 
