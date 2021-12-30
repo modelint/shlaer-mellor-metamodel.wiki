@@ -149,4 +149,14 @@ For each of these we can use a simple signal generation action like so:
 [[images/mint-sm-meta-action-tn-3-image-100.png]]
 
 
+And here is the complete Activity:
+
+[[images/mint-sm-meta-action-tn-3-image-110.png]]
+
+So now let's assess the essential execution order in view of one simple rule.
+
+Any process can execute as soon as all of its inputs are available.
+
+
+
 
