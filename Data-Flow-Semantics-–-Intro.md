@@ -139,6 +139,14 @@ Note that the table value flows are combined into a single table value as indica
 
 Having recoiled in horror at all of the tedium required to perform a simple migration and knowing that this is a such a common action, it sure would be nice to subsume all of this into a tidier package. And we will! But before we do that let's continue with the remainder of our Activity (we still have two signals to generate) and ponder our big question about execution order first. Then we'll do some cleanup.
 
+Here are those two signal generation statements:
+
+    Logged in -> me
+    In use -> my station
+
+For each of these we can use a simple signal generation action like so:
+
+[[images/mint-sm-meta-action-tn-3-image-100.png]]
 
 
 
