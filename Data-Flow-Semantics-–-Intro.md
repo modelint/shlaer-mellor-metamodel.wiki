@@ -109,3 +109,5 @@ We need to make a single column table value whose header is the name of the refe
 
 [[images/mint-sm-meta-action-tn-3-image-60.png]]
 
+One down, two to go. Let's try a similar trick to obtain the referential attribute value referring to the superclass.
+
