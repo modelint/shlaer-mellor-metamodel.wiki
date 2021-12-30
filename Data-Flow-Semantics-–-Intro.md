@@ -180,7 +180,7 @@ Any two action can execute as soon as it's related one(s) have completed. And, f
 
 Note that the three action isn't necessarily executed last. The lone signal generation, for example, might be executed last in a given implementation. Regardless, the three action can't execute until all three of its inputs are available.
 
-Thus, our execution order specifies execution order based on data dependency only. Any given implementation must respect that sequence, but may otherwise shuffle the ordering around using concurrency or not as appropriate to the target platform.
+Thus, execution order is based on data dependency only. Any given implementation must respect that sequence, but may otherwise shuffle the ordering around using concurrency or not as appropriate to the target platform.
 
 
 
