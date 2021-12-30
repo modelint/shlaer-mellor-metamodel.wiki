@@ -127,5 +127,7 @@ Is represented like this:
 
 [[images/mint-sm-meta-action-tn-3-image-90.png]]
 
+But we can't create a new subclass instance without deleting the old one. 
+
 
 
