@@ -109,8 +109,9 @@ We need to make a single column table value whose header is the name of the refe
 
 [[images/mint-sm-meta-action-tn-3-image-60.png]]
 
-One down, two to go. Let's try a similar trick to obtain the referential attribute value referring to the superclass. We'll need an action that takes as input a generalization relationship, superclass instance reference and a choice of subclass. It will then output the value of the referential attribute(s) necessary to formalize the relationship.
+One down, two to go. Let's try a similar trick to obtain the referential attribute value referring to the superclass. We'll need an action that takes as input a generalization relationship, superclass instance reference and a choice of subclass. It will then output the value of the referential attribute(s) necessary to formalize the relationship. And here it is:
 
 [[images/mint-sm-meta-action-tn-3-image-70.png]]
 
+Finally, we need to obtain a value for our `Time logged in` attribute.
 
