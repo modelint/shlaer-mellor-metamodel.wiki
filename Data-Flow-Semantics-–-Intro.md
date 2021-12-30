@@ -168,9 +168,16 @@ Some data inputs are considered to be available at all times. These are:
 
 These 'always available' inputs are depicted as an arrow or action with no source.
 
-All other data inputs emanate from some Action within our Activity and are not considered available until that Action has completed execution.
+All other data inputs emanate from some action within our activity and are not considered available until that action has completed execution.
 
-We can now apply this logic to work out the platform independent execution order of our Activity.
+We can now apply this logic to work out the platform independent execution order of our Activity. We can annotate our Activity DFD with a numeric sequence as shown below:
+
+[[images/mint-sm-meta-action-tn-3-image-120.png]]
+
+All of the one's can execute immediately, in any order. We can see that the order doesn't matter since there are no data dependencies among those actions.
+
+Any two action can execute as soon as it's related one(s) have completed. And, finally, there's a three in there which must execute last.
+
 
 
 
