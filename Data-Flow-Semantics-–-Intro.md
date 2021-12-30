@@ -117,4 +117,6 @@ Finally, we need to obtain a value for our `Time logged in` attribute. We've alr
 
 [[images/mint-sm-meta-action-tn-3-image-80.png]]
 
+In fact, we need two Actions! The one on the left produces a scalar value. But we need to create a table value with the `Time logged in` attribute as its header. So we add another action which binds the two together to yield our table value.
+
 
