@@ -135,6 +135,10 @@ Is represented like this:
 
 [[images/mint-sm-meta-action-tn-3-image-90.png]]
 
+Note that the table value flows are combined into a single table value as indicated by the little white box where they merge. It performs some relational magic behind the scenes.
+
+Having recoiled in horror at all of the tedium required to perform a simple migration and knowing that this is a such a common action, it sure would be nice to subsume all of this into a tidier package. And we will! But before we do that let's continue with the remainder of our Activity (we still have two signals to generate) and ponder our big question about execution order first. Then we'll do some cleanup.
+
 
 
 
