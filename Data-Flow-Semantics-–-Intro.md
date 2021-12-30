@@ -168,7 +168,7 @@ Some data inputs are considered to be available at all times. These are:
 
 These 'always available' inputs are depicted as an arrow or action with no source.
 
-All other data inputs emanate from some action and are not considered available until that action has completed execution.
+All other data inputs emanate from some Action within our Activity and are not considered available until that Action has completed execution.
 
 We can now apply this logic to work out the platform independent execution order of our Activity.
 
