@@ -119,4 +119,13 @@ Finally, we need to obtain a value for our `Time logged in` attribute. We've alr
 
 In fact, we need two Actions! The one on the left produces a scalar value. But we need to create a table value with the `Time logged in` attribute as its header. So we add another action which binds the two together to yield our table value.
 
+We can knit all of these pieces together to fully describe our subclass migration. So this statement:
+
+`>> On Duty Controller(Time logged in: Date.Now hms) &R3 my station`
+
+Is represented like this:
+
+[[images/mint-sm-meta-action-tn-3-image-90.png]]
+
+
 
