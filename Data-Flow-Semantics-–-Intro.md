@@ -202,6 +202,8 @@ We also have the situation where a decision is made in some action, be it a simp
 
 [[images/mint-sm-meta-action-tn-3-image-140.png]]
 
+Again, note that no data is being sent on these flows. In a mutual exclusion control branch only one will set to active. Once that happens all other branches and any downstream actions on those branches will be marked as complete (without ever executing).
+
 
 
 
