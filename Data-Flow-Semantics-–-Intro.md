@@ -182,6 +182,15 @@ Note that the three action isn't necessarily executed last. The lone signal gene
 
 Thus, execution order is based on data dependency only. Any given implementation must respect that sequence, but may otherwise shuffle the ordering around using concurrency or not as appropriate to the target platform.
 
+There's a bit more to the execution order, though. There are times when the data dependency is mediated by a change to data in the class model. Imagine that you have two actions A and B. A updates one or more attributes and references (via actions that update referential attributes). Action B needs to operate on this new data so it must wait for A to complete, but all the data B needs is in the class model. So how does Action B know when A has finished mucking up the model data? It doesn't need any specific data from A so there is no need for a data flow (scalar, table or instance reference) from A to B.
+
+[[images/mint-sm-meta-action-tn-3-image-130.png]]
+
+As shown above, we introduce the concept of a control flow. Unlike a data flow, no data at all is sent. The flow simply communicates a status of [ Ready | Not Ready ].  You could argue that it should send a boolean value named Ready which is either true or false, but the downstream action doesn't access any value. It just waits for the state to change so I would argue that setting a boolean variable that can be accessed transparently in the action language is confusing and unnecessary.
+
+We also have the situation where a decision is made in some action, be it a simple true false decision or a switch action considering multiple cases. 
+
+
 
 
 
