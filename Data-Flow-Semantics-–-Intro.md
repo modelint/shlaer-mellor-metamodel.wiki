@@ -196,7 +196,7 @@ This is how we might express the concept in Scrall:
 Scrall represents the dashed arrow with a named sequence token. In this case `1` is the name, but it could have just as easily been
 named `update completed`. A sequence token on the right is considered set when its associated action completes while a sequence token on the left indicates an action that may not start until the setting action completes.
 
-Modelers note: If you find you are writing actions with a lot of control dependencies, you probably just need to refactor and use more states!
+_Modelers note: If you find you are writing actions with a lot of control dependencies, you probably just need to refactor and use more states!_
  
 We also have the situation where a decision is made in some action, be it a simple true false decision or a switch action considering multiple cases. 
 
