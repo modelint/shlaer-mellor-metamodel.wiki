@@ -198,7 +198,10 @@ named `update completed`. A sequence token on the right is considered set when i
 
 _Modelers note: If you find you are writing actions with a lot of control dependencies, you probably just need to refactor and use more states!_
  
-We also have the situation where a decision is made in some action, be it a simple true false decision or a switch action considering multiple cases. 
+We also have the situation where a decision is made in some action, be it a simple true false decision or a switch action considering multiple cases. We can use a cross bar notation at the root of a control flow branch to indicate mutual exclusion as shown below:
+
+[[images/mint-sm-meta-action-tn-3-image-140.png]]
+
 
 
 
