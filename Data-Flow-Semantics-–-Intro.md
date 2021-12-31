@@ -182,7 +182,7 @@ Note that the three action isn't necessarily executed last. The lone signal gene
 
 Thus, execution order is based on data dependency only. Any given implementation must respect that sequence, but may otherwise shuffle the ordering around using concurrency or not as appropriate to the target platform.
 
-There's a bit more to the execution order, though. There are times when the data dependency is mediated by a change to data in the class model. Imagine that you have two actions A and B. A updates one or more attributes and references (via actions that update referential attributes). Action B needs to operate on this new data so it must wait for A to complete, but all the data B needs is in the class model. So how does Action B know when A has finished mucking up the model data? It doesn't need any specific data from A so there is no need for a data flow (scalar, table or instance reference) from A to B.
+There's a bit more to the execution order, though. There are times when the data dependency is mediated by a change to data in the class model. Imagine that you have two actions `Update location` and `Compute range`. `Update location` updates a couple of attributes. `Update location` needs to operate on this new data to compute a `range` value so it must wait for the upstream action to complete, but all the data the downstream action needs is in the class model. But there is no visible 'stream'! How does the `Compute range` action know when the `Update location` action has finished its update? The downstream action doesn't need any specific data from `Update location` so there is no need for a data flow (scalar, table or instance reference) between them.
 
 [[images/mint-sm-meta-action-tn-3-image-130.png]]
 
