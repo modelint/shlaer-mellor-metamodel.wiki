@@ -188,6 +188,11 @@ There's a bit more to the execution order, though. There are times when the data
 
 As shown above, we introduce the concept of a control flow. Unlike a data flow, no data at all is sent. The flow simply communicates a status of [ Ready | Not Ready ].  You could argue that it should send a boolean value named Ready which is either true or false, but the downstream action doesn't access any value. It just waits for the state to change so I would argue that setting a boolean variable that can be accessed transparently in the action language is confusing and unnecessary.
 
+This is how we might express the concept in Scrall:
+
+    the rover.(Destination, Speed) = (new dest, new speed) <1>
+    <1> the rover.Compute range()
+
 We also have the situation where a decision is made in some action, be it a simple true false decision or a switch action considering multiple cases. 
 
 
