@@ -1,3 +1,5 @@
+_mint.sm-meta.action.tn.4 / Version 1.0.0_
+
 A complete, executable Shlaer-Mellor domain is modeled in three facets: Class Model, State Models and Actions.
 
 When we talk about Actions we typically think about the computational text written inside of a State in its Activity compartment. Here is one such example taken from the Air Traffic Controller state machine in the book Models to Code (MTC).
