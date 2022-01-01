@@ -6,7 +6,7 @@ Andrew Mangogna has written an [excellent paper](https://github.com/modelint/shl
 
 ### Key Principles
 
-The most fundamental principle is that Shlaer-Mellor class models are an application of relational theory and relational theory is a branch of mathematics [MATHDP](https://link.springer.com/book/10.1007/978-1-4302-0348-3).
+The most fundamental principle is that Shlaer-Mellor class models are an application of relational theory and relational theory is a branch of mathematics [MATHDP](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources).
 
 #### An instance has a value for each of its attributes at all times
 
