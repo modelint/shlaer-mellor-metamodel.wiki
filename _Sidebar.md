@@ -2,7 +2,7 @@
 ---
 ### Class Model Subsystems
 
-#### [Class and Attribute Subsystem](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Class-and-Attribute-Subsystem-Class-Model)
+#### [[Class and Attribute Subsystem]]
 
 #### [[Relationship Subsystem]]
 ##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/relationship-subsystem/relationship-subsystem-cd.pdf)
