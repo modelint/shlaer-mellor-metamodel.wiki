@@ -41,18 +41,8 @@
 [[Action Subsystem Document Register]]
 ### Technical Notes
 #### [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-–-Intro)
-#### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-–-Intro)
+#### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note)
 #### [Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro)
-##### [Case 1: Straight Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/mint-sm-meta-action-tn-2-page-2-case1-straight-hop)
-##### [Case 2: To Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-2:-To-Association-Class-Hop)
-##### [Case 3: From Asymmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-3:-From-Asymmetric-Association-Class-Hop)
-#### [Case 4: From Symmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-4:-From-Symmetric-Association-Class-Hop)
-##### [Case 5: Symmetric Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-5:-Symmetric-Hop)
-##### [Case 6: Asymmetric Circular Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-6:-Asymmetric-Circular-Hop)
-##### [Case 7: Ordinal Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-7:-Ordinal-Hop)
-##### [Case 8: To Superclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-8:-To-Superclass-Hop)
-##### [Case 9: To Subclass Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-9:-To-Subclass-Hop)
-##### [Summary](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Summary)
 ##### [Hop Specification Reference](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Specification-Reference)
 ##### [Hop Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Actions)
 #### Flow Subsystem
