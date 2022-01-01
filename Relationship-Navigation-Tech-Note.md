@@ -1,3 +1,5 @@
+_mint.sm-meta.action.tn.2 / Version 1.0.0_
+
 Relationship navigation refers to the specification of a traversal path on the class model of some subject matter domain.
 
 Here we have three classes {A, B, C} and two associations {R1, R2}:
