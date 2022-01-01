@@ -5,9 +5,9 @@
 #### [[Class and Attribute Subsystem]]
 
 #### [[Relationship Subsystem]]
-##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/relationship-subsystem/relationship-subsystem-cd.pdf)
-##### Classes
-### State Metamodel
+
+### [[State Subsystem]]
+### [[Event Specification Subsystem]]
 ---
 ### [[Action Metamodel]]
 [[Action Subsystem Document Register]]
