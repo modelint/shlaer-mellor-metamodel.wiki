@@ -1,12 +1,12 @@
 ### [[Content Overview]]
 ---
-### Class Model Subsystems
+### Class Metamodel
 
 #### [[Class and Attribute Subsystem]]
 
 #### [[Relationship Subsystem]]
 ---
-### State Model Subsystems
+### State Metamodel
 #### [[State Subsystem]]
 #### [[Event Specification Subsystem]]
 ---
