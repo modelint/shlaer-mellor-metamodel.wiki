@@ -1,5 +1,5 @@
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-and-attribute-subsystem/class-attribute-subsystem-diagram.pdf)
-##### Classes
+##### Class descriptions
 + [[Alias]]
 + [[Aliased Class]]
 + [[Attribute]]
@@ -14,7 +14,7 @@
 + [[Non Specialized Class]]
 + [[Referential Attribute]]
 + [[Referential Role]]
-##### Relationships
+##### Relationship descriptions
 + [[R20]]
 + [[R21]]
 + [[R22]]
