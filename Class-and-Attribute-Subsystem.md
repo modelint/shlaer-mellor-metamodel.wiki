@@ -1,3 +1,5 @@
+This subsystem is a good starting point for understanding the class metamodel. Here the focus is on classes, attributes, identifiers, referential and derived attributes.
+
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-and-attribute-subsystem/class-attribute-subsystem-diagram.pdf)
 ##### Class descriptions
 + [[Alias]]
