@@ -10,7 +10,7 @@ The most fundamental principle is that Shlaer-Mellor class models are an applica
 
 #### An instance has a value for each of its attributes at all times
 
-To create an instance of a class you must supply a value for each of its attributes. In relational theory the concept of a 'null value' is an oxymoron. Null values result in a thing called Three Valued Logic which is problematic. To avoid these problems, relational theory supports two valued logic only.
+To create an instance of a class you must supply a value for each of its attributes. In relational theory the concept of a 'null value' is an oxymoron. Null values result in a thing called Three Valued Logic (3VL) [which is problematic](https://www.oreilly.com/library/view/sql-and-relational/9781449319724/ch04s04.html). To avoid these problems, relational theory supports two valued logic only.
 
 #### An instance reference is simply an identifier value
 
