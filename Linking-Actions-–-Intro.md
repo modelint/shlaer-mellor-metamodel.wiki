@@ -1,0 +1,3 @@
+This technical note explores the primitive actions necessary to create, update and delete references to instances on class model relationships.
+
+Andrew Mangogna has written an excellent paper laying the foundations for this work. We will begin from these principles and define the necessary actions to incorporate into our action language metamodel.
