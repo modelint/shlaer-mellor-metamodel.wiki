@@ -224,6 +224,18 @@ Now we recast our activity with the details of migration buried inside our new M
 
 [[images/mint-sm-meta-action-tn-3-image-170.png]]
 
+Some observations about what we are calling 'actions'.
+
+1. There appears to be a finite set of fundamental actions such as `signal` or `instance filter`.
+2. Composite actions can be built up from these fundamental actions to define commonly useful tasks, such as subclass migration
+3. User actions such as class methods, computations, cases, tests and so forth are also necessary components.
+
+But what is the finite set of fundamental actions? We're not going to answer that in this technical note, but we do need to propose a set. The point is that they exist and need to be identified.
+
+The subclass migration example _seems_ to suggest that we want the capability to create hierarchical data flow diagram. Incorrect!!! But that violates the Shlaer-Mellor principle of prohibiting arbitrary leveling. There are no arbitrary hierarchies in the class or state models for good reason.
+
+I would argue instead that while the migration example is built from a set of primitive actions, the end result is itself a standard metamodel defined action. User compositions are forbidden, but system supplied compositions are okay.
+
 
 
 
