@@ -220,11 +220,9 @@ As an exercise, let's revisit that subclass migration DFD and see if we can defi
 
 [[images/mint-sm-meta-action-tn-3-image-160.png]]
 
+Now we recast our activity with the details of migration buried inside our new Migrate subclass instance action.
 
-
-
-
-
+[[images/mint-sm-meta-action-tn-3-image-170.png]]
 
 
 
