@@ -1,1 +1,0 @@
-This subsystem is a good starting point for understanding the class metamodel. Here the focus is on classes, attributes, identifiers, referential and derived attributes.
