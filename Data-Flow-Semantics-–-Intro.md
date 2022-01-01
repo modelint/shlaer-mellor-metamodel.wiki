@@ -232,7 +232,7 @@ Some observations about what we are calling 'actions'.
 
 But what is the finite set of fundamental actions? We're not going to answer that in this technical note, but we do need to propose a set. The point is that they exist and need to be identified.
 
-The subclass migration example _seems_ to suggest that we want the capability to create hierarchical data flow diagram. Incorrect!!! But that violates the Shlaer-Mellor principle of prohibiting arbitrary leveling. There are no arbitrary hierarchies in the class or state models for good reason.
+The subclass migration example _seems_ to suggest that we want the capability to create hierarchical data flow diagram. Incorrect!!! It violates the Shlaer-Mellor principle of prohibiting arbitrary leveling. You don't have domains inside of domains, classes inside of classes or states inside of states. This characteristic is strategic and are key ensuring the 'ham sandwich' principle I proposed ages ago. It's the idea that two modelers working with the same requirements and information should converge on the same optimal model structure. As soon as you let modelers create arbitrary hierarchies (everybody will stack the hierarchy based on their own intuition and daily mood), uniformity goes out the window.
 
 I would argue instead that while the migration example is built from a set of primitive actions, the end result is itself a standard metamodel defined action. User compositions are forbidden, but system supplied compositions are okay.
 
