@@ -43,8 +43,9 @@
 #### [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-–-Intro)
 #### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note)
 #### [Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro)
-##### [Hop Specification Reference](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Specification-Reference)
-##### [Hop Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Actions)
+
+---
+
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
 ##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/navigation-subsystem/nav-cd.pdf)
