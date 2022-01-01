@@ -42,6 +42,7 @@
 ### Technical Notes
 #### [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-–-Intro)
 #### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-–-Intro)
+#### [Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro)
 ##### [Case 1: Straight Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/mint-sm-meta-action-tn-2-page-2-case1-straight-hop)
 ##### [Case 2: To Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-2:-To-Association-Class-Hop)
 ##### [Case 3: From Asymmetric Association Class Hop](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Case-3:-From-Asymmetric-Association-Class-Hop)
