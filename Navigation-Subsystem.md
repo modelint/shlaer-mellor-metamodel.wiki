@@ -3,7 +3,7 @@ What information is necessary to traverse from one set of instances to another a
 Relationship numbering range: R925-R849
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/navigation-subsystem/nav-cd.pdf)
-##### Classes
+##### Class descriptions
 + [[Association Class Hop]]
 + [[Association Hop]]
 + [[Asymmetric Circular Hop]]
@@ -20,7 +20,7 @@ Relationship numbering range: R925-R849
 + [[To Association Class Hop]]
 + [[To Superclass Hop]]
 + [[To Subclass Hop]]
-##### Relationships
+##### Relationship descriptions
 + [[R925]]
 + [[R926]]
 + [[R927]]
