@@ -41,6 +41,7 @@ _What is the minimum amount of information necessary to specify an unambiguous p
 For association relationships that are not formalized by association classes where each association connects two distinct classes, i.e non-reflexive associations, we can see that a sequence of relationship names, R1, R2, etc. following an initial instance set suffices.
 
 But what minimal set of information must we supply when we traverse a mix of generalization relationships, association classes, reflexive relationships and so forth?  Let’s find out!
+
 ### Case 1: Straight Hop
 
 Each hop in the path is specified by the relationship name (rnum)
@@ -71,6 +72,8 @@ In your action language you can express this semantic with two choices:
 
     `Aset/R1/R2/D`[[images/mint-sm-meta-action-tn-2-image-30.png]]
 
+### Case 2: To Association Class Hop
+
 In Scrall, you need to specify the destination association class name.
 
 When navigating to an association (reflexive or non-reflexive) formalized by an association class, there is more than one choice of destination. In this example, a traversal on R2 could lead to either C or D.
@@ -84,15 +87,29 @@ In your action language you can express this semantic with two choices:
 2. Just specify the destination class (Scrall does this):
     `Aset/R1/R2/D`[[images/mint-sm-meta-action-tn-2-image-40.png]]
 
+### Case 3: From Asymmetric Association Class Hop
+
 When navigating from an asymmetric (two distinct perspective) association formalized by an association class, there is more than one choice of destination starting from the association class and working outward.
 
-Starting from the association class it is necessary to specify either the destination class or perspective (verb phrase).[[images/mint-sm-meta-action-tn-2-image-50.png]]
+Starting from the association class it is necessary to specify either the destination class or perspective (verb phrase).
+
+### Case 4: From Symmetric Association Class Hop
+
+[[images/mint-sm-meta-action-tn-2-image-50.png]]
 
 A symmetric association features only one perspective. In the Territory adjacency example we say that a Territory is adjacent to another Territory. Saying that Brazil is adjacent to Venezuela is the same as saying that Venezuela is adjacent to Brazil.
 
-When an association class formalizes a symmetric reflexive association, there is only one way to hop from the association class and it is not necessary to specify a destination class or perspective.[[images/mint-sm-meta-action-tn-2-image-60.png]]
+When an association class formalizes a symmetric reflexive association, there is only one way to hop from the association class and it is not necessary to specify a destination class or perspective.
 
-A symmetric hop is similar to a straight hop except that the traversal leads back to the originating class. If only the relationship number is specified, this is assumed and no further information needs to be specified.[[images/mint-sm-meta-action-tn-2-image-70.png]]
+### Case 5: Symmetric Hop
+
+[[images/mint-sm-meta-action-tn-2-image-60.png]]
+
+A symmetric hop is similar to a straight hop except that the traversal leads back to the originating class. If only the relationship number is specified, this is assumed and no further information needs to be specified.
+
+### Case 6: Asymmetric Circular Hop
+
+[[images/mint-sm-meta-action-tn-2-image-70.png]]
 
 There are two directions of traversal when hopping an asymmetric reflexive association. Given an instance of Waypoint we can look for the previous visit or the next visit. In addition to the relationship number a perspective must be specified.
 
@@ -108,6 +125,7 @@ Or perhaps all Waypoints up ahead:
 
 The above examples are illustrated with Scrall syntax, but the semantic is that a circular hop additionally specifies [ first | last | all ]
 
+### Case 7: Ordinal Hop
 
 [[images/mint-sm-meta-action-tn-2-image-80.png]]
 
@@ -119,7 +137,11 @@ Instead of using referential attributes, an ordinal relationship uses a relation
 
 Traversal in one direction or the other requires the relationship name and either the next ascending or descending value as indicated by the perspective name.
 
-    next highest floor .= my floor/OR1/higher[[images/mint-sm-meta-action-tn-2-image-90.png]]
+    next highest floor .= my floor/OR1/higher
+
+### Case 8: To Superclass Hop
+
+[[images/mint-sm-meta-action-tn-2-image-90.png]]
 
 Hopping a generalization relationship from subclass to superclass requires only the relationship name.
 
@@ -129,11 +151,19 @@ For clarity, there is  no harm in adding the destination superclass name, but th
 
     Aset ..= Cset/R1/R2/A
 
-Note that it makes no sense anyway to hop across R2 from B to C. In a Shlaer-Mellor generalization subclass instance sets are always disjoint and you would threfore return the empty set. So assuming that the modeler wants to hop from a subclass to the superclass on a generalization is a safe bet.[[images/mint-sm-meta-action-tn-2-image-100.png]]
+Note that it makes no sense anyway to hop across R2 from B to C. In a Shlaer-Mellor generalization subclass instance sets are always disjoint and you would threfore return the empty set. So assuming that the modeler wants to hop from a subclass to the superclass on a generalization is a safe bet.
+
+### Case 9: To Subclass Hop
+
+[[images/mint-sm-meta-action-tn-2-image-100.png]]
 
 There is potential ambiguity when hopping from a superclass. It is therefore necessary to specify the subclass name.
 
-    Cset ..= Aset/R2/B/R1Now we are in a position to model the key entities necessary to specify traversal across the class model.
+    Cset ..= Aset/R2/B/R1
+
+### Summary
+
+Now we are in a position to model the key entities necessary to specify traversal across the class model.
 
 We do not specify any filtering of instances or selections beyond simple navigation. Selection and filtering is a distinct problem that can be combined with navigation.
 
