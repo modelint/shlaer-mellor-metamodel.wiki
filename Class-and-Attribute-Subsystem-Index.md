@@ -1,1 +1,31 @@
-index goes here
+#### [[Class and Attribute Subsystem]]
+##### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-and-attribute-subsystem/class-attribute-subsystem-diagram.pdf)
+##### Classes
++ [[Alias]]
++ [[Aliased Class]]
++ [[Attribute]]
++ [[Attribute In Derivation]]
++ [[Class]]
++ [[Derived Attribute]]
++ [[Identifier]]
++ [[Identifier Attribute]]
++ [[Independent Attribute]]
++ [[Modeled Identifier]]
++ [[Non Referential Attribute]]
++ [[Non Specialized Class]]
++ [[Referential Attribute]]
++ [[Referential Role]]
+##### Relationships
++ [[R20]]
++ [[R21]]
++ [[R22]]
++ [[R23]]
++ [[R24]]
++ [[R25]]
++ [[R26]]
++ [[R27]]
++ [[R28]]
++ [[R30]]
++ [[R31]]
++ [[R32]]
+---
