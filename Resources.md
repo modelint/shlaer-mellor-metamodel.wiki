@@ -19,7 +19,7 @@ Describe's Andrew's micca translation environment
 
 Specific notes on translating action language to micca actions
 
-[How to Draft](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/howto.pdf)
+[How to Translate xUML Models using micca draft](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/howto.pdf)
 
 This paper explores the problem of how ot formulate model level operations to create, delete and update relationship instances in Executable UML
 
