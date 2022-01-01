@@ -8,11 +8,13 @@ The example above is a State Activity and there are other possible uses of actio
 
 The action language is written in Scrall (an improved version since the MTC edition example). I will assume you are unfamiliar with it and explain the syntax as we proceed. The numbers just to the left of the state will serve as reference points for our discussion. Feel free to re-imagine the text in whatever action language you currently use. The syntax of any particular action language will quickly become irrelevant though since we are going to focus on the underlying execution and data flow semantics.
 
+### Key questions
+
 In other words, we want to answer a few broad questions:
 
-1. What exactly is an Action? For example: _How many Actions are in our example state activity? What are they?_
-2. In what order must they execute? We want the execution order required on all platforms, not some arbitrary ordering.
-3. How do Actions communicate and coordinate with one another?
+* What exactly is an Action? For example: _How many Actions are in our example state activity? What are they?_
+* In what order must they execute? We want the execution order required on all platforms, not some arbitrary ordering.
+* How do Actions communicate and coordinate with one another?
 
 In this technical note we won't come up with formal answers to these questions, but we hope to explore the questions as a precursor to incorporating a formal solution in our Action Language Metamodel.
 
@@ -209,6 +211,11 @@ There is also the possibility of using a data flow to output a boolean value. Th
 [[images/mint-sm-meta-action-tn-3-image-150.png]]
 
 The first action compares two values and flows a scalar true typed as boolean which happens to be true. The `Too low?` action issues a `Pull up` control signal if it receives a true value. The false case does not issue a control signal since no action needs to be taken. Even though there is only one possible action result, we must still mark the control flow with a cross bar. This tells us that if the `Pull up` condition is not selected, the control flow expires. This keeps us `Send warning` action from waiting for a ready state in the control flow if the `Too low` value is false.
+
+At this point we've explored two of the big questions we introduced at the beginning of this note. We have an idea of how actions communicate (via typed scalar flows, table flows and instance flows which are just a special case of table flows). They also coordinate using control flows when data dependency can't be established by data flows alone. We now put our focus on how to define an action.
+
+### What is an action, really?
+
 
 
 
