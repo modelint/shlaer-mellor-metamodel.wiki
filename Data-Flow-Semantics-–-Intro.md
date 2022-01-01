@@ -216,6 +216,12 @@ At this point we've explored two of the big questions we introduced at the begin
 
 ### What is an action, really?
 
+As an exercise, let's revisit that subclass migration DFD and see if we can define a general purpose subclass migration action. We take the complete activity from our `Logging in' state and draw a box around all the actions relevant to the migration task. Then we summarize the necessary inputs and outputs and we come up with this:
+
+[[images/mint-sm-meta-action-tn-3-image-160.png]]
+
+
+
 
 
 
