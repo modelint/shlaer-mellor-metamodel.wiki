@@ -1,18 +1,15 @@
 ### [[Content Overview]]
 ---
-### The Class Metamodel
 ### Class Model Subsystems
 
 #### [[Class and Attribute Subsystem]]
 
 #### [[Relationship Subsystem]]
 ---
-### The State Metamodel
 ### State Model Subsystems
 #### [[State Subsystem]]
 #### [[Event Specification Subsystem]]
 ---
-### The Action Metamodel
 ### [[Action Metamodel]]
 [[Action Subsystem Document Register]]
 ### Technical Notes
