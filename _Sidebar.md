@@ -10,7 +10,7 @@
 #### [[State Subsystem]]
 #### [[Event Specification Subsystem]]
 ---
-### [[Action Metamodel]]
+### Action Metamodel
 [[Action Subsystem Document Register]]
 ### Technical Notes
 #### [1 Action Data Flow Diagrams](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Action-Data-Flow-Diagrams-Tech-Note)
