@@ -43,7 +43,7 @@
 #### [1 Action Data Flow Diagrams]()
 #### [2 Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note)
 #### [3 Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note)
-#### [4 Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro)
+#### [4 Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-Tech-Note)
 
 ---
 ### Action Language Subsystems
