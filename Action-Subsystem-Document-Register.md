@@ -35,7 +35,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
 | 1   | [Action Data Flow Diagrams](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/technical-notes/mint-sm-meta-action-tn-1.pdf) | Leon Starr | 2021-11-1 | 2021-11-24 | 0.1.1 | OmniGraffle |  
-| 2   | [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-–-Intro) | Leon Starr | 2021-12-21 | 2021-12-21 | 0.1.0 | OmniGraffle |
-| 3   | [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-–-Intro) | Leon Starr | 2021-12-26 | 2021-12-31 | 1.0.0 | OmniGraffle |
-| 4   | [Linking actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro) | Leon Starr | 2022-1-1 | 2022-1-1 | 0.1.0 | OmniGraffle |     
+| 2   | [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note) | Leon Starr | 2021-12-21 | 2021-12-21 | 0.1.0 | OmniGraffle |
+| 3   | [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note) | Leon Starr | 2021-12-26 | 2021-12-31 | 1.0.0 | OmniGraffle |
+| 4   | [Linking actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-Tech-Note) | Leon Starr | 2022-1-1 | 2022-1-1 | 0.1.0 | OmniGraffle |     
 
