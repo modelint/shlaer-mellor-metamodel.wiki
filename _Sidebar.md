@@ -5,7 +5,8 @@
 #### [[Class and Attribute Subsystem]]
 
 #### [[Relationship Subsystem]]
-
+---
+### State Model Subsystems
 #### [[State Subsystem]]
 #### [[Event Specification Subsystem]]
 ---
