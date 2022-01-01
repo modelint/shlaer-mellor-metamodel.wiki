@@ -40,9 +40,9 @@
 ### [[Action Metamodel]]
 [[Action Subsystem Document Register]]
 ### Technical Notes
-#### [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-–-Intro)
-#### [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note)
-#### [Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro)
+#### [1 Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-–-Intro)
+#### [2 Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note)
+#### [3 Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-–-Intro)
 
 ---
 
