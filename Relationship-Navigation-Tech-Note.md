@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.2 / Version 1.0.0_
+_mint.sm-meta.action.tn.2 / Leon Starr / Version 1.0.0_
 
 Relationship navigation refers to the specification of a traversal path on the class model of some subject matter domain.
 
