@@ -1,6 +1,5 @@
 ### [[Content Overview]]
 ---
-### [[Class Metamodel]]
 ### Class Model Subsystems
 
 #### [[Class and Attribute Subsystem]]
