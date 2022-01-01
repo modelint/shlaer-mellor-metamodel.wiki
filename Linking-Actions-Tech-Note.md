@@ -6,7 +6,11 @@ Andrew Mangogna has written an [excellent paper](https://github.com/modelint/shl
 
 ### Key Principles
 
+The most fundamental principle is that Shlaer-Mellor class models are an application of relational theory and relational theory is a branch of mathematics.
+
 #### An instance has a value for each of its attributes at all times
+
+To create an instance of a class you must supply a value for each of its attributes. In relational theory the concept of a 'null value' is an oxymoron. Null values result in a thing called Three Valued Logic which is problematic. To avoid these problems, relational theory supports two valued logic only.
 
 #### An instance reference is simply an identifier value
 
