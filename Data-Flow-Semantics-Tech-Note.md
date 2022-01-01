@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.3 / Version 1.0.0_
+_mint.sm-meta.action.tn.3 / Leon Starr / Version 1.0.0_
 
 A complete, executable Shlaer-Mellor domain is modeled in three facets: Class Model, State Models and Actions.
 
