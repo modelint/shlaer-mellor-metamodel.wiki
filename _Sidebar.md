@@ -19,7 +19,7 @@
 #### [4 Linking Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-Tech-Note)
 
 ---
-### Action Language Subsystems
+### Action Metamodel Subsystems
 
 #### Flow Subsystem
 #### [[Navigation Subsystem]]
