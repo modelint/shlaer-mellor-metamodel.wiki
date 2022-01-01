@@ -188,3 +188,8 @@ Hopping toward an Association Class requires specifying only the type of Hop and
 In addition to the relationship name, a perspective must be supplied on a Circular Hop that is  Asymmetric or Ordinal. You also need to supply the perspective when performing an Asymmetric Association Class Hop.
 
 And on a Straight Hop (from one class to another with or without an Association Class present) requires only specification of the relationship name.
+
+
+##### [Hop Specification Reference](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Specification-Reference)
+
+##### [Hop Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Hop-Actions)
