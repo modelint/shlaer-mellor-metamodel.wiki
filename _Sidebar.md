@@ -6,8 +6,8 @@
 
 #### [[Relationship Subsystem]]
 
-### [[State Subsystem]]
-### [[Event Specification Subsystem]]
+#### [[State Subsystem]]
+#### [[Event Specification Subsystem]]
 ---
 ### [[Action Metamodel]]
 [[Action Subsystem Document Register]]
