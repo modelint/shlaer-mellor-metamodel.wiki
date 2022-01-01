@@ -204,7 +204,12 @@ We also have the situation where a decision is made in some action, be it a simp
 
 Again, note that no data is being sent on these flows. In a mutual exclusion control branch only one will be set to ready status. Once that happens all other branches and any downstream actions on those branches will be marked as complete (without ever executing).
 
-There is also the possibility of using a data flow to output a boolean value. The action taking that boolean as input can then test it and react accordingly. In this scenario a data flow rather than a control flow is used.
+There is also the possibility of using a data flow to output a boolean value. The action taking that boolean as input can then test it and react accordingly. In this scenario a data flow rather than a control flow is used. Here is an example:
+
+[[images/mint-sm-meta-action-tn-3-image-150.png]]
+
+The first action compares two values and flows a scalar true typed as boolean which happens to be true. The `Too low?` action issues a `Pull up` control signal if it receives a true value. The false case does not issue a control signal since no action needs to be taken. Even though there is only one possible action result, we must still mark the control flow with a cross bar. This tells us that if the `Pull up` condition is not selected, the control flow expires. This keeps us `Send warning` action from waiting for a ready state in the control flow if the `Too low` value is false.
+
 
 
 
