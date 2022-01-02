@@ -69,4 +69,9 @@ We just need to update the referential attribute value which suggests a primitiv
 
 [[images/mint-sm-meta-action-tn-4-image-50.png]]
 
+This is a common usage, so we propose a composite action:
+
+[[images/mint-sm-meta-action-tn-4-image-60.png]]
+
+
 
