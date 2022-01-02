@@ -99,4 +99,6 @@ We'll call an association formalized by an association class an `associative rel
 
 The same principles apply, but we need to manage the references a bit differently. Let's use this example going forward:
 
+[[images/mint-sm-meta-action-tn-4-image-80.png]]
+
 
