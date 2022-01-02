@@ -93,4 +93,4 @@ And the Scrall could be:
 
 The `!*` symbol means 'delete' and it is applied to the `deactivated cz` instance flow.
 
-
+### Association class reference
