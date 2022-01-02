@@ -28,4 +28,10 @@ _LS: There is a disagreement in terminology between Andrew and myself. Andrew de
 
 The concept of creating 'links' between instances is not valid. All you can do is set the values of referential attributes in such a way as to refer to some other instance.
 
+### Primitive Actions
+
+Now let's move on to the defining our primitive actions.
+
+#### Creating a reference on a simple assocation
+
 
