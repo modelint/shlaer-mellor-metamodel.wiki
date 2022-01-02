@@ -67,3 +67,6 @@ Right, but what if we want to hand off a `Control Zone` to a different `On Duty 
 
 We just need to update the referential attribute value which suggests a primitive update action.
 
+[[images/mint-sm-meta-action-tn-4-image-50.png]]
+
+
