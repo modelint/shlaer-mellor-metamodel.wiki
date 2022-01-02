@@ -44,6 +44,10 @@ To accomplish this we don't need a separate create and link action. The create a
 
 [[images/mint-sm-meta-action-tn-4-image-20.png]]
 
+The Scrall for this could be:
+
+    *Control Zone( Name: cz name, Traffic: traffic quantity ) &R2 assigned controller
+
 Right, but what if we want to hand off a `Control Zone` to a different `On Duty Controller`? Do we need a re-link action? No we do not.
 
 We just need to update the referential attribute value which suggests a primitive update action.
