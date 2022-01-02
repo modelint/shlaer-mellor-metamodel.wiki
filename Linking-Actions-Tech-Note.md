@@ -79,5 +79,7 @@ The Scrall being:
 
 The 'Control Zone' to hand off is related to a different 'On Duty Controller'
 
+There is no need to unlink and relink. We simply update the value of a referential attribute and we're safely done,
+
 
 
