@@ -42,11 +42,18 @@ In the example below we must assign each `Control Zone` to some `On Duty Control
 
 To accomplish this we don't need a separate create and link action. The create action suffices since it must initialize all attributes of a class and this includes any referential attributes. Consequently, it is impossible to create an instance of `Control Zone` without simultaneously instantiating a reference on `R2`. This is a great way to preserve model integrity and one of the many features of the relational model of data.
 
+[[images/mint-sm-meta-action-tn-4-image-20.png]]
+
 Speaking of integrity, we do need to be careful when setting the value of that referential attribute. A referential attribute is constrained to hold a value that exists in a referenced instance. So `ATC7` must correspond to an instance of `On Duty Controller` with the same value in its `ID` attribute.
 
 Rather than requiring that the user manipulate the value directly, we will need another primitive action that takes the association name `R2` and the referenced instance as input to yield that referential attribute value.
 
-[[images/mint-sm-meta-action-tn-4-image-20.png]]
+[[images/mint-sm-meta-action-tn-4-image-30.png]]
+
+We can knit the two together like so:
+
+
+[[images/mint-sm-meta-action-tn-4-image-40.png]]
 
 The Scrall for this could be:
 
