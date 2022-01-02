@@ -20,5 +20,7 @@ In practice, this means, among other things, that we cannot create an instance o
 
 When we talk about flowing a set of instance references what we actually mean is that we are flowing a populated table (relation) whose header matches an identifier of the associated class. In other words the header consists of a column for each attribute in the identifier. Each row of the table then refers to some instance of that class.
 
+Pointers, handles, links, etc are programming implementation concepts and do not exist in relational theory. You can reference an instance via an identifier value only.
+
 #### An instance may refer to some other instance by setting the values of its referential attributes
 
