@@ -14,7 +14,11 @@ To create an instance of a class you must supply a value for each of its attribu
 
  _The net of all this is that if nulls are present, then we’re certainly not talking about the relational model (I don’t know what we are talking about, but it’s not the relational model); the entire edifice crumbles, and all bets are off.  – C.J. Date_
 
+In practice, this means, among other things, that we cannot create an instance of a class that references an instance of some other class if that referenced instances does not exist.
+
 #### An instance reference is simply an identifier value
+
+When we talk about flowing a set of instance references what we actually mean is that we are flowing a populated table (relation) whose header matches an identifier of the associated class. In other words the header consists of a column for each attribute in the identifier. Each row of the table then refers to some instance of that class.
 
 #### An instance may refer to some other instance by setting the values of its referential attributes
 
