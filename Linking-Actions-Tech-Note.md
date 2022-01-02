@@ -59,7 +59,14 @@ The Scrall for this could be:
 
     *Control Zone( Name: cz name, Traffic: traffic quantity ) &R2 assigned controller
 
+The action language above brings in the non-referential attributes via input scalar flows (variables) `cz name` and `traffic quantity`. (Scrall forbids you from putting literal values in your action language) The `*` symbol means 'create' and the `&R2` clause specifies both the association name and the target instance reference (as named instance set flow).
+
+### Updating a reference on a simple association
+
 Right, but what if we want to hand off a `Control Zone` to a different `On Duty Controller`? Do we need a re-link action? No we do not.
 
 We just need to update the referential attribute value which suggests a primitive update action.
+
+[[images/mint-sm-meta-action-tn-4-image-50.png]]
+
 
