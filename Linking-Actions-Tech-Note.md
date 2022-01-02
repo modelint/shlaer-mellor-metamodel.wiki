@@ -87,4 +87,10 @@ On a simple association, deleting a reference is achieved by deleting the referr
 
 [[images/mint-sm-meta-action-tn-4-image-70.png]]
 
+And the Scrall could be:
+
+    !* deactivated cz  // Delete this control zone
+
+The `!*` symbol means 'delete' and it is applied to the `deactivated cz` instance flow.
+
 
