@@ -40,5 +40,5 @@ In the example below we must assign each `Control Zone` to some `On Duty Control
 
 [[images/mint-sm-meta-action-tn-4-image-10.png]]
 
-To accomplish this we don't need a separate create and link action. The create action suffices since must initialize all attributes of a class and this includes any referential attributes. Consequently, it is impossible to create an instance of `Control Zone` without simultaneously instantiating a reference on R2. This is a great way to preserve model integrity and one of the many features of the beauty of the relational model of data.
+To accomplish this we don't need a separate create and link action. The create action suffices since must initialize all attributes of a class and this includes any referential attributes. Consequently, it is impossible to create an instance of `Control Zone` without simultaneously instantiating a reference on R2. This is a great way to preserve model integrity and one of the many features of the relational model of data.
 
