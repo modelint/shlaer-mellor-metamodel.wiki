@@ -81,5 +81,10 @@ The 'Control Zone' to hand off is related to a different 'On Duty Controller'
 
 There is no need to unlink and relink. We simply update the value of a referential attribute and we're safely done,
 
+#### Deleting a reference on a simple association
+
+On a simple association, deleting a reference is achieved by deleting the referring instance. So all we need is a simple delete instance action.
+
+[[images/mint-sm-meta-action-tn-4-image-70.png]]
 
 
