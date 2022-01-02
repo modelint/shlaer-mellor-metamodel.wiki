@@ -73,5 +73,11 @@ This is a common usage, so we propose a composite action:
 
 [[images/mint-sm-meta-action-tn-4-image-60.png]]
 
+The Scrall being:
+
+    handoff czone &R2 new controller
+
+The 'Control Zone' to hand off is related to a different 'On Duty Controller'
+
 
 
