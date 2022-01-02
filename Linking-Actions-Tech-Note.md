@@ -34,6 +34,6 @@ Now let's move on to the defining our primitive actions.
 
 #### Creating a reference on a simple association
 
-[[images/mint-sm-meta-action-tn-3-image-10.png]]
+[[images/mint-sm-meta-action-tn-4-image-10.png]]
 
 
