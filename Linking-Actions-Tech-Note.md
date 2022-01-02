@@ -32,6 +32,8 @@ The concept of creating 'links' between instances is not valid. All you can do i
 
 Now let's move on to the defining our primitive actions.
 
-#### Creating a reference on a simple assocation
+#### Creating a reference on a simple association
+
+[[images/mint-sm-meta-action-tn-3-image-10.png]]
 
 
