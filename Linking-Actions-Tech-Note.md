@@ -34,6 +34,11 @@ Now let's move on to the defining our primitive actions.
 
 #### Creating a reference on a simple association
 
+We'll refer to an association relationship that is not formalized by an association class as a 'simple association'.
+
+In the example below we must assign each `Control Zone` to some `On Duty Controller`. This means that if we create a new instance of `Control Zone` it must be assigned to an `On Duty Controller` immediately.
+
 [[images/mint-sm-meta-action-tn-4-image-10.png]]
 
+To accomplish this we don't need a separate create and link action. The create action must initialize all attributes of a class and this includes any referential attributes. Consequently, it is impossible to create an instance of `Control Zone` without simultaneously instantiating a reference on R2. This is a great way to preserve model integrity and one of the many features of the beauty of the relational model of data.
 
