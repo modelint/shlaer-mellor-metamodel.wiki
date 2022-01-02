@@ -93,4 +93,10 @@ And the Scrall could be:
 
 The `!*` symbol means 'delete' and it is applied to the `deactivated cz` instance flow.
 
-### Association class reference
+### Associative reference
+
+We'll call an association formalized by an association class an `associative relationship`. Andrew Mangogna came up with this term and it's a little less confusing than calling it an `association class association'!
+
+The same principles apply, but we need to manage the references a bit differently. Let's use this example going forward:
+
+
