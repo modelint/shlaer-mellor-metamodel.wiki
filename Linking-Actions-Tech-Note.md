@@ -102,3 +102,6 @@ The same principles apply, but we need to manage the references a bit differentl
 [[images/mint-sm-meta-action-tn-4-image-80.png]]
 
 Let's say that a `Vehicle` decides to change lanes. A target `Lane` is selected and now we want to relate them together. We do this by creating an instance of a `Lane Change`. Again, no special link action is required. But we don't want to do a simple create since we need to constrain our referential attribute values properly as we did with the simple association example. So we'll put together a combination of primitives and then define the appropriate composite action.  Here we go:
+
+[[images/mint-sm-meta-action-tn-4-image-80.png]]
+
