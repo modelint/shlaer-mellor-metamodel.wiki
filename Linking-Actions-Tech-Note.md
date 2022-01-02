@@ -22,7 +22,7 @@ When we talk about flowing a set of instance references what we actually mean is
 
 Pointers, handles, and such are programming implementation concepts and do not exist in relational theory. You can reference an instance via an identifier value only.
 
-LS: There is a disagreement in terminology between Andrew and myself. Andrew defines an instance reference as a relation with a set of rows and thus potential references to multiple instances of the same class. I use the term 'instance reference set' for this concept and reserve 'instance reference' to refer to a single instance. I believe this is just a dispute over terminology and will stick to my definition in construction of the action language metamodel (unless convinced otherwise!)
+_LS: There is a disagreement in terminology between Andrew and myself. Andrew defines an instance reference as a relation with a set of rows and thus potential references to multiple instances of the same class. I use the term 'instance reference set' for this concept and reserve 'instance reference' to refer to a single instance. I believe this is just a dispute over terminology and will stick to my definition in construction of the action language metamodel (unless convinced otherwise!)_
 
 #### An instance may refer to some other instance by setting the values of its referential attributes
 
