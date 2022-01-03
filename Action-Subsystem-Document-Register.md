@@ -38,6 +38,6 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | 2   | [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note) | Leon Starr | 2021-12-21 | 2021-12-21 | 0.1.0 | OmniGraffle |
 | 3   | [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note) | Leon Starr | 2021-12-26 | 2021-12-31 | 1.0.0 | OmniGraffle |
 | 4   | [Linking actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-Tech-Note) | Leon Starr | 2022-1-1 | 2022-1-3 | 0.2.0 | OmniGraffle |
-| 5   | [Linking actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-Tech-Note) | Leon Starr | 2022-1-3 | 2022-1-3 | 0.1.0 | OmniGraffle |
+| 5   | [Instance creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Linking-Actions-Tech-Note) | Leon Starr | 2022-1-3 | 2022-1-3 | 0.1.0 | OmniGraffle |
      
 
