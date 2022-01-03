@@ -121,7 +121,11 @@ In Scrall we could write:
 
 In the action language above we use an assignment statement to capture an instance reference to the newly created instance of `Lane Change`.
 
-Alternatively, we could fire off create event with similar information:
+Alternatively, we could fire off an asynchronous creation event from a local Vehicle instance with similar information:
+
+    Initiate lane change( Initiation: Date.Now hms() ) -> *Lane Change &R5 me, target lane
+
+In the example Scrall above `me` is a keyword that provides an instance reference to the local vehicle instance.
 
     
 
