@@ -149,7 +149,9 @@ And we already have a delete primitive if we want to delete the association clas
 
 ### Generalization relationship actions
 
+Updating a reference within a generalization is handled by the migration actions described in the [[Data Flow Semantics Tech Note]].
 
+That just leaves the problems of creating and deleting a generalization.
 
     
 
