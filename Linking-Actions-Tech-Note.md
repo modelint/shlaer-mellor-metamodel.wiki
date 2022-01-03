@@ -107,10 +107,30 @@ Let's say that a `Vehicle` decides to change lanes. A target `Lane` is selected 
 
 To create an instance of the association class we'll need a reference to each side of the association. It is helpful to have a way to refer to these sides and I have adopted the convention of calling them T and P since the Southpark characters [Terrance and Phillip](https://en.wikipedia.org/wiki/List_of_recurring_South_Park_characters#Terrance_and_Phillip) are similarly separate, yet indistinct.
 
-Now we can couple this primitive with the create action and then, let's go one step further and box them up into a useful composite action.
+Now we can couple this primitive with the create action...
 
 [[images/mint-sm-meta-action-tn-4-image-100.png]]
 
+...and then, let's go one step further and box them up into a useful composite action:
 
+[[images/mint-sm-meta-action-tn-4-image-110.png]]
 
+In Scrall we could write:
+
+    lc .= my vehicle &R5 target lane, *Lane Change( Initiation: Date.Now hms() )
+
+In the action language above we use an assignment statement to capture an instance reference to the newly created instance of `Lane Change`.
+
+Alternatively, we could fire off an asynchronous creation event from a local Vehicle instance with similar information:
+
+    Initiate lane change( Initiation: Date.Now hms() ) -> *Lane Change &R5 me, target lane
+
+In the example Scrall above `me` is a keyword that provides an instance reference to the local vehicle instance.
+
+In both cases, we provide the same information and leave it up to the composite action to implicitly set the association class referential attributes correctly.
+
+### Updating an associative relationship
+
+Continuing with our example, let's say that we change our minds and decide to change to a different lane. We can handle this two ways. We could simply delete the association class instance and then create a different one. Or, we could leave the association class instance intact and simply update the target lane reference. The choice is up to the modeler so we need to accommodate both possibilities in our metamodel.
+    
 
