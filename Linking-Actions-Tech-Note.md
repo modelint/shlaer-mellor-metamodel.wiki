@@ -105,5 +105,7 @@ Let's say that a `Vehicle` decides to change lanes. A target `Lane` is selected 
 
 [[images/mint-sm-meta-action-tn-4-image-90.png]]
 
+To create an instance of the association class we'll need a reference to each side of the association. It is helpful to have a way to refer to these sides and I have adopted the convention of calling them T and P since the Southpark characters [Terrance and Phillip](https://en.wikipedia.org/wiki/List_of_recurring_South_Park_characters#Terrance_and_Phillip) are similarly separate, yet indistinct.
+
 
 
