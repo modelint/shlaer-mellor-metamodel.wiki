@@ -143,7 +143,9 @@ The Scrall for this example could be:
 
 Here we relate the vehicle, `my vehicle` to the new choice of lane, `alternate lane` using the same association class instance, `lc`.
 
-And we already have a delete primitive if we want to delete the association class, so we don't need anything further.
+And we already have a delete primitive if we want to delete the association class, so we don't need anything further. So we could do it with a statement like this in Scrall:
+
+    !*lc  // deletes the lane change instance
 
 ### Generalization relationship actions
 
