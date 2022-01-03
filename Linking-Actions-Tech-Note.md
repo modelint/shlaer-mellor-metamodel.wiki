@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.4 / Leon Starr / Version 0.1.0_
+_mint.sm-meta.action.tn.4 / Leon Starr / Version 0.2.0_
 
 This technical note explores the primitive actions necessary to create, update and delete references to instances on class model relationships.
 
