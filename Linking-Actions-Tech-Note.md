@@ -127,6 +127,6 @@ Alternatively, we could fire off an asynchronous creation event from a local Veh
 
 In the example Scrall above `me` is a keyword that provides an instance reference to the local vehicle instance.
 
-In both cases, we provide the same information and leave it up to the composite action to implicitly set the referential attributes correctly.
+In both cases, we provide the same information and leave it up to the composite action to implicitly set the association class referential attributes correctly.
     
 
