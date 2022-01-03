@@ -6,3 +6,6 @@ But what do we do with a class holding references across multiple relationships?
 
 Let's consider an example:
 
+[[images/mint-sm-meta-action-tn-5-image-10.png]]
+
+
