@@ -131,6 +131,9 @@ In both cases, we provide the same information and leave it up to the composite 
 
 ### Updating an associative relationship
 
-Continuing with our example, let's say that we change our minds and decide to change to a different lane. We can handle this two ways. We could simply delete the association class instance and then create a different one. Or, we could leave the association class instance intact and simply update the target lane reference. The choice is up to the modeler so we need to accommodate both possibilities in our metamodel.
+Continuing with our example, let's say that we change our minds and decide to enter a different lane. We can handle this two ways. We could simply delete the association class instance and then create a different one. Or, we could leave the association class instance intact and simply update the target lane reference. The choice is up to the modeler so we need to accommodate both possibilities in our metamodel.
+
+[[images/mint-sm-meta-action-tn-4-image-120.png]]
+
     
 
