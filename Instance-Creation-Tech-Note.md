@@ -8,6 +8,14 @@ Let's consider an example:
 
 [[images/mint-sm-meta-action-tn-5-image-10.png]]
 
+And we will populate it with the following scenario, performing a `Multi Lane Change` from lane 1 across to lane 4 via a sequence of `Single Lane Changes`.
+
+[[images/mint-sm-meta-action-tn-5-image-20.png]]
+
+We will use the Get simple reference, Get associative reference, and Create primitives defined in tn4. Here we string them together to instantiate a Multi Lane Change instance, which requires a reference to a Traversal Specification as well as our first Single Lane Change all in one Activity so that we maintain referential integrity.
+
+[[images/mint-sm-meta-action-tn-5-image-30.png]]
+
 The Scrall might look like this:
 
     mlc .= *Multi Lane Change( Turn direction: dir ) &R6 v, dest lane
