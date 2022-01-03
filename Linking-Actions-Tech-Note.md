@@ -131,11 +131,17 @@ In both cases, we provide the same information and leave it up to the composite 
 
 ### Updating an associative relationship
 
-Continuing with our example, let's say that we change our minds and decide to enter a different lane. We can handle this two ways. We could simply delete the association class instance and then create a different one. Or, we could leave the association class instance intact and simply update the target lane reference. The choice is up to the modeler so we need to accommodate both possibilities in our metamodel.
+Continuing with our example, let's say that we change our minds and decide to enter a different lane. We can handle this two ways. We could simply delete the association class instance and then create a different one. This is a good choice if we need to go back to an initial state (when the association class has a lifecycle) or if we need to gather a new set of non-referential attribute values. Otherwise, we could leave the association class instance intact and simply update the target lane reference. The choice is up to the modeler so we need to accommodate both possibilities in our metamodel.
 
 We can use two of our existing primitive actions to update the reference to the target lane. It turns out that our simple association primitives work since we are still referring from one class to another, with the only difference being that our referring class is an association class.
 
 [[images/mint-sm-meta-action-tn-4-image-120.png]]
+
+The Scrall for this example could be:
+
+    my vehicle &R5 alternate lane, lc
+
+Here we relate the vehicle, `my vehicle` to the new choice of lane, `alternate lane` using the same association class instance, `lc`.
 
 And we already have a delete primitive if we want to delete the association class, so we don't need anything further.
 
