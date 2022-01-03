@@ -117,7 +117,7 @@ Now we can couple this primitive with the create action...
 
 In Scrall we could write:
 
-   lc .= my vehicle &R5 target lane, *Lane Change( Initiation: Date.Now hms() )
+    lc .= my vehicle &R5 target lane, *Lane Change( Initiation: Date.Now hms() )
 
 In the action language above we use an assignment statement to capture an instance reference to the newly created instance of `Lane Change`.
 
