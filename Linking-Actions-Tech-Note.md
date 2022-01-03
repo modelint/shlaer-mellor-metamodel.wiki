@@ -115,3 +115,13 @@ Now we can couple this primitive with the create action...
 
 [[images/mint-sm-meta-action-tn-4-image-110.png]]
 
+In Scrall we could write:
+
+   lc .= my vehicle &R5 target lane, *Lane Change( Initiation: Date.Now hms() )
+
+In the action language above we use an assignment statement to capture an instance reference to the newly created instance of `Lane Change`.
+
+Alternatively, we could fire off create event with similar information:
+
+    
+
