@@ -16,11 +16,11 @@ We will use the Get simple reference, Get associative reference, and Create prim
 
 [[images/mint-sm-meta-action-tn-5-image-30.png]]
 
-The Scrall might look like this:
+The Scrall for all this could be written like so:
 
     mlc .= *Multi Lane Change( Turn direction: dir ) &R6 v, dest lane
     mlc &R8 spec
-    mlc &R7 start lane, *Single Lane Change( Target lane open: false, Max time exceeded: false ) 
+    mlc &R7 start lane, *Single Lane Change( Target lane open: false, Max time exceeded: false )
 
 
 
