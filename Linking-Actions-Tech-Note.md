@@ -137,6 +137,10 @@ We can use two of our existing primitive actions to update the reference to the 
 
 [[images/mint-sm-meta-action-tn-4-image-120.png]]
 
+And we already have a delete primitive if we want to delete the association class, so we don't need anything further.
+
+### Generalization relationship actions
+
 
 
     
