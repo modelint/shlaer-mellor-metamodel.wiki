@@ -22,5 +22,7 @@ The Scrall for all this could be written like so:
     mlc &R8 spec
     mlc &R7 start lane, *Single Lane Change( Target lane open: false, Max time exceeded: false )
 
+It seems that if we want to create an instance without any referential attributes (such as an instance of the `Traversal Specification` we need only the *Create* primitive.
 
+Otherwise, we need a *Get simple reference* or *Get associative reference* primitive action for each referenced association.
 
