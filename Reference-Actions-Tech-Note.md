@@ -182,7 +182,13 @@ And the Scrall can be:
 
 This is a bit awkward and we don't normally do it this way in Scrall, but it is helpful to visualize a direct text representation of our exploration thus far.
 
-But what happens when we have a multi level generalization?
+But what happens when we have a multi level generalization? Worse yet, what happens when we have a class participating as a subclass in more than one generalization?
+
+We want to ensure that when an instance of a class participating in one or more generalizations is deleted, it is the modeler's responsibility to ensure that all related super and subclasses through all connected generalizations are removed.
+
+That said, we can make use of our combined class and action language metamodels to ensure that everything that needs to be deleted is deleted and in the proper order. So if the modeler does not delete all related generalization instances, the error can be flagged. Also, the modeler can in some cases leave it to the metamodel behind the scenes to work out the correct order of deletion so that the awkward DFD and scrall above can be simplified.
+
+
 
     
 
