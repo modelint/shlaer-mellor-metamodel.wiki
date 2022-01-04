@@ -163,7 +163,8 @@ We don't need any new primitives to create super and subclass instances. But we 
 
 We could write Scrall for this like so:
 
-    *Off Duty Controller( Last shift ended: end of shift time ) &R1 *On Duty Controller( Name: atc name, Rating: atc rating )
+    *Off Duty Controller( Last shift ended: end of shift time ) &R1 \
+        *On Duty Controller( Name: atc name, Rating: atc rating )
 
 
 
