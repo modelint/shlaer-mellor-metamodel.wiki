@@ -188,8 +188,17 @@ We want to ensure that when an instance of a class participating in one or more 
 
 That said, we can make use of our combined class and action language metamodels to ensure that everything that needs to be deleted is deleted and in the proper order. So if the modeler does not delete all related generalization instances, the error can be flagged. Also, the modeler can in some cases leave it to the metamodel behind the scenes to work out the correct order of deletion so that the awkward DFD and scrall above can be simplified.
 
+For example, the actual Scrall might look like this instead:
 
+    !* off atc  // Superclass is automatically deleted
 
+alternately:
+
+    !* super atc // Subclass is automatically deleted
+
+Since the modeler has not specified otherwise, the resultant DFD in both examples above will correctly delete first the subclass and then the related superclass instances.
+
+Often the modeler will want to coordinate class specific activities on each instance as part of the deletion which will require more explicit action language invoking methods, sending asynchronous delete signals and so forth.
     
 
 
