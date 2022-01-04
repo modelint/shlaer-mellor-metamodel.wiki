@@ -153,5 +153,10 @@ Updating a reference within a generalization is handled by the migration actions
 
 That just leaves the problems of creating and deleting a generalization.
 
+Let's start by creating an instance of an `Off Duty Controller` in our `Air Traffic Controller` generalization.
+
+[[images/mint-sm-meta-action-tn-4-image-130.png]]
+
+
     
 
