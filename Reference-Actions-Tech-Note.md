@@ -176,7 +176,9 @@ Here we combine the **Navigate** and **Delete** primitives with some necessary s
 
 And the Scrall can be:
 
-    !* off atc, off atc/R1
+    atc super .= off atc/R1
+    !* off atc <1>
+    <1> !* atc super
 
 But what happens when we have a multi level generalization?
 
