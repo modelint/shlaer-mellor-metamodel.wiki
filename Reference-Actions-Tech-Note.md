@@ -172,10 +172,13 @@ Now let's delete the very same instance:
 
 [[images/mint-sm-meta-action-tn-4-image-150.png]]
 
+Here we combine the **Navigate** and **Delete** primitives with some necessary sequencing. It is critical that we first navigate to the superclass from the subclass instance. Having both instances to delete, we first delete the subclass since it holds a reference to the superclass. Only then can we safely delete the superclass. This sequence maintains referential attribute integrity.
 
 And the Scrall can be:
 
     !* off atc, off atc/R1
+
+But what happens when we have a multi level generalization?
 
     
 
