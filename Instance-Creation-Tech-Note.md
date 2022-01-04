@@ -1,6 +1,6 @@
 _mint.sm-meta.action.tn.5 / Leon Starr / Version 0.1.0_
 
-In the [Reference actions: tn4](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reference-Actions-Tech-Note) we saw how a creation action can be combined with a single get reference primitive to create a new instance with a reference to some other instance.
+In the [Reference actions: tn.4](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reference-Actions-Tech-Note) we saw how a creation action can be combined with a single get reference primitive to create a new instance with a reference to some other instance.
 
 But what do we do with a class holding references across multiple relationships?
 
