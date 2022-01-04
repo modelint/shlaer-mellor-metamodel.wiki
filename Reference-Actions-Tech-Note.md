@@ -163,10 +163,17 @@ We don't need any new primitives to create super and subclass instances. But we 
 
 We could write Scrall for this like so:
 
-    *Off Duty Controller( Last shift ended: end of shift time ) &R1 \
+    odc .= *Off Duty Controller( Last shift ended: end of shift time ) &R1 \
         *On Duty Controller( Name: atc name, Rating: atc rating )
 
-The execution order in either representation is driven by data dependencies, so the `On Duty Controller` instance must be created first since all of its data is initially available, followed by the `Get reference` action followed by the subclass create action.
+The execution order in either representation is driven by data dependencies, so the `On Duty Controller` instance must be created first since all of its data is initially available, followed by the `Get reference` action followed by the subclass create action. The instance flow output for the subclass is assigned in the Scrall snippet since it is closest to the assignment operator, in case you were wondering.
+
+Now let's delete the very same instance:
+
+[[images/mint-sm-meta-action-tn-4-image-150.png]]
+
+    
+
 
 
 
