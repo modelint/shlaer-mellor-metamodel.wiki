@@ -157,6 +157,15 @@ Let's start by creating an instance of an `Off Duty Controller` in our `Air Traf
 
 [[images/mint-sm-meta-action-tn-4-image-130.png]]
 
+We don't need any new primitives to create super and subclass instances. But we must take care to create the superclass first and then flow a reference to it to the subclass so that we have all our attribute values ready for each create action.
+
+[[images/mint-sm-meta-action-tn-4-image-140.png]]
+
+We could write Scrall for this like so:
+
+    *Off Duty Controller( Last shift ended: end of shift time ) &R1 *On Duty Controller( Name: atc name, Rating: atc rating )
+
+
 
     
 
