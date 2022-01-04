@@ -180,6 +180,8 @@ And the Scrall can be:
     !* off atc <1>
     <1> !* atc super
 
+This is a bit awkward and we don't normally do it this way in Scrall, but it is helpful to visualize a direct text representation of our exploration thus far.
+
 But what happens when we have a multi level generalization?
 
     
