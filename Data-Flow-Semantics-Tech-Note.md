@@ -83,7 +83,7 @@ We don't because the subject matter required to build a logical comparison predi
 
 Next up:
 
-`>> On Duty Controller(Time logged in: Date.Now hms) &R3 my station`
+`>> On Duty Controller(Time logged in: Date.Now ymd hms tz) &R3 my station`
 
 To migrate a subclass instance we need to do the following:
 
