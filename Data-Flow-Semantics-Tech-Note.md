@@ -30,7 +30,7 @@ Here, an instance set variable named `my station` is assigned a reference to an 
 
 #### (2)
 
-`>> On Duty Controller(Time logged in: Date.Now hms) &R3 my station`
+`>> On Duty Controller(Time logged in: Date.Now ymd hm tz) &R3 my station`
 
 There's a lot to unpack in this statement (as is often the case in Scrall!). By the way, we will use the term 'statement' to refer to a line of action language. What constitutes a statement varies by action language and only has relevance when we express actions using a text notation. So the statement concept will NOT be part of our metamodel semantics.
 
@@ -83,7 +83,7 @@ We don't because the subject matter required to build a logical comparison predi
 
 Next up:
 
-`>> On Duty Controller(Time logged in: Date.Now ymd hms tz) &R3 my station`
+`>> On Duty Controller(Time logged in: Date.Now ymd hm tz) &R3 my station`
 
 To migrate a subclass instance we need to do the following:
 
