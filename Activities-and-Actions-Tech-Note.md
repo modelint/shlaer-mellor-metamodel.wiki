@@ -14,4 +14,14 @@ An Activity is a set of zero or more Actions and Flows. There are five defined a
 
 These are the only placed within a modeled domain where action language is used. An argument can be made that the Domain Operation activity is unnecessary, but it is defined as part of the original standard so we'll leave it in the metamodel for now.
 
-### Primitive Actions
+### Actions
+
+#### Reading attributes
+
+We can read the values of multiple attributes using the **Read attributes** primitive action.
+
+[[images/mint-sm-meta-action-tn-1-image-10.png]]
+
+This primitive action can read multiple attribute values of a single instance. Since instance data is populated as a class table, it makes sense that you would output a table value.
+
+Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive that extracts a single attribute of a single row table.
