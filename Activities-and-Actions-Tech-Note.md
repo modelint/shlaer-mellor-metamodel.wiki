@@ -4,4 +4,12 @@ Here we will take inventory of the different types of Activities as well as prim
 
 ### Activities
 
-An Activity is a set of zero or more Actions
+An Activity is a set of zero or more Actions and Flows. There are five defined as part of Shlaer-Mellor:
+
+* State Activity
+* Class Method
+* Domain Operation
+* External Entity Operation
+* Attribute Derivation
+
+These are the only placed within a modeled domain where action language is used.
