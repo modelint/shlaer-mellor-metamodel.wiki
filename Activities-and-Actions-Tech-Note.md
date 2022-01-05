@@ -24,6 +24,16 @@ We can read the values of multiple attributes using the **Read attributes** prim
 
 This primitive action can read multiple attribute values of a single instance. Since instance data is populated as a class table, it makes sense that you would output a table value.
 
+In Scrall we could assign the output to a table value flow:
+
+    atcinfo #= some atc.(Name, Rating)
+
+The table variable/flow `atcinfo` is a single row table with the headers `Name:Name` and `Rating:Experience Level`
+
 Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive that extracts one or more attributes of a single row table.
 
 [[images/mint-sm-meta-action-tn-1-image-20.png]]
+
+Here the Scrall would be:
+
+    atc name, atc rating = some atc.(Name, Rating)
