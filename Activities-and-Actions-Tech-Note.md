@@ -12,4 +12,4 @@ An Activity is a set of zero or more Actions and Flows. There are five defined a
 * External Entity Operation
 * Attribute Derivation
 
-These are the only placed within a modeled domain where action language is used.
+These are the only placed within a modeled domain where action language is used. An argument can be made that the Domain Operation activity is unnecessary, but it is defined as part of the original standard so we'll leave it in the metamodel for now.
