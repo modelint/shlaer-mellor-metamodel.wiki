@@ -36,4 +36,13 @@ Most of the time what you really want is a scalar value (no table heading, just 
 
 Here the Scrall would be:
 
+    atc name = some atc.Name
+
+We can extract multiple scalar values if we like:
+
+[[images/mint-sm-meta-action-tn-1-image-30.png]]
+
+And write in Scrall:
+
     atc name, atc rating = some atc.(Name, Rating)
+
