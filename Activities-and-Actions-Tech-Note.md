@@ -50,4 +50,6 @@ Since we often work with scalars we can condense these two primitives into a sin
 
 [[images/mint-sm-meta-action-tn-1-image-40.png]]
 
+#### Writing (updating) attributes
+
 
