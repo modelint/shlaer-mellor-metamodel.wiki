@@ -1,3 +1,5 @@
+_mint.sm-meta.action.tn.6 / Leon Starr / Version 0.3.0_
+
 What information is necessary to traverse from one set of instances to another across the class model?
 
 Relationship numbering range: R925-R849
