@@ -18,7 +18,7 @@
 #### [3 Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note)
 #### [4 Reference Actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reference-Actions-Tech-Note)
 #### [5 Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note)
-#### [6 Activities]((https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note))
+#### [6 Activities](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note)
 
 ### Models
 
