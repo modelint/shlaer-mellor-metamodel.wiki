@@ -10,7 +10,7 @@ The prefix for all documents in the Shlaer-Mellor metamodel Action Subsystem is:
 
 So, in the title block of a Technical Document document type, the full document id would be: `mint.sm-meta.action.td.2` for the Flow Subsystem Class Model
 
-## [Technical Notes](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/technical-notes)
+## Technical Notes
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
 
