@@ -10,6 +10,20 @@ The prefix for all documents in the Shlaer-Mellor metamodel Action Subsystem is:
 
 So, in the title block of a Technical Document document type, the full document id would be: `mint.sm-meta.action.td.2` for the Flow Subsystem Class Model
 
+## [Technical Notes](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/technical-notes)
+
+Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
+
+| #   | Title | Author | Creation | Modification | Version | Native |
+| :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
+| 1   | [Reading and Updating Attributes](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reading-and-Updating-Attributes-Tech-Note) | Leon Starr | 2022-1-5 | 2022-1-6 | 0.2.0 | OmniGraffle |  
+| 2   | [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note) | Leon Starr | 2021-12-21 | 2021-12-21 | 0.1.0 | OmniGraffle |
+| 3   | [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note) | Leon Starr | 2021-12-26 | 2021-12-31 | 1.0.0 | OmniGraffle |
+| 4   | [Reference actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reference-Actions-Tech-Note) | Leon Starr | 2022-1-1 | 2022-1-3 | 0.2.0 | OmniGraffle |
+| 5   | [Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note) | Leon Starr | 2022-1-3 | 2022-1-3 | 0.1.0 | OmniGraffle |
+| 6   | [Activities](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note) | Leon Starr | 2021-11-1 | 2022-1-6 | 0.2.0 | OmniGraffle |
+     
+
 ## Technical Documents
 
 Documents under formal review. Typically these are incorporated into code artifacts.
@@ -28,17 +42,5 @@ For class models, the **Other** column shows the relationship numbering range.
 
 
   
-## [Technical Notes](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/technical-notes)
 
-Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
-
-| #   | Title | Author | Creation | Modification | Version | Native |
-| :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [Reading and Updating Attributes](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reading-and-Updating-Attributes-Tech-Note) | Leon Starr | 2022-1-5 | 2022-1-6 | 0.2.0 | OmniGraffle |  
-| 2   | [Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note) | Leon Starr | 2021-12-21 | 2021-12-21 | 0.1.0 | OmniGraffle |
-| 3   | [Data Flow Semantics](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Data-Flow-Semantics-Tech-Note) | Leon Starr | 2021-12-26 | 2021-12-31 | 1.0.0 | OmniGraffle |
-| 4   | [Reference actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reference-Actions-Tech-Note) | Leon Starr | 2022-1-1 | 2022-1-3 | 0.2.0 | OmniGraffle |
-| 5   | [Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note) | Leon Starr | 2022-1-3 | 2022-1-3 | 0.1.0 | OmniGraffle |
-| 6   | [Activities](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note) | Leon Starr | 2021-11-1 | 2022-1-6 | 0.2.0 | OmniGraffle |
-     
 
