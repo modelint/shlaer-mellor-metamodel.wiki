@@ -61,7 +61,7 @@ The Scrall for this action could be:
     atc update table #= Rating: in.new rating, Eyesight correction: in.latest eyesight status
     atc to update.(Rating, Eyesight correction) = atc update table
 
-The above could have been written in one line without the need for an table variable, but it still looks a bit heavy handed. Unless we want that variable for some kind of table operation, which we don't in this case, it is easier to just apply the scalar values directly. We can use a sequence to apply each value to the correct class model attribute.
+The above could have been written in one line without the need for a table variable, but it still looks a bit heavy handed. Unless we want that variable for some kind of table operation, which we don't in this case, it is easier to just apply the scalar values directly. We can use a sequence to apply each value to the correct class model attribute.
 
 We can use a primitive to generate the table and then feed it into the update primitive. Going a step further, as we did with the update action, we can create a composite action that hides the table step as shown:
 
