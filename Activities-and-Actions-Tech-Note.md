@@ -52,4 +52,13 @@ Since we often work with scalars we can condense these two primitives into a sin
 
 #### Writing (updating) attributes
 
+We can use the update primitive introduced in tn4 to update any set of attributes belonging to the same class.
+
+[[images/mint-sm-meta-action-tn-1-image-50.png]]
+
+The Scrall for this action could be:
+
+    atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
+
+
 
