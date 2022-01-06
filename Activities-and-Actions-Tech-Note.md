@@ -61,4 +61,3 @@ The Scrall for this action could be:
     atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
 
 
-
