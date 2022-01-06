@@ -62,7 +62,7 @@ The Scrall for this action could be:
 
 To update using a sequence of scalar values and attribute names instead of a table, we can use a primitive to generate the table and then feed it into the update primitive. Going a step further, as we did with the update action, we can create a composite action that hides the table step as shown:
 
-[[images/mint-sm-meta-action-tn-1-image-50.png]]
+[[images/mint-sm-meta-action-tn-1-image-60.png]]
 
 
 
