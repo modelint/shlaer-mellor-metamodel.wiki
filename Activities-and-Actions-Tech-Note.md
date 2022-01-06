@@ -58,11 +58,14 @@ We can use the update primitive introduced in tn4 to update any set of attribute
 
 The Scrall for this action could be:
 
-    atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
+    atc to update.(Rating, Eyesight correction) = #(Rating: in.new rating, Eyesight correction: in.latest eyesight status)
 
 To update using a sequence of scalar values and attribute names instead of a table, we can use a primitive to generate the table and then feed it into the update primitive. Going a step further, as we did with the update action, we can create a composite action that hides the table step as shown:
 
 [[images/mint-sm-meta-action-tn-1-image-60.png]]
 
+Then we can simplify the Scrall to be:
+
+    atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
 
 
