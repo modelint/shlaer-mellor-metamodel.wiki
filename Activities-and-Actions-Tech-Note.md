@@ -60,4 +60,9 @@ The Scrall for this action could be:
 
     atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
 
+To update using a sequence of scalar values and attribute names instead of a table, we can use a primitive to generate the table and then feed it into the update primitive. Going a step further, as we did with the update action, we can create a composite action that hides the table step as shown:
+
+[[images/mint-sm-meta-action-tn-1-image-50.png]]
+
+
 
