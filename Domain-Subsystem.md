@@ -2,3 +2,6 @@ This subsystem is lumped in with the class metamodel though its scope is wider a
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/domain-subsystem/domain-subsystem-cd.pdf)
 ##### Class descriptions
+<to be added>
+##### Relationship descriptions
+<to be added>
