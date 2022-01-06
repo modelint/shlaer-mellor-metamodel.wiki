@@ -1,4 +1,6 @@
-Here we will take inventory of the different types of Activities as well as primitive and composite actions that must be formalized as part of the Action Metamodel.
+_mint.sm-meta.action.tn.6 / Leon Starr / Version 0.2.0_
+
+Where are actions specified in a modeled domain? State models usually come to mind first, but remember that we specify actions in class methods and other places as well. Here we will take inventory of the different types of Activities and the actions that are permitted or excluded in each.
 
 ### Activities
 
