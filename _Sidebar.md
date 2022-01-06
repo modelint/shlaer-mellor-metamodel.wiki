@@ -2,6 +2,8 @@
 ---
 ### Class Metamodel
 
+#### [[Domain Subsystem]]
+
 #### [[Class and Attribute Subsystem]]
 
 #### [[Relationship Subsystem]]
