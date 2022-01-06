@@ -1,22 +1,8 @@
 _mint.sm-meta.action.tn.1 / Leon Starr / Version 0.2.0_
 
-Here we will take inventory of the different types of Activities as well as primitive and composite actions that must be formalized as part of the Action Metamodel.
+Let's start simple by reading and writing values from and to class model attributes.
 
-### Activities
-
-An Activity is a set of zero or more Actions and Flows. There are five defined as part of Shlaer-Mellor:
-
-* State Activity
-* Class Method
-* Domain Operation
-* External Entity Operation
-* Attribute Derivation
-
-These are the only placed within a modeled domain where action language is used. An argument can be made that the Domain Operation activity is unnecessary, but it is defined as part of the original standard so we'll leave it in the metamodel for now.
-
-### Actions
-
-#### Reading attributes
+### Reading attributes
 
 We can read the values of multiple attributes using the **Read attributes** primitive action.
 
@@ -50,7 +36,7 @@ Since we often work with scalars we can condense these two primitives into a sin
 
 [[images/mint-sm-meta-action-tn-1-image-40.png]]
 
-#### Writing (updating) attributes
+### Writing (updating) attributes
 
 We can use the update primitive introduced in tn4 to update any set of attributes belonging to the same class.
 
