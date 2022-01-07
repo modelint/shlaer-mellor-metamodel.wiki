@@ -14,9 +14,11 @@ Subsystem range: 1-19
 + [[Element]]
 + [[Modeled Domain]]
 + [[Realized Domain]]
++ [[Spanning Element]]
 
 
 ##### Relationship descriptions
 + [[R7]]
 + [[R15]]
 + [[R16]]
++ [[R17]]
