@@ -12,6 +12,7 @@ Subsystem range: 1-19
 + [[Bridge]]
 + [[Domain]]
 + [[Element]]
++ [[Modeled Domain]]
 
 ##### Relationship descriptions
 + [[R7]]
