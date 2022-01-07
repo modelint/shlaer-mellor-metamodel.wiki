@@ -8,3 +8,20 @@ A Domain is a coherent, complete subject matter. It is as big as it needs to be 
 Each Domain is a black box with respect to any other. So a Class, Attribute, State or any other modeled component in one Domain is invisible to external Domains. Within a Domain, Subsystems are white boxes. For example, an Attribute in one Subsystem may be read directly by an Element in another Subsystem (even though this might not be a good general practice). An Instance in one Subsystem may receive and respond to Events from another Subsystem.
 
 Ideally, these interactions are minimized by carving up Subsystems in such a way that as few Relationships and collaboration paths are divided as possible.
+
+### Identifiers
+
+1. Name + Domain
+2. Alias + Domain
+
+### Attributes
+
+#### Name
+A descriptive name such as ‘Stores and Retrieval’.
+
+**Type**: Subsystem Name
+
+### Alias
+A short name used for labeling purposes. Originally defined in Shlaer-Mellor, as the keyletter, SAR, for example.
+
+**Type**: Subsystem Alias
