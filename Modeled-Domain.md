@@ -1,4 +1,4 @@
-There are many excellent (and not so excellent) modeling languages one can use to define all or part of a Domain. We define a 'modeled domain' as one that can be populated into a Shlaer-Mellor metamodel and, hence, a Shlaer-Mellor domain. From our metamodel's perspective, anything else is opaque and, hence, a Realized Domain instead. So whether you've built up a domain using C\+\+ or Simulink, it's all the same from our metamodel's perspective.
+There are many excellent (and not so excellent) modeling languages one can use to define all or part of a Domain. We define a _modeled domain_ as one that can be populated into a Shlaer-Mellor metamodel and, hence, a Shlaer-Mellor domain. From our metamodel's perspective, anything else is opaque and, hence, a Realized Domain instead. So whether you've built up a domain using C\+\+ or Simulink, it's all the same from our metamodel's perspective.
 
 [[images/domain-subsystem/modeled-domain-10.png]]
 
