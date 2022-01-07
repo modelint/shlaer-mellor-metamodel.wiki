@@ -15,6 +15,7 @@ Subsystem range: 1-19
 + [[Spanning Element]]
 + [[Subsystem]]
 + [[Subsystem Element]]
++ [[Subsystem Numbering Range]]
 
 
 ##### Relationship descriptions
