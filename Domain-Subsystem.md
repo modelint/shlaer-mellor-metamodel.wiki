@@ -1,4 +1,8 @@
+_mint.sm-meta.action.td.2 / Leon Starr / Version 2.2.0_
+
 This subsystem is lumped in with the class metamodel though its scope is wider and describes how all model elements within a domain are managed. We may split it out later, but keeping it here for now.
+
+Subsystem range: 1-19
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/domain-subsystem/domain-subsystem-cd.pdf)
 
