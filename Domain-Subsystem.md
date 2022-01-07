@@ -7,8 +7,6 @@ Subsystem range: 1-19
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/domain-subsystem/domain-subsystem-cd.pdf)
 
 ##### Class descriptions
-
-##### Class descriptions
 + [[Bridge]]
 + [[Domain]]
 + [[Element]]
