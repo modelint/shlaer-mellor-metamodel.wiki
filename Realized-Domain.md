@@ -3,3 +3,7 @@ A Domain defined using any modeling or programming language other than Shlaer-Me
 ### Identifiers
 
 1. Name
+
+### Attributes
+
+No non-referential attributes
