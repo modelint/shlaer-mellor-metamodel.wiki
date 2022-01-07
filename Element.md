@@ -1,4 +1,4 @@
-A Shlaer-Mellor model component confined and managed within a single Domain is known as an Element. This abstraction makes it possible to establish unique identity for all components of a Shlaer-Mellor model.
+A Shlaer-Mellor model component confined and managed within a single Domain is known as an _element_. This abstraction makes it possible to establish unique identity for all components of a Shlaer-Mellor model.
 
 It might appear that every conceivable model component should, therefore, be classified as a subclass of Element, but this is unnecessary. The uniqueness of an Attribute component, for example, is scoped within a Class, and therefore constrained to be within a single Domain. Most other model components are similarly scoped. Notable exceptions are Relationship, Class, Type and Constrained Loop. So each kind of Element has its own independent identity, outside the purview of anything else, within a Domain.
 
