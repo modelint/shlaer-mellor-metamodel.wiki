@@ -17,9 +17,14 @@ Same as above.
 The lowest value that may be assigned within the range.
 
 **Type**: Element Number based on Nominal
-Ceiling - constrained
 
-The highest value that may be assigned within the range. Must be greater than or equal to the Floor value. (In practice, a range of only one number is rarely useful, but there is no reason to prevent it).
+#### Ceiling
+
+The highest value that may be assigned within the range.
+
+**Constraint**: `>= Floor`
+
+Must be greater than or equal to the Floor value. (In practice, a range of only one number is rarely useful, but there is no reason to prevent it).
 
 **Type**: Element Number
 
