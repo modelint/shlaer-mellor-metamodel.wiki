@@ -1,6 +1,11 @@
 _mint.sm-meta.action.td.2 / Leon Starr / Version 0.5.0_
 
-
 Here we model data and control flows.
 
-An initial sketch of this subsystem is in progress.
+Relationship numbering range: R800-R824
+
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/flow-subsystem/flow-subsystem-cd.pdf)
+
+##### Class descriptions
+
+##### Relationship descriptions
