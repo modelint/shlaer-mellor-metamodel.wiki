@@ -10,7 +10,7 @@ Although it is usually bad practice, a Class of the same name may appear in two 
 #### Number
 Each Element is numbered uniquely within a Domain.
 
-Type: Nominal
+Type: Element Number based on Nominal
 
 ### Identifiers
 1. **Number** + **Domain**
