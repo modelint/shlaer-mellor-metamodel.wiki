@@ -20,3 +20,11 @@ Relationship numbering range: R800-R824
 
 
 ##### Relationship descriptions
++ [[800]]
++ [[801]]
++ [[802]]
++ [[803]]
++ [[804]]
++ [[806]]
++ [[807]]
++ [[808]]
