@@ -6,9 +6,11 @@ In practice, it is much more common to refer to Rnums than Cnums. That is probab
 
 ### Identifiers
 1. Floor + Subsystem + Domain
+
 Ranges may not overlap within a Domain.
 
 2. Ceiling + Subsystem + Domain
+
 Same as above.
 
 ### Attributes
