@@ -3,7 +3,7 @@ An Instance Flow communicates zero or more instance references. An instance refe
 The choice of the primary Identifier is an arbitrary convention since any identifier would do the job. There is nothing special about being ‘primary’ other than it provides us with an obvious choice. The only purpose of the data in any given Instance Flow tuple is to select a unique instance of the Class.
 
 ### Identifiers
-1. **ID** + **Activity** + **Domain**
+1. ID + Activity + Domain
 
 ### Attributes
 
