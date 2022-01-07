@@ -13,5 +13,6 @@ Relationship numbering range: R800-R824
 + [[Flow]]
 + [[Instance Flow]]
 + [[Multiple Instance Flow]]
++ [[Scalar Flow]]
 
 ##### Relationship descriptions
