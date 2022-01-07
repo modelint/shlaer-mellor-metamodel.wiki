@@ -7,5 +7,6 @@ Relationship numbering range: R800-R824
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/flow-subsystem/flow-subsystem-cd.pdf)
 
 ##### Class descriptions
++ [[Activity]]
 
 ##### Relationship descriptions
