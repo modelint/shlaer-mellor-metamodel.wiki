@@ -14,4 +14,4 @@ Although it is usually bad practice, a Class of the same name may appear in two 
 #### Number
 Each Element is numbered uniquely within a Domain.
 
-Type: Element Number based on Nominal
+**Type**: Element Number based on Nominal
