@@ -9,3 +9,20 @@ Each Domain is a black box with respect to any other Domain.  This means that no
 All Domains and interconnecting Bridges used to construct a single software system or project are typically drawn on a miUML domain chart. The same Domain may be reused in multiple systems / projects. In fact, this is an intended by product of domain based system partitioning.
 
 \* A Realized Domain won’t specify any Shlaer-Mellor Classes, but the general notion of structures or entities still applies.  A realized GUI package, for example, probably won’t supply an elevator cabin entity unless it is extraordinarily application specific.
+
+### Attributes
+
+#### Name
+
+A descriptive name that would appear on a domain chart, `Elevator Application` or `Graphical User Interface`, for example.
+
+Type: Domain Name
+
+#### Alias
+An abbreviated name used for labeling purposes, EVAPP or GUI, for example.
+
+Type: Domain Alias
+
+### Identifiers
+1. **Name**
+2. **Alias**
