@@ -1,0 +1,1 @@
+Domains can be quite large with dozens or even hundreds of classes. _Subsystems_ provide a way to partition a large Domain so that people and groups can work with manageable chunks of the problem. A Subsystem is a part of a Domain containing Classes, Relationships, State Machines, and their Activities. [\[MB\]]()
