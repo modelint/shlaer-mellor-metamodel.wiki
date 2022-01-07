@@ -10,6 +10,10 @@ All Domains and interconnecting Bridges used to construct a single software syst
 
 \* A Realized Domain won’t specify any Shlaer-Mellor Classes, but the general notion of structures or entities still applies.  A realized GUI package, for example, probably won’t supply an elevator cabin entity unless it is extraordinarily application specific.
 
+### Identifiers
+1. Name
+2. Alias
+
 ### Attributes
 
 #### Name
@@ -23,6 +27,3 @@ An abbreviated name used for labeling purposes, EVAPP or GUI, for example.
 
 Type: Domain Alias
 
-### Identifiers
-1. **Name**
-2. **Alias**
