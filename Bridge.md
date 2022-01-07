@@ -12,4 +12,11 @@ An initialization binding might involve the population and configuration of inst
 
 A compilation binding would be similar to initialization except that the population/configuration would result in the generation of header files and other code to implement the service.  Again, the service would run without the need, or only a minimal need, to interact with the client.
 
-To get any of these three scenarios to work, however, it will be necessary for the analyst/modeler to define mappings between elements of the client Domain and elements of the service Domain. Ideally, these mappings should be among metamodel elements. In practice, a mechanism for specifying these mappings is imperfectly provided and varies from one platform architecture to another, depending on the nature of both the application and platform. This mechanism usually consists of some combination of marking models and explicit bridging actions which are encoded directly in Executable UML action language.  That is because a universal, platform independent metamodel mapping system is yet to be defined. This is a future, and extremely important, Shlaer-Mellor project. For now, only the overall dependency from one Domain to another is modeled without any exposure of how the Bridge mechanics are defined.
+To get any of these three scenarios to work, however, it will be necessary for the analyst/modeler to define mappings between elements of the client Domain and elements of the service Domain. Ideally, these mappings should be among metamodel elements. In practice, a mechanism for specifying these mappings is imperfectly provided and varies from one platform architecture to another, depending on the nature of both the application and platform. This mechanism usually consists of some combination of marking models and explicit bridging actions which are encoded directly in Executable UML action language. That is because a universal, platform independent metamodel mapping system is yet to be defined. This is a future, and extremely important, Shlaer-Mellor project. For now, only the overall dependency from one Domain to another is modeled without any exposure of how the Bridge mechanics are defined.
+
+### Attributes
+
+No non-referential attributes.
+
+### Identifiers
+1. **Client** + **Service**
