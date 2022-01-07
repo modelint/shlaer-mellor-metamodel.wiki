@@ -1,6 +1,8 @@
 I am in the progress of migrating the miUML metamodel that I built back in 2006. I am converting the diagrams from Omnigraffle to Flatland and copying text in Pages to the Github wiki. In the process I will be re-thinking a lot of this work and modifying as I go.
 
-This is all going to take some time. Feel free to dive into the legacy folder if you want to take a look at PDFs of [the old miUML content](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/legacy-miuml). Just keep in mind that a lot of it may change as this beast comes together in 2022!
+This is all going to take some time.
+
+Feel free to dive into the legacy folder if you want to take a look at PDFs of [the old miUML content](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/legacy-miuml). Just keep in mind that a lot of it may change as this beast comes together in 2022!
 
 Here's what has migrated, at least partially, so far...
 
