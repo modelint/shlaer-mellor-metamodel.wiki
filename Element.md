@@ -6,11 +6,12 @@ An Element may not span from one Domain into another. The same Element may not b
 
 Although it is usually bad practice, a Class of the same name may appear in two different Domains. But each would be a distinct Element. Presumably, even though the Class names match, the meanings would differ significantly (Event in a Notification Domain vs. Event in a Music Concert application Domain, for example).
 
+### Identifiers
+1. Number + Domain
+
+
 ### Attributes
 #### Number
 Each Element is numbered uniquely within a Domain.
 
 Type: Element Number based on Nominal
-
-### Identifiers
-1. **Number** + **Domain**
