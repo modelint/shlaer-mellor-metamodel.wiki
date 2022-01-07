@@ -11,6 +11,7 @@ Subsystem range: 1-19
 ##### Class descriptions
 + [[Bridge]]
 + [[Domain]]
++ [[Element]]
 
 ##### Relationship descriptions
 + [[R7]]
