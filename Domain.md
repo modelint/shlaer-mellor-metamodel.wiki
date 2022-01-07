@@ -20,10 +20,10 @@ All Domains and interconnecting Bridges used to construct a single software syst
 
 A descriptive name that would appear on a domain chart, `Elevator Application` or `Graphical User Interface`, for example.
 
-Type: Domain Name
+**Type**: Domain Name
 
 #### Alias
 An abbreviated name used for labeling purposes, EVAPP or GUI, for example.
 
-Type: Domain Alias
+**Type**: Domain Alias
 
