@@ -8,7 +8,9 @@ Subsystem range: 1-19
 
 ##### Class descriptions
 
-<to be added>
+##### Class descriptions
++ [[Bridge]]
+
 
 ##### Relationship descriptions
 
