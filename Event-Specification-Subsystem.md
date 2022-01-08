@@ -10,6 +10,7 @@ _Note: The diagram above is legacy miUML and has not yet been converted to SM / 
 
 ##### Class descriptions
 + [[Event Specification]]
++ [[State Model Input]]
 
 ##### Relationship descriptions
 
