@@ -2,35 +2,35 @@ Here are some links to documents that inform the metamodel development.
 
 ## Books
 
-[MB] [Executable UML: A Foundation for Model Driven Architecture, Stephen Mellor, Mark Balcer, Addison-Wesley 2002](https://www.amazon.com/Executable-UML-Foundation-Model-Driven-Architecture/dp/0201748045/ref=sr_1_1?dchild=1&keywords=executable+UML&qid=1631492191&sr=8-1)
+##### [MB] [Executable UML: A Foundation for Model Driven Architecture, Stephen Mellor, Mark Balcer, Addison-Wesley 2002](https://www.amazon.com/Executable-UML-Foundation-Model-Driven-Architecture/dp/0201748045/ref=sr_1_1?dchild=1&keywords=executable+UML&qid=1631492191&sr=8-1)
 
-[HTBCM] Executable UML: How to Build Class Models, Leon Starr, Prentice-Hall, 2002
+##### [HTBCM] Executable UML: How to Build Class Models, Leon Starr, Prentice-Hall, 2002
 
-[SM1] Object-Oriented Systems Analysis, Modeling the World in Data, Sally Shlaer, Stephen J. Mellor, Yourdon Press, 1988
+##### [SM1] Object-Oriented Systems Analysis, Modeling the World in Data, Sally Shlaer, Stephen J. Mellor, Yourdon Press, 1988
 
-[MTC] [Models to Code, Leon Starr, Andrew Mangogna, Stephen Mellor](https://modelstocode.com)
+##### [MTC] [Models to Code, Leon Starr, Andrew Mangogna, Stephen Mellor](https://modelstocode.com)
 
 ##### [TTM] [Databases, Types, and The Relational Model: The Third Manifesto, C.J. Date, Hugh Darwen](https://www.dcs.warwick.ac.uk/~hugh/TTM/DTATRM.pdf)  <- _Links to the actual book as a downloadable PDF_
 
 
 
-[MATHDP] [Applied Mathematics for Database Professionals, Lex de Haan, Toon Koppelaars](https://link.springer.com/book/10.1007/978-1-4302-0348-3)
+##### [MATHDP] [Applied Mathematics for Database Professionals, Lex de Haan, Toon Koppelaars](https://link.springer.com/book/10.1007/978-1-4302-0348-3)
 
 ## Model Realization (Andrew Mangogna)
 
 
 Describe's Andrew's micca translation environment
 
-[Micca: Translating xUML Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micca.pdf)
+##### [Micca: Translating xUML Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micca.pdf)
 
 Specific notes on translating action language to micca actions
 
-[How to Translate xUML Models using micca draft](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/howto.pdf)
+##### [How to Translate xUML Models using micca draft](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/howto.pdf)
 
 This paper explores the problem of how ot formulate model level operations to create, delete and update relationship instances in Executable UML
 
-[Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
+##### [Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
 
 Andrew has some useful notes on implementing implicit bridges between a Remote Sensor Upload and a Bluetooth domain.
 
-[Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/upld_bleclient.pdf)
+##### [Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/upld_bleclient.pdf)
