@@ -4,7 +4,7 @@ Here we model the signal action which communicates with state machines5
 
 Relationship numbering range: R850-R874
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/flow-subsystem/flow-subsystem-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/signal-action-subsystem/signal-action-cd.pdf)
 
 ##### Class descriptions
 + [[Absolute Delivery Time]]
