@@ -1,0 +1,1 @@
+Something that can happen and can be detected on a given State Model is defined with an event specification. An occurrence of an Event Specification may be handled locally, on the State Model in which it is specified, or, only in the case of a Lifecycle Statechart, delegated to a Subclass’s State Model.
