@@ -8,6 +8,7 @@ Relationship numbering range: R800-R824
 
 ##### Class descriptions
 + [[Activity]]
++ [[Content]]
 + [[Control Flow]]
 + [[Data Flow]]
 + [[Flow]]
