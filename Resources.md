@@ -10,6 +10,8 @@ Here are some links to documents that inform the metamodel development.
 
 [MTC] [Models to Code, Leon Starr, Andrew Mangogna, Stephen Mellor](https://modelstocode.com)
 
+[TTM] [Databases, Types, and The Relational Model: The Third Manifesto, C.J. Date, Hugh Darwen]
+
 [MATHDP] [Applied Mathematics for Database Professionals, Lex de Haan, Toon Koppelaars](https://link.springer.com/book/10.1007/978-1-4302-0348-3)
 
 ## Model Realization (Andrew Mangogna)
