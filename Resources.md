@@ -10,7 +10,7 @@ Here are some links to documents that inform the metamodel development.
 
 [MTC] [Models to Code, Leon Starr, Andrew Mangogna, Stephen Mellor](https://modelstocode.com)
 
-[TTM] [Databases, Types, and The Relational Model: The Third Manifesto, C.J. Date, Hugh Darwen](https://www.dcs.warwick.ac.uk/~hugh/TTM/DTATRM.pdf)  <- _Links to the actual book as a downloadable PDF_
+##### [TTM] [Databases, Types, and The Relational Model: The Third Manifesto, C.J. Date, Hugh Darwen](https://www.dcs.warwick.ac.uk/~hugh/TTM/DTATRM.pdf)  <- _Links to the actual book as a downloadable PDF_
 
 
 
