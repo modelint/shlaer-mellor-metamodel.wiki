@@ -1,1 +1,0 @@
-Input may be flowed into a State Model as a parameter and (data) Type associated with an Event Specification.
