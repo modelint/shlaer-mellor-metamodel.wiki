@@ -14,7 +14,7 @@ Relationship numbering range: R850-R874
 + [[Instance Destination]]
 + [[Relative Delivery Time]]
 + [[Signal Action]]
-+ [[Supplied Parameter]]
++ [[Event Input]]
 
 
 ##### Relationship descriptions
