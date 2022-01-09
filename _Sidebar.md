@@ -6,15 +6,6 @@
 #### [[Domain Subsystem]]
 
 #### [[Class and Attribute Subsystem]]
-+ [[Process]]
-+ [[Flow]]
-+ [[Input Flow]]
-+ [[Output Flow]]
-+ [[Flow Specification]]
-+ [[Process Specification]]
-
-
-
 
 
 #### [[Relationship Subsystem]]
