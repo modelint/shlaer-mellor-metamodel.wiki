@@ -65,7 +65,7 @@ We'll propose a standard Action named **Instance filter** and illustrate its dat
 
 We're making up some graphical notation as we go along. Our goal is not to invent a usable data flow diagram notation for expressing actions. Our goal is to understand the underlying data flow semantics so that we can build a useful action language metamodel. Consequently, we won't be putting much thought into the graphical symbols other than to make their meanings clear and to be as precise as we can.
 
-We'll represent a modeled Class using a blue rectangle with a thick boundary.
+We'll represent a modeled Class using a blue DFD store symbol with a thick boundary.
 
 We'll represent a flow of instance references with double hollow arrows. We can use a single hollow arrow to indicate a Single Instance Flow which conveys zero or one instance reference.
 
