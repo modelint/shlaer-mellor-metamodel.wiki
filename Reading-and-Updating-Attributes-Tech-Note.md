@@ -14,7 +14,7 @@ In Scrall we could assign the output to a tuple:
 
     atcinfo |= some atc.(Name, Rating)
 
-The variable/flow `atcinfo` is a single row table (tuple) with the headers `Name:Name` and `Rating:Experience Level`. A tuple value will be shown as a flow terminating with a double bar.
+The variable/flow `atcinfo` is a single row table (tuple) with the headers `Name:Name` and `Rating:Experience Level`. A tuple value will be shown in our example data flow diagrams as a flow terminating with a double bar.
 
 Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive to extracts a scalar for a given attribute from the tuple.
 
