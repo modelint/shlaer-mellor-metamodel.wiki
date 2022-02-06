@@ -6,7 +6,7 @@ Let's start simple by reading and writing values from and to class model attribu
 
 We can read the values of multiple attributes using the **Read attributes** primitive action.
 
-[[images/mint-sm-meta-action-tn-1-image-10.png]]
+[[images/action/tn1-10.png]]
 
 This primitive action can read multiple attribute values of a single instance. Since instance data is populated as a class table, it makes sense that you would output a table value.
 
