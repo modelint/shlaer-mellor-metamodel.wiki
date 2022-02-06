@@ -12,7 +12,7 @@ This primitive action can read multiple attribute values of a single instance. S
 
 In Scrall we could assign the output to a table value flow:
 
-    atcinfo #= some atc.(Name, Rating)
+    atcinfo |= some atc.(Name, Rating)
 
 The table variable/flow `atcinfo` is a single row table (tuple) with the headers `Name:Name` and `Rating:Experience Level`. A tuple value will be shown as a flow terminating with a double bar.
 
