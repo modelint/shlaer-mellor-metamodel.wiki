@@ -26,7 +26,7 @@ Here the Scrall would be:
 
 To extract multiple scalar values we use an instance of the extract process for each value:
 
-[[images/mint-sm-meta-action-tn-1-image-30.png]]
+[[images/action/tn1-30.png]]
 
 And write in Scrall:
 
