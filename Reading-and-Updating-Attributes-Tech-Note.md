@@ -43,15 +43,18 @@ The Scrall for this action could be:
     atc update tuple |= Rating: in.new rating, Eyesight correction: in.latest eyesight status
     atc to update.(Rating, Eyesight correction) = atc update tuple
 
-The above could have been written in one line without the need for a tuple variable, but it still looks a bit heavy handed. Unless we want that variable for some kind of table operation, which we don't in this case, it is easier to just apply the scalar values directly. We can use a sequence to apply each value to the correct class model attribute.
+The above could have been written in one line without the need for an intermediate tuple variable, but it still looks a bit heavy handed. Unless we want that variable for some kind of table operation, which we don't in this case, it is easier to just apply the scalar values directly. We can use a sequence to apply each value to the correct class model attribute.
 
-We can use a primitive to generate the table and then feed it into the update primitive. Going a step further, as we did with the update action, we can create a composite action that hides the table step as shown:
+We can use a primitive to generate the tuple and then feed it into the update primitive.
 
 [[images/action/tn1-50.png]]
+
+In the usage example we take to input parameters and combine them into a tuple. A mapping from each flow name to a corresponding attribute name is specified so that the tuple can be constructed.
 
 Then we can simplify the Scrall to be:
 
     atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
 
+Going a step further, as we did with the update action, we can create a composite action that hides the tuple construction step as shown:
 
 [[images/action/tn1-60.png]]
