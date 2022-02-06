@@ -16,7 +16,7 @@ In Scrall we could assign the output to a table value flow:
 
 The table variable/flow `atcinfo` is a single row table (tuple) with the headers `Name:Name` and `Rating:Experience Level`. A tuple value will be shown as a flow terminating with a double bar.
 
-Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive that extract a scalar for a given attribute from the tuple.
+Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive to extracts a scalar for a given attribute from the tuple.
 
 [[images/action/tn1-20.png]]
 
