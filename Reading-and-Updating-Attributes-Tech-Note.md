@@ -40,7 +40,7 @@ We can use the update primitive introduced in tn4 to update any set of attribute
 
 The Scrall for this action could be:
 
-    atc update tuple #= Rating: in.new rating, Eyesight correction: in.latest eyesight status
+    atc update tuple |= Rating: in.new rating, Eyesight correction: in.latest eyesight status
     atc to update.(Rating, Eyesight correction) = atc update tuple
 
 The above could have been written in one line without the need for a table variable, but it still looks a bit heavy handed. Unless we want that variable for some kind of table operation, which we don't in this case, it is easier to just apply the scalar values directly. We can use a sequence to apply each value to the correct class model attribute.
