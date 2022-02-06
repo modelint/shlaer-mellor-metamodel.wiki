@@ -36,7 +36,7 @@ And write in Scrall:
 
 We can use the update primitive introduced in tn4 to update any set of attributes belonging to the same class.
 
-[[images/mint-sm-meta-action-tn-1-image-50.png]]
+[[images/action/tn1-40.png]]
 
 The Scrall for this action could be:
 
