@@ -54,3 +54,4 @@ Then we can simplify the Scrall to be:
     atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
 
 
+[[images/action/tn1-60.png]]
