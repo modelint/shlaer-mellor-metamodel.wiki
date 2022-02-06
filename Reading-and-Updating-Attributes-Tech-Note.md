@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.1 / Leon Starr / Version 0.3.0_
+_mint.sm-meta.action.tn.1 / Leon Starr / Version 0.3.1 / 22-2-6_
 
 Let's start simple by reading and writing values from and to class model attributes.
 
