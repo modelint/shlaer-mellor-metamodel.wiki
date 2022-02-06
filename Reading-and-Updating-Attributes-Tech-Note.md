@@ -47,7 +47,7 @@ The above could have been written in one line without the need for a tuple varia
 
 We can use a primitive to generate the table and then feed it into the update primitive. Going a step further, as we did with the update action, we can create a composite action that hides the table step as shown:
 
-[[images/mint-sm-meta-action-tn-1-image-60.png]]
+[[images/action/tn1-50.png]]
 
 Then we can simplify the Scrall to be:
 
