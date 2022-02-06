@@ -32,10 +32,6 @@ And write in Scrall:
 
     atc name, atc rating = some atc.(Name, Rating)
 
-Since we often work with scalars we can condense these two primitives into a single composite action like so:
-
-[[images/mint-sm-meta-action-tn-1-image-40.png]]
-
 ### Writing (updating) attributes
 
 We can use the update primitive introduced in tn4 to update any set of attributes belonging to the same class.
