@@ -49,7 +49,7 @@ We can use a primitive to generate the tuple and then feed it into the update pr
 
 [[images/action/tn1-50.png]]
 
-In the usage example we take to input parameters and combine them into a tuple. A mapping from each flow name to a corresponding attribute name is specified so that the tuple can be constructed.
+In the usage example we take two input parameters and combine them into a tuple. A mapping from each flow name to a corresponding attribute name is specified so that the tuple can be constructed.
 
 Then we can simplify the Scrall to be:
 
