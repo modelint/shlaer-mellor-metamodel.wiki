@@ -51,7 +51,7 @@ We can use a primitive to generate the tuple and then feed it into the update pr
 
 In the usage example we take two input parameters and combine them into a tuple. A mapping from each flow name to a corresponding attribute name is specified so that the tuple can be constructed.
 
-Then we can simplify the Scrall to be:
+The corresponding Scrall looks like this:
 
     atc to update.(Rating, Eyesight correction) = in.new rating, in.latest eyesight status
 
