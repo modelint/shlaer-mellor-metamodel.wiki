@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.1 / Leon Starr / Version 0.2.0_
+_mint.sm-meta.action.tn.1 / Leon Starr / Version 0.3.0_
 
 Let's start simple by reading and writing values from and to class model attributes.
 
@@ -14,9 +14,9 @@ In Scrall we could assign the output to a table value flow:
 
     atcinfo #= some atc.(Name, Rating)
 
-The table variable/flow `atcinfo` is a single row table with the headers `Name:Name` and `Rating:Experience Level`
+The table variable/flow `atcinfo` is a single row table (tuple) with the headers `Name:Name` and `Rating:Experience Level`
 
-Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive that extracts one or more attributes of a single row table.
+Most of the time what you really want is a scalar value (no table heading, just a single value). This can be achieved by adding a primitive that extract a scalar for a given attribute from the tuple.
 
 [[images/mint-sm-meta-action-tn-1-image-20.png]]
 
@@ -24,7 +24,7 @@ Here the Scrall would be:
 
     atc name = some atc.Name
 
-We can extract multiple scalar values if we like:
+To extract multiple scalar values we use an instance of the extract process for each value:
 
 [[images/mint-sm-meta-action-tn-1-image-30.png]]
 
