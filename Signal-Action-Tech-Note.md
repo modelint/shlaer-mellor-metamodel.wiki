@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.7 / Leon Starr / Version 0.1.0 / 22-2-7_
+_mint.sm-meta.action.tn.7 / Leon Starr / Version 0.1.1 / 22-2-8_
 
 A signal can be generated inside an Activity in one of three forms based on destination (or lack thereof):
 
