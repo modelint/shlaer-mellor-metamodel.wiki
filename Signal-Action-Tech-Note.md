@@ -69,3 +69,7 @@ The `Signal to assigner at delay' and 'Signal to assigner at time' variations of
 
 ### Signaling asynchronous instance creation
 
+To create a new instance via a creation signal, we need the name of the new instance's class, a value for each attribute of that class, the name of the event and any Event Parameter values to be received by the newly created instance.
+
+We do not send the initialization values as Event Parameters since the creation action will initialize all attribute values before the instance is able to do anything with incoming parameter values. Relationally speaking, there is no such thing as a partially created instance. Every tuple (table row) must have a value specified for each column at all times.
+
