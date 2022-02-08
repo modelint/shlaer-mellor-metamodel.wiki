@@ -33,4 +33,4 @@ If the destination flow is empty, zero signals are sent.
 
 ### Signalling with parameters
 
-If the Event Specification associated with a Signal defines a Signature that requires a set, possibly empty, of Event Parameters. A value must be supplied for each specified Event Parameter.
+If the Event Specification associated with a Signal requires any Event Parameters,a value must be supplied for each.
