@@ -13,4 +13,4 @@ Each of these three kinds of Signal may be dispatched immediately, at some desig
 Each generated Signal has an associated Signal Specification providing a signature requiring a set of Signal Parameters.
 Each Signal Parameter is typed as some Scalar, Instance Reference, Table, or Tuple.
 
-Technically speaking, the original Shlaer-Mellor documents don't specify any limitations on the type of data that might be associated with an event parameter. Here we are a bit more explicit. Shlaer-Mellor was, however, built on a relational foundation and all types mentioned here are consistent with relational theory.
+Technically speaking, the original Shlaer-Mellor documents don't specify any limitations on the type of data that might be associated with an event parameter. Here we are a bit more explicit. Shlaer-Mellor was, however, built on a relational foundation and all types mentioned here are consistent with relational theory [RTCP] [TTM].
