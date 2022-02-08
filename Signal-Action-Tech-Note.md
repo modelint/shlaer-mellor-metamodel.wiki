@@ -23,7 +23,7 @@ Here we take an example from the [Elevator Case Study](https://github.com/modeli
 
 [[images/action/tn7-10.png]]
 
-Notice that the signal action can operate on an instance set which means that zero, one or many instances, of the same class, may be supplied as destinations. Shlaer-Mellor Executable UML does not provide any facility for broadcasting the same signal to multiple instances and we are NOT introducing such a facility here.
+Notice that the signal action can operate on an instance reference set which means that zero, one or many instances, of the same class, may be supplied as destinations. Shlaer-Mellor Executable UML does not provide any facility for broadcasting the same signal to multiple instances and we are NOT introducing such a facility here.
 
 If multiple instances are supplied to a signal action, a separate signal is delivered to each destination instance. We are simply applying the single signal delivery operation for each destination.
 
