@@ -27,4 +27,6 @@ Notice that the signal action can operate on an instance reference set which mea
 
 If multiple instances are supplied to a signal action, a separate signal is delivered to each destination instance. We are simply applying the single signal delivery operation for each destination.
 
+_Note that the term 'destination floor' used in the elevator application example is a coincidence. We're referring to its sense in the primitive action depiction on the left._
+
 If the destination flow is empty, zero signals are sent.
