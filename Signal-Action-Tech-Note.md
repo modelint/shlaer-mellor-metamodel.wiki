@@ -71,5 +71,9 @@ The `Signal to assigner at delay' and 'Signal to assigner at time' variations of
 
 To create a new instance via a creation signal, we need the name of the new instance's class, a value for each attribute of that class, the name of the event and any Event Parameter values to be received by the newly created instance.
 
-We do not send the initialization values as Event Parameters since the creation action will initialize all attribute values before the instance is able to do anything with incoming parameter values. Relationally speaking, there is no such thing as a partially created instance. Every tuple (table row) must have a value specified for each column at all times.
+We do not send the initialization values as Event Parameters since the creation action will initialize all attribute values before the instance is able to do anything with incoming parameter values. Relationally speaking, there is no such thing as a partially created instance. An instance is manifested as a tuple (table row) and every tuple must have a value specified for each column at all times.
+
+Below we have borrowed an excerpt from tn5, [Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note) with the creation action replaced by an asynchronous signal action:
+
+[[images/action/tn7-60.png]]
 
