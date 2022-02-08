@@ -18,7 +18,7 @@ Technically speaking, the original Shlaer-Mellor documents don't specify any lim
 Let's now take a look at data flow diagram representations of all three kinds of Signals along with some signature and delivery time variations.
 
 ### Signal to instance's lifecycle state machine
-.
+
 Here we take an example from the [Elevator Case Study](https://github.com/modelint/elevator/wiki) where an instance of [Transfer](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/transfer/transfer-cd.pdf) sends a signal to its destination floor (Accessible Shaft Level):
 
 [[images/action/tn7-10.png]]
