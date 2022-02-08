@@ -21,4 +21,4 @@ Let's now take a look at data flow diagram representations of all three kinds of
 .
 Here we take an example from the Elevator Case Study where an instance of Transfer sends a signal to its destination floor (Accessible Shaft Level):
 
-[[images/action/tn-7-10.png]]
+[[images/action/tn7-10.png]]
