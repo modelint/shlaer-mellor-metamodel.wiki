@@ -22,3 +22,9 @@ Let's now take a look at data flow diagram representations of all three kinds of
 Here we take an example from the [Elevator Case Study](https://github.com/modelint/elevator/wiki) where an instance of [Transfer](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/transfer/transfer-cd.pdf) sends a signal to its destination floor (Accessible Shaft Level):
 
 [[images/action/tn7-10.png]]
+
+Notice that the signal action can operate on an instance set which means that zero, one or many instances, of the same class, may be supplied as destinations. Shlaer-Mellor Executable UML does not provide any facility for broadcasting the same signal to multiple instances and we are NOT introducing such a facility here.
+
+If multiple instances are supplied to a signal action, a separate signal is delivered to each destination instance. We are simply applying the single signal delivery operation for each destination.
+
+If the instance flow is empty, zero signals will be delivered.
