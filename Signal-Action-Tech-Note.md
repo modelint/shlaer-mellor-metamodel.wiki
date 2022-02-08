@@ -73,7 +73,8 @@ To create a new instance via a creation signal, we need the name of the new inst
 
 We do not send the initialization values as Event Parameters since the creation action will initialize all attribute values before the instance is able to do anything with incoming parameter values. Relationally speaking, there is no such thing as a partially created instance. An instance is manifested as a tuple (table row) and every tuple must have a value specified for each column at all times.
 
-Below we have borrowed an excerpt from tn5, [Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note) with the creation action replaced by an asynchronous signal action:
+Below we have borrowed an excerpt from tn5, [Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note) with the synchronous creation action replaced by an asynchronous creation signal action:
 
 [[images/action/tn7-60.png]]
+
 
