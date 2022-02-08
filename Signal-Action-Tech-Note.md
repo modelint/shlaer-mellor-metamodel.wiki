@@ -30,3 +30,7 @@ If multiple instances are supplied to a signal action, a separate signal is deli
 _Note that the term 'destination floor' used in the elevator application example is a coincidence. We're referring to its sense in the primitive action depiction on the left._
 
 If the destination flow is empty, zero signals are sent.
+
+### Signalling with parameters
+
+If the Event Specification associated with a Signal defines a Signature that requires a set, possibly empty, of Event Parameters. A value must be supplied for each specified Event Parameter.
