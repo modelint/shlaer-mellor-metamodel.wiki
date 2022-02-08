@@ -38,3 +38,5 @@ If the Event Specification associated with a Signal requires any Event Parameter
 [[images/action/tn7-20.png]]
 
 Here we have revised our primitive action to accept parameter value input. A tuple is supplied with a column for each required parameter and a set of values corresponding to each column.
+
+A parameter value need not be limited to a scalar value. It can, in fact, be any type: scalar, table, tuple or instance reference set.
