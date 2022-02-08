@@ -31,6 +31,10 @@ _Note that the term 'destination floor' used in the elevator application example
 
 If the destination flow is empty, zero signals are sent.
 
+The corresponding Scrall would be:
+
+    Serviced stop -> my destination floor
+
 ### Signaling with parameters
 
 If the Event Specification associated with a Signal requires any Event Parameters, a value must be supplied for each.
