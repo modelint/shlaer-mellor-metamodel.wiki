@@ -34,3 +34,5 @@ If the destination flow is empty, zero signals are sent.
 ### Signalling with parameters
 
 If the Event Specification associated with a Signal requires any Event Parameters, a value must be supplied for each.
+
+[[images/action/tn7-20.png]]
