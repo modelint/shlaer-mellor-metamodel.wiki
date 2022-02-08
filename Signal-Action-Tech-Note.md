@@ -63,17 +63,23 @@ Now we define a new primitive action that generates a delayed signal. The only d
 
 In the example usage we send three `Off` signals, one to each supplied instance of the `Heater` class. Since the associated Event Specification does not have any Event Parameters in its signature, a tuple with zero columns is supplied on the relevant input. A delay value of `23.1 sec` is supplied and all three signals will be delivered after that duration has elapsed.
 
+For the Scrall we could have:
+
+    Off -> overworked heaters @ shutoff delay
+
+In the text above, the `Off` signal is sent to instances in the multiple instance flow named `overworked heaters` with the value `23.1 sec` stored in the `shutoff delay` scalar variable typed as a `Duration`.
+
 ### Generating a signal at a specific time
 
 We also have a primitive variation that will deliver a signal at a specified time.
 
 [[images/action/tn7-40.png]]
 
-For the Scrall we could have:
+The Scrall here is:
 
-    Off -> overworked heaters @ shutoff delay
+    On -> ac @ cooling time
 
-In the text above, the `Off` signal is sent to instances in the multiple instance flow named `overworked heaters` with the value `23.1 sec` stored in the `shutoff delay` scalar variable.
+Here we have the `On` event sent to a single instance reference named `ac` (instance reference set variable) with `cooling time` being a scalar variable typed as `Time`. Scrall knows that this is a specified time rather than a delay by examining the type. (If the type is not Time or inherited from Time, it is taken as a duration, for example).
 
 ### Signaling an assigner state machine
 
