@@ -35,6 +35,8 @@ The corresponding Scrall would be:
 
     Serviced stop -> my destination floor
 
+Feel free to express in your favorite action language. I'm just using Scrall syntax here as an example expression of the metamodel content.
+
 ### Signaling with parameters
 
 If the Event Specification associated with a Signal requires any Event Parameters, a value must be supplied for each.
@@ -42,6 +44,12 @@ If the Event Specification associated with a Signal requires any Event Parameter
 [[images/action/tn7-20.png]]
 
 Here we have revised our primitive action to accept parameter value input. A tuple is supplied with a column for each required parameter and a set of values corresponding to each column.
+
+The corresponding Scrall would be:
+
+    Dest change request( new dest: destination aslev.floor ) -> xfer
+
+In the statement above, the floor `3` value is obtained as the value of the `floor` attribute of the `destination aslev` single instance flow and `xfer` is the target instance of `Transfer`.
 
 A parameter value need not be limited to a scalar value. It can, in fact, be any type: scalar, table, tuple or instance reference set.
 
