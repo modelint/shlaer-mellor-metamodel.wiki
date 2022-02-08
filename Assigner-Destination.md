@@ -2,7 +2,7 @@ Since an Assigner state machine is defined on an Association, one key part of th
 
 That's all you need in the case of a Single Assigner.
 
-If you have a Multiple Assigner as a destination, you need to specify a Single Instance Flow which provides a partitioning instance.
+If you have a Multiple Assigner as a destination, you need to specify a Single Instance Flow to obtain a partitioning instance.
 
 ### Identifier
 
