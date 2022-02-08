@@ -9,6 +9,7 @@ Relationship numbering range: R850-R874
 ##### Class descriptions
 + [[Absolute Delivery Time]]
 + [[Assigner Destination]]
++ [[Creation Destination]]
 + [[Delivery Time]]
 + [[Destination]]
 + [[Instance Destination]]
