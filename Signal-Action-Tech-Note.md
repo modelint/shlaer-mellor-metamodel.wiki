@@ -55,7 +55,7 @@ In the example usage we send three `Off` signals, one to each supplied instance 
 
 We also have a primitive variation that will deliver a signal at a specified time.
 
-
+[[images/action/tn7-40.png]]
 
 ### Signaling an assigner state machine
 
