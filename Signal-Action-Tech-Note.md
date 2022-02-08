@@ -26,7 +26,7 @@ Here we take an example from the [Elevator Case Study](https://github.com/modeli
 Notice that the signal action can operate on an instance reference set which means that zero, one or many instances, of the same class, may be supplied as destinations. Shlaer-Mellor Executable UML does not provide any facility for broadcasting the same signal to multiple instances and we are NOT introducing such a facility here.
 
 If multiple instances are supplied to a signal action, a separate signal is delivered to each destination instance. We are simply applying the single signal delivery operation for each destination.
-
+`
 _Note that the term 'destination floor' used in the elevator application example is a coincidence. We're referring to its sense in the primitive action depiction on the left._
 
 If the destination flow is empty, zero signals are sent.
@@ -40,3 +40,5 @@ If the Event Specification associated with a Signal requires any Event Parameter
 Here we have revised our primitive action to accept parameter value input. A tuple is supplied with a column for each required parameter and a set of values corresponding to each column.
 
 A parameter value need not be limited to a scalar value. It can, in fact, be any type: scalar, table, tuple or instance reference set.
+
+Our example usage is found in the 'Search for alternate destination' state of the `R53` assigner state machine. Here the `Dest change request` signal is sent to the active instance of `Transfer` lifecycle state machine. A single parameter 'new dest' is required and supplied with a scalar value representing a floor number.
