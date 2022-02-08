@@ -65,7 +65,7 @@ In the Elevator Case Study example below, an instance of [Accessible Shaft Level
 
 [[images/action/tn7-50.png]]
 
-In the example
+The `Signal to assigner at delay' and 'Signal to assigner at time' variations of the primitive are also defined, but not shown here as they are similar to the corresponding primitives show earlier.
 
 ### Signaling asynchronous instance creation
 
