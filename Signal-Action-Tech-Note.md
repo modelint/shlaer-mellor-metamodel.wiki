@@ -69,6 +69,12 @@ We also have a primitive variation that will deliver a signal at a specified tim
 
 [[images/action/tn7-40.png]]
 
+For the Scrall we could have:
+
+    Off -> overworked heaters @ shutoff delay
+
+In the text above, the `Off` signal is sent to instances in the multiple instance flow named `overworked heaters` with the value `23.1 sec` stored in the `shutoff delay` scalar variable.
+
 ### Signaling an assigner state machine
 
 An assigner is associated with a relationship as either a single or multiple assigner. A single assigner defines only one state machine on a relationship while a multiple assigner defines multiple state machines partitioned by some instance reachable from that relationship.
