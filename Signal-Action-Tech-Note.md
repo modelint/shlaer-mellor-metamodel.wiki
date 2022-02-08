@@ -8,9 +8,11 @@ A Signal can:
 2. Be addressed to an Association and trigger an Event on its Assigner State Machine.
 3. Be designated as a creation signal in which case it is used to create some Instance asynchronously.
 
-Each of these three kinds of Signal may be dispatched immediately, at some designated time, or after a designated delay.
+Each of these three kinds of Signal may be delivered immediately, at some designated time, or after a designated delay.
 
 Each generated Signal has an associated Signal Specification providing a signature requiring a set of Signal Parameters.
 Each Signal Parameter is typed as some Scalar, Instance Reference, Table, or Tuple.
 
 Technically speaking, the original Shlaer-Mellor documents don't specify any limitations on the type of data that might be associated with an event parameter. Here we are a bit more explicit. Shlaer-Mellor was, however, built on a relational foundation and all types mentioned here are consistent with relational theory [\[RTCP\] \[TTM\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources).
+
+Let's now take a look at data flow diagram representations of all three kinds of Signals along with some signature and delivery time variations.
