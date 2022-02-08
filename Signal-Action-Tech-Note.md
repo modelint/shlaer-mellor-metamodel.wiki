@@ -36,3 +36,5 @@ If the destination flow is empty, zero signals are sent.
 If the Event Specification associated with a Signal requires any Event Parameters, a value must be supplied for each.
 
 [[images/action/tn7-20.png]]
+
+Here we have revised our primitive action to accept parameter value input. A tuple is supplied with a column for each required parameter and a set of values corresponding to each column.
