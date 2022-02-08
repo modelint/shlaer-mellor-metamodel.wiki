@@ -45,9 +45,11 @@ Our example usage is found in the 'Search for alternate destination' state of th
 
 ### Generating a delayed signal
 
-Now we define a new primitive action that generates a delayed signal. The only difference data-wise is that it requires a duration value to specify the delay.
+Now we define a new primitive action that generates a delayed signal. The only difference data-wise is that the action requires a duration value to specify the delay.
 
 [[images/action/tn7-30.png]]
+
+In the example usage we send three `Off` signals, one to each supplied instance of the `Heater` class. Since the associated Event Specification does not have any Event Parameters in its signature, a tuple with zero columns is supplied on the relevant input. A delay value of `23.1 sec` is supplied and all three signals will be delivered after that duration has elapsed. 
 
 ### Generating a signal at a specific time
 
