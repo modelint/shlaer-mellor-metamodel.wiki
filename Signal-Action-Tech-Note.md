@@ -31,7 +31,7 @@ _Note that the term 'destination floor' used in the elevator application example
 
 If the destination flow is empty, zero signals are sent.
 
-### Signalling with parameters
+### Signaling with parameters
 
 If the Event Specification associated with a Signal requires any Event Parameters, a value must be supplied for each.
 
@@ -42,3 +42,11 @@ Here we have revised our primitive action to accept parameter value input. A tup
 A parameter value need not be limited to a scalar value. It can, in fact, be any type: scalar, table, tuple or instance reference set.
 
 Our example usage is found in the 'Search for alternate destination' state of the `R53` assigner state machine. Here the `Dest change request` signal is sent to the active instance of `Transfer` lifecycle state machine. A single parameter 'new dest' is required and supplied with a scalar value representing a floor number.
+
+### Generating a delayed signal
+
+### Generating a signal at a specific time
+
+### Signaling an assigner state machine
+
+### Signaling asynchronous instance creation
