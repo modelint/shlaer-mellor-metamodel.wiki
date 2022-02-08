@@ -91,6 +91,12 @@ In the Elevator Case Study example below, an instance of [Accessible Shaft Level
 
 The `Signal to assigner at delay' and 'Signal to assigner at time' variations of the primitive are also defined, but not shown here as they are similar to the corresponding primitives show earlier.
 
+The Scrall in the `Requesting service` state reads:
+
+    Service requested -> R53( /R3/R28/Shaft )
+
+So we have the event name directed at the assigner's relationship. Since it is a multiple assigner, we supply in parenthesis the partitioning instance, found by traversing `R3` and `R28` to obtain the `Shaft` instance.
+
 ### Signaling asynchronous instance creation
 
 To create a new instance via a creation signal, we need the name of the new instance's class, a value for each attribute of that class, the name of the event and any Event Parameter values to be received by the newly created instance.
