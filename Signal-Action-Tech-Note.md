@@ -61,8 +61,11 @@ We also have a primitive variation that will deliver a signal at a specified tim
 
 An assigner is associated with a relationship as either a single or multiple assigner. A single assigner defines only one state machine on a relationship while a multiple assigner defines multiple state machines partitioned by some instance reachable from that relationship.
 
-In the example below, an instance of `Accessible Shaft Level` in the Elevator Case Study sends a signal to the R53 multiple assigner.
+In the Elevator Case Study example below, an instance of [Accessible Shaft Level]() in the `Requesting service` state sends a signal to the [R53 multiple assigner]() partitioning the set of assignable instances by its `Shaft`.
 
 [[images/action/tn7-50.png]]
 
+In the example
+
 ### Signaling asynchronous instance creation
+
