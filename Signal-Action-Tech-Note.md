@@ -16,3 +16,9 @@ Each Signal Parameter is typed as some Scalar, Instance Reference, Table, or Tup
 Technically speaking, the original Shlaer-Mellor documents don't specify any limitations on the type of data that might be associated with an event parameter. Here we are a bit more explicit. Shlaer-Mellor was, however, built on a relational foundation and all types mentioned here are consistent with relational theory [\[RTCP\] \[TTM\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources).
 
 Let's now take a look at data flow diagram representations of all three kinds of Signals along with some signature and delivery time variations.
+
+### Signal to instance's lifecycle state machine
+.
+Here we take an example from the Elevator Case Study where an instance of Transfer sends a signal to its destination floor (Accessible Shaft Level):
+
+[[images/tn-7-10.png]]
