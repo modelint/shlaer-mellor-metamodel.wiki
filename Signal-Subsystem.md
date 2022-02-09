@@ -11,10 +11,10 @@ Relationship numbering range: R850-R874
 + [[Assigner Destination]]
 + [[Creation Destination]]
 + [[Delivery Time]]
-+ [[Destination]]
 + [[Instance Destination]]
 + [[Relative Delivery Time]]
 + [[Signal Action]]
++ [[Signal Destination]]
 + [[Supplied Parameter Value]]
 
 ##### Relationship descriptions
