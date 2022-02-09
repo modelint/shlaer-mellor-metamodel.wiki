@@ -1,4 +1,4 @@
-“An Identifier is a set of one or more Attributes that uniquely distinguishes each instance of a Class.” [MB]
+“An Identifier is a set of one or more Attributes that uniquely distinguishes each instance of a Class.” [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
 [[images/identifier-10.png]]
 
