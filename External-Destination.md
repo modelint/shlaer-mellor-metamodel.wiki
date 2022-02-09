@@ -1,4 +1,4 @@
-'Signals can be defined for external entities...' [\[MB\]]
+'Signals can be defined for external entities...' [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
 One possible destination for a Signal is an External Entity.
 
