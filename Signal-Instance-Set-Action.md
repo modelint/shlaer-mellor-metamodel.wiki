@@ -1,4 +1,6 @@
-An individual Signal is never broadcasted, but you can make multiple Signals from the same Event Specification, pack them with the same parameter values and address each of them to a distinct Instance.
+This Signal Action delivers a separate Signal, each with the same Supplied Parameter Values, to a distinct Instance.
+
+The Shlaer-Mellor Method does not directly support the notion of broadcasting. But it does support the application of an action to a set of instances which is exactly what we are doing here.
 
 ### Identifiers
 1. Action + Activity + Domain
