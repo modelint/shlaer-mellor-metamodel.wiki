@@ -3,7 +3,7 @@ _Signals can be defined for external entities..._ [\[MB\]](https://github.com/mo
 One possible destination for a Signal is an External Entity.
 
 ### Identifiers
-1. Destination + Domain
+1. Action + Activity + Domain
 
 ### Attributes
 
