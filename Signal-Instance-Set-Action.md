@@ -1,4 +1,4 @@
-To signal an instance set, a separate signal is generated per instance. Each with the same parameter values included.
+An individual Signal is never broadcasted, but you can make multiple Signals from the same Event Specification, pack them with the same parameter values and address each of them to a distinct Instance.
 
 ### Identifiers
 1. Action + Activity + Domain
