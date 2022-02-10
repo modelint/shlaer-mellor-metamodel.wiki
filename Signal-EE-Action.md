@@ -1,6 +1,6 @@
 _Signals can be defined for external entities..._ [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
-One possible destination for a Signal is an External Entity.
+Here we simply specify the name of some External Entity in our Domain and a signal is delivered to it.
 
 ### Identifiers
 1. Action + Activity + Domain
