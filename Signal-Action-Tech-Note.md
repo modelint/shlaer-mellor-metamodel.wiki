@@ -118,3 +118,7 @@ On the right side of the arrow symbol, however, we note the `*` creation symbol 
 
 To obtain the initial referential attribute values, we supply a reference across `R7` to an instance of `Multi Lane Change` in the `mlc` instance reference variable.
 
+### Signal to an External Entity
+
+
+
