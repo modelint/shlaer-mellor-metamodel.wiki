@@ -18,4 +18,7 @@ But we're not done since we need to construct a data flow graph for our Activity
 
 We need that data flow graph since it tells us what data dependencies exist in our Activity so that we can determine the order of execution of all of our Actions (even though we only have one Action at the moment).
 
+Since we are using a primitive Action, we know that its structure is predefined (as opposed to some computation that we custom build for each case).
+
+This means that we have pre-populated the Data Flow domain with a [Process Specification](https://github.com/modelint/dataflow-semantics/wiki/Process-Specification) corresponding to our primitive Action.
 
