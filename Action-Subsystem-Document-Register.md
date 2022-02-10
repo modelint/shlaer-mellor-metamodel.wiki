@@ -22,7 +22,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | 4   | [Reference actions](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reference-Actions-Tech-Note) | Leon Starr | 2022-1-1 | 2022-1-3 | 0.2.0 | OmniGraffle |
 | 5   | [Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note) | Leon Starr | 2022-1-3 | 2022-1-3 | 0.1.0 | OmniGraffle |
 | 6   | [Activities](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note) | Leon Starr | 2021-11-1 | 2022-1-6 | 0.2.0 | OmniGraffle |
-| 7   | [Signal Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-Tech-Note) | Leon Starr | 2022-2-7 | 2022-2-7 | 0.1.0 | Wiki |
+| 7   | [Signal Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-Tech-Note) | Leon Starr | 2022-2-7 | 2022-2-10 | 1.0.0 | Wiki |
 
      
 
