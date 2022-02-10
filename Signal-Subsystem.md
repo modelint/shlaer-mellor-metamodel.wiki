@@ -9,6 +9,7 @@ Relationship numbering range: R850-R874
 ##### Class descriptions
 + [[Absolute Delivery Time]]
 + [[Delivery Time]]
++ [[Multiple Assigner Partition Instance]]
 + [[Relative Delivery Time]]
 + [[Signal Action]]
 + [[Signal Assigner Action]]
