@@ -8,13 +8,13 @@ Relationship numbering range: R850-R874
 
 ##### Class descriptions
 + [[Absolute Delivery Time]]
-+ [[Assigner Destination]]
 + [[Creation Destination]]
 + [[Delivery Time]]
 + [[External Destination]]
 + [[Instance Destination]]
 + [[Relative Delivery Time]]
 + [[Signal Action]]
++ [[Signal Assigner]]
 + [[Signal Destination]]
 + [[Supplied Parameter Value]]
 
