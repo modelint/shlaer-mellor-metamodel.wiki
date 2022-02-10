@@ -130,5 +130,9 @@ The Scrall appears as shown:
 
     Open door( Shaft ) -> SIO
 
+The longhand version of the above statement is:
 
+    Open door( shaft: Shaft ) -> SIO
+
+_The Scrall syntax has the first term as the name of the parameter followed by the supplied value. We are simply referencing the Cabin's `Shaft` attribute value hinted at by the initial capital letter. Scrall supports shorthand to avoid name doubling. If the case insensitive parameter and value names match, you need only write the name of the value. That's why the shorthand version omits the parameter name._
 
