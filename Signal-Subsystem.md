@@ -1,6 +1,6 @@
-_mint.sm-meta.action.td.1 / Leon Starr / Version 0.3.0_
+_mint.sm-meta.action.td.1 / Leon Starr / Version 0.5.1_
 
-Here we model the signal action which communicates with state machines5
+Here we model the signal action which communicates with state machines.
 
 Relationship numbering range: R850-R874
 
