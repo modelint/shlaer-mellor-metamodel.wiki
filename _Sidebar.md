@@ -24,7 +24,7 @@
 #### [5 Instance Creation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Instance-Creation-Tech-Note)
 #### [6 Activities](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note)
 #### [7 Signal Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-Tech-Note)
-#### [8 Signal Action to and from Metamodel Exploration](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Action-language-population-example-Tech-Note)
+#### [8 Signal Action to and from Metamodel Exploration](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-to-and-from-Metamodel-Exploration-Tech-Note)
 
 ### Models
 
