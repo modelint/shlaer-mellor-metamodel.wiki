@@ -120,5 +120,15 @@ To obtain the initial referential attribute values, we supply a reference across
 
 ### Signal to an External Entity
 
+One way to trigger activity outside of our Domain is to send a signal to an External Entity. All we need is the name of an External Entity defined within our Domain.
+
+We'll take a simple example from our Elevator Case Study. Here an instance of Door wants to open so it sends an `Open` Signal to the `SIO` (signal io) External Entity as shown:
+
+[[images/action/tn7-70.png]]
+
+The Scrall appears as shown:
+
+    Open door( Shaft ) -> SIO
+
 
 
