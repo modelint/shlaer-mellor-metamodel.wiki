@@ -1,12 +1,14 @@
-Since an Assigner state machine is defined on an Association, one key part of the destination will always be a relationship name (Rnum).
+Here a Signal is directed at an Assigner state machine.
 
-That's all you need in the case of a Single Assigner.
+Since an Assigner state machine is defined on and manages an Association, the destination will always be an Association's relationship name (Rnum).
 
-If you have a Multiple Assigner as a destination, you also need to specify a Single Instance Flow to obtain a partitioning instance.
+And for a single assigner (single instance of a state machine on the Association), the relationship name (and domain name) is sufficient. 
+
+If you have a Multiple Assigner as a destination, you also need to specify a Single Instance Flow to obtain a partitioning instance since there is one state machine instance per partitioning instance.
 
 ### Identifier
 
-1. Rnum + Domain
+1. Action + Activity + Domain
 
 ### Attributes
 
