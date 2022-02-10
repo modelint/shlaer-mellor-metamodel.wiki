@@ -7,6 +7,7 @@ A Signal can:
 1. Be addressed to a specific Instance and trigger an Event in its Lifecycle State Machine.
 2. Be addressed to an Association and trigger an Event on its Assigner State Machine.
 3. Be designated as a creation signal in which case it is used to create some Instance asynchronously.
+4. Be addressed to an External Entity
 
 Each of these three kinds of Signal may be delivered immediately, at some designated time, or after a designated delay.
 
