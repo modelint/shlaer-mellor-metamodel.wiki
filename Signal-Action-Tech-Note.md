@@ -18,7 +18,7 @@ Technically speaking, the original Shlaer-Mellor documents don't specify any lim
 
 Let's now take a look at data flow diagram representations of all three kinds of Signals along with some signature and delivery time variations.
 
-### Signal to instance's lifecycle state machine
+### Signal Instance Set
 
 Here we take an example from the [Elevator Case Study](https://github.com/modelint/elevator/wiki) where an instance of [Transfer](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/transfer/transfer-cd.pdf) sends a signal to its destination floor (Accessible Shaft Level):
 
@@ -26,17 +26,17 @@ Here we take an example from the [Elevator Case Study](https://github.com/modeli
 
 Notice that the signal action can operate on an instance reference set which means that zero, one or many instances, of the same class, may be supplied as destinations. Shlaer-Mellor Executable UML does not provide any facility for broadcasting the same signal to multiple instances and we are NOT introducing such a facility here.
 
-If multiple instances are supplied to a signal action, a separate signal is delivered to each destination instance. We are simply applying the single signal delivery operation for each destination.
+If multiple instances are supplied to a signal action, a separate signal is delivered to each instance lifecycle state machine. We are simply applying the single signal delivery operation for each destination.
 
 _Note that the term 'destination floor' used in the elevator application example is a coincidence. We're referring to its sense in the primitive action depiction on the left._
 
 If the destination flow is empty, zero signals are sent.
 
-The corresponding Scrall would be:
+The corresponding Scrall could be:
 
     Serviced stop -> my destination floor
 
-Feel free to express in your favorite action language. I'm just using Scrall syntax here as an example expression of the metamodel content.
+Feel free to express the primitive in your favorite action language. I'm just using Scrall syntax here as an example expression of the metamodel content.
 
 ### Signaling with parameters
 
@@ -58,7 +58,7 @@ Our example usage is found in the 'Search for alternate destination' state of th
 
 ### Generating a delayed signal
 
-Now we define a new primitive action that generates a delayed signal. The only difference data-wise is that the action requires a duration value to specify the delay.
+Now we further revise our primitive action that generates a delayed signal. The only difference data-wise is that the action requires a duration value to specify the delay.
 
 [[images/action/tn7-30.png]]
 
