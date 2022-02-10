@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.7 / Leon Starr / Version 0.1.1 / 22-2-8_
+_mint.sm-meta.action.tn.7 / Leon Starr / Version 1.0.0 / 22-2-10_
 
 A signal can be generated inside an Activity in one of three forms based on destination (or lack thereof):
 
@@ -18,7 +18,7 @@ Technically speaking, the original Shlaer-Mellor documents don't specify any lim
 
 Let's now take a look at data flow diagram representations of all three kinds of Signals along with some signature and delivery time variations.
 
-### Signal Instance Set
+### Signal Instance Set Action
 
 Here we take an example from the [Elevator Case Study](https://github.com/modelint/elevator/wiki) where an instance of [Transfer](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/transfer/transfer-cd.pdf) sends a signal to its destination floor (Accessible Shaft Level):
 
@@ -62,7 +62,7 @@ Now we further revise our primitive action that generates a delayed signal. The 
 
 [[images/action/tn7-30.png]]
 
-In the example usage we send three `Off` signals, one to each supplied instance of the `Heater` class. Since the associated Event Specification does not have any Event Parameters in its signature, a tuple with zero columns is supplied on the relevant input. A delay value of `23.1 sec` is supplied and all three signals will be delivered after that duration has elapsed.
+In the example usage we send three `Off` signals, one to each supplied instance of the `Heater` class. Since the associated Event Specification does not have any Event Parameters in its signature, we don't supply any parameter values. We mark that particular flow (as well as our delay flow) in our primitive action as optional by changing the flow color. A delay value of `23.1 sec` is supplied and all three signals will be delivered after that duration has elapsed.
 
 For the Scrall we could have:
 
@@ -72,7 +72,7 @@ In the text above, the `Off` signal is sent to instances in the multiple instanc
 
 ### Generating a signal at a specific time
 
-We also have a primitive variation that will deliver a signal at a specified time.
+We also have a primitive variation that will deliver a signal at a specified time. So we change the name of the Scalar Flow to `When` and assume it is typed as either Duration or Time (or some Type inherited from either of these).
 
 [[images/action/tn7-40.png]]
 
@@ -82,9 +82,11 @@ The Scrall here is:
 
 Here we have the `On` event sent to a single instance reference named `ac` (instance reference set variable) with `cooling time` being a scalar variable typed as `Time`. Scrall knows that this is a specified time rather than a delay by examining the type. (If the type is not Time or inherited from Time, it is taken as a duration, for example).
 
-### Signaling an assigner state machine
+### Signal Assigner Action
 
 An assigner is associated with a relationship as either a single or multiple assigner. A single assigner defines only one state machine on a relationship while a multiple assigner defines multiple state machines partitioned by some instance reachable from that relationship.
+
+(Other than the optional when and signal parameter inputs, we are now dealing with a different signal destination with differing input requirements so we define a distinct `Signal Assigner` action.
 
 In the Elevator Case Study example below, an instance of [Accessible Shaft Level](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/accessible-shaft-level/asl-smd.pdf) in the `Requesting service` state sends a signal to the [R53 multiple assigner](https://github.com/modelint/elevator/blob/main/elevator-management/state-models/R53-assigner/R53-smd.pdf) partitioning the set of assignable instances by its `Shaft`.
 
