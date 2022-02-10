@@ -38,7 +38,7 @@ The corresponding Scrall could be:
 
 Feel free to express the primitive in your favorite action language. I'm just using Scrall syntax here as an example expression of the metamodel content.
 
-### Signaling with parameters
+#### Signaling with parameters
 
 If the Event Specification associated with a Signal requires any Event Parameters, a value must be supplied for each.
 
@@ -56,7 +56,7 @@ A parameter value need not be limited to a scalar value. It can, in fact, be any
 
 Our example usage is found in the 'Search for alternate destination' state of the `R53` assigner state machine. Here the `Dest change request` signal is sent to the active instance of `Transfer` lifecycle state machine. A single parameter 'new dest' is required and supplied with a scalar value representing a floor number.
 
-### Generating a delayed signal
+#### Generating a delayed signal
 
 Now we further revise our primitive action that generates a delayed signal. The only difference data-wise is that the action requires a duration value to specify the delay.
 
@@ -70,7 +70,7 @@ For the Scrall we could have:
 
 In the text above, the `Off` signal is sent to instances in the multiple instance flow named `overworked heaters` with the value `23.1 sec` stored in the `shutoff delay` scalar variable typed as a `Duration`.
 
-### Generating a signal at a specific time
+#### Generating a signal at a specific time
 
 We also have a primitive variation that will deliver a signal at a specified time. So we change the name of the Scalar Flow to `When` and assume it is typed as either Duration or Time (or some Type inherited from either of these).
 
@@ -92,17 +92,15 @@ In the Elevator Case Study example below, an instance of [Accessible Shaft Level
 
 [[images/action/tn7-50.png]]
 
-The `Signal to assigner at delay' and 'Signal to assigner at time' variations of the primitive are also defined, but not shown here as they are similar to the corresponding primitives show earlier.
-
 The Scrall in the `Requesting service` state reads:
 
     Service requested -> R53( /R3/R28/Shaft )
 
 So we have the event name directed at the assigner's relationship. Since it is a multiple assigner, we supply in parenthesis the partitioning instance, found by traversing `R3` and `R28` to obtain the `Shaft` instance.
 
-### Signaling asynchronous instance creation
+### Signal Creation Action
 
-To create a new instance via a creation signal, we need the name of the new instance's class, a value for each attribute of that class, the name of the event and any Event Parameter values to be received by the newly created instance.
+To create a new instance via a creation signal, we need the name of the new instance's Class, a value for each attribute of that Class, the name of the signal and any Event Parameter values to be received by the newly created instance.
 
 We do not send the initialization values as Event Parameters since the creation action will initialize all attribute values before the instance is able to do anything with incoming parameter values. Relationally speaking, there is no such thing as a partially created instance. An instance is manifested as a tuple (table row) and every tuple must have a value specified for each column at all times.
 
@@ -120,7 +118,7 @@ On the right side of the arrow symbol, however, we note the `*` creation symbol 
 
 To obtain the initial referential attribute values, we supply a reference across `R7` to an instance of `Multi Lane Change` in the `mlc` instance reference variable.
 
-### Signal to an External Entity
+### Signal EE Action
 
 One way to trigger activity outside of our Domain is to send a signal to an External Entity. All we need is the name of an External Entity defined within our Domain.
 
