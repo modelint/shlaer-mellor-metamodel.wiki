@@ -10,7 +10,7 @@ Assuming we have parsed the Scrall properly, we should identify that we have the
 
 * A `Signal Instance Set Action`
 * A destination Instance Flow: `my destination floor`
-* An Event Specification providing a Signal name `Serviced stop'
+* An Event Specification providing a Signal name `Serviced stop`
 
 We can then populate all of these elements into our Signal subsystem metamodel.
 
