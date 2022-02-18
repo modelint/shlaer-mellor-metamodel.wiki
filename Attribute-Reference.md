@@ -2,7 +2,7 @@
 
 [[images/referential-attribute-10.png]]
 
-A Referential Attribute takes on the Type of some other Attribute via a Relationship formalization. A Referential Attribute is associated with an {R} tag and no Type on a miUML class diagram. A single Referential Attribute may participate in multiple Relationships and References.
+An Attribute Reference is nothing more than a relational constraint restricting the value of some Attribute (for a given instance) to match a corresponding value of a referenced instance's Identifier Attribute. This concept should not be confused with the programming notion of a pointer or handle.
 
 ### Identifiers
 1. Name + Class + Domain
