@@ -1,6 +1,6 @@
 ### Description
 
-This is an Attribute that participates in a formula to compute the value of a Derived Attribute. The specific role in the Formula is not captured as a Formula specification language has not yet been formalized in miUML.
+This is an Attribute that participates in a formula to compute the value of a Derived Attribute.
 
 [[images/class-attribute-subsystem/attribute-in-derivation-10.png]]
 
