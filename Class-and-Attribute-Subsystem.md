@@ -4,21 +4,14 @@ This subsystem is a good starting point for understanding the class metamodel. H
 
 Subsystem range: 20-49
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-and-attribute-subsystem/class-attribute-subsystem-diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-and-attribute-subsystem/class-attribute-cd.pdf)
 ##### Class descriptions
-+ [[Alias]]
-+ [[Aliased Class]]
 + [[Attribute]]
 + [[Attribute In Derivation]]
++ [[Referential Attribute]]
 + [[Class]]
-+ [[Derived Attribute]]
 + [[Identifier]]
 + [[Identifier Attribute]]
-+ [[Independent Attribute]]
-+ [[Modeled Identifier]]
-+ [[Non Referential Attribute]]
-+ [[Non Specialized Class]]
-+ [[Referential Attribute]]
 + [[Referential Role]]
 ##### Relationship descriptions
 + [[R20]]
