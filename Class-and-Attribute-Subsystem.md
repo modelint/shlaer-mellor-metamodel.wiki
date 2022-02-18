@@ -8,10 +8,12 @@ Subsystem range: 20-49
 ##### Class descriptions
 + [[Attribute]]
 + [[Attribute In Derivation]]
++ [[Derived Attribute]]
 + [[Referential Attribute]]
 + [[Class]]
 + [[Identifier]]
 + [[Identifier Attribute]]
++ [[Non Derived Attribute]]
 + [[Referential Role]]
 ##### Relationship descriptions
 + [[R20]]
