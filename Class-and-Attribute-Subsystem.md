@@ -9,7 +9,7 @@ Subsystem range: 20-49
 + [[Attribute]]
 + [[Attribute In Derivation]]
 + [[Derived Attribute]]
-+ [[Referential Attribute]]
++ [[Attribute Reference]]
 + [[Class]]
 + [[Identifier]]
 + [[Identifier Attribute]]
