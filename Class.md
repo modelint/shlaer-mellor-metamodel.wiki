@@ -7,8 +7,7 @@ A Class is represented symbolically on a Shlaer-Mellor class diagram as a rectan
 ### Identifiers
 
 1. Name + Domain
-2. Alias + Domain
-3. Cnum + Domain
+2. Cnum + Domain
 
 ### Attributes
 #### Name
@@ -16,10 +15,8 @@ This is the name that appears inside the top compartment of a class rectangle on
 
 **Type:** Class Name, based on Name
 
-#### Alias
-
-**Type:**
-
 #### Cnum
 
-**Type:**
+Class numbers are part of the original Shlaer-Mellor specification. In practice, they may have little value in which case they can be hidden.
+
+**Type:** Class Number, based on Nominal
