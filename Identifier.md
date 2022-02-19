@@ -16,6 +16,6 @@ Identifiers are numbered uniquely within a Class.
 ### Attributes
 #### Number
 
-A Class’s Identifiers are numbered sequentially starting from one. By convention, a preferred Identifier is numbered first as {I} (one omitted on the class diagram).  Subsequent Identifiers are {I2}, {I3} and so on.  Identifier number one is, by default, but not necessarily, the target of any References.  In fact, each Identifier of a class is just as good as any other, from an analysis perspective and there is nothing special about a preferred identifier.
+A Class’s Identifiers are numbered sequentially starting from one. By convention, the first Identifier, `I1` is shown as {I}.  Subsequent Identifiers are {I2}, {I3} and so on. There is nothing special about `I1` or what is informally referred to as the _primary identifier_. Though it is typically the first or default choice to use in Attribute References to the Identifier's Class, any other Identifier of the same Class will do. When a modeler chooses to enforce a constraint by merging a referential attribute, an Identifier other than the primary might be chosen if it houses a corresponding attribute.
 
-**Type:** ID Number I<n>, based on Nominal 
+**Type:** ID Number `I<n>` I1, I2, ... , based on Nominal 
