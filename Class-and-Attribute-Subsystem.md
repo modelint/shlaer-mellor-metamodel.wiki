@@ -15,7 +15,6 @@ Subsystem range: 20-49
 + [[Identifier]]
 + [[Identifier Attribute]]
 + [[Non Derived Attribute]]
-+ [[Referential Role]]
 ##### Relationship descriptions
 + [[R20]]
 + [[R21]]
