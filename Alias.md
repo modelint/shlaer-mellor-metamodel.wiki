@@ -18,4 +18,4 @@ An alias is optional since some developers may wish to just use full class names
 
 A short name
 
-Type: Alias Name (style suggestion: all caps with underscore delimiters with a limit of 16 characters)
+Type: Alias Name, based on Name (style suggestion: all caps with underscore delimiters with a limit of 16 characters)
