@@ -6,7 +6,7 @@ as opposed to the slightly longer
 
 `my aircraft .= /R1/Aircraft( Tail number: in.ID )`
 
-The second example is preferable in the example above since it is easier to read. But a really long name such as `Aircraft In Attack Formation' might work better with an abbreviation such as `AC_ATTACK`.
+The second example is preferable in the example above since it is easier to read. But a really long name such as `Aircraft In Attack Formation` might work better with an abbreviation such as `AC_ATTACK`.
 
 An alias is optional since some developers may wish to just use full class names universally, or most of the time, and not bother with devising a set of aliases.
 
