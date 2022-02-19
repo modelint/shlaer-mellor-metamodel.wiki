@@ -6,6 +6,7 @@ Subsystem range: 20-49
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/class-and-attribute-subsystem/class-attribute-cd.pdf)
 ##### Class descriptions
++ [[Alias]]
 + [[Attribute]]
 + [[Attribute In Derivation]]
 + [[Derived Attribute]]
