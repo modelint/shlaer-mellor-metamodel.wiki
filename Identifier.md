@@ -1,5 +1,7 @@
 “An Identifier is a set of one or more Attributes that uniquely distinguishes each instance of a Class.” [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
+We can clarify the concept of uniqueness further. Given a populated Class and a value for each Attribute of some Identifier of that Class, at most one Instance of that Class can be selected using that set of Identifier Attribute values.
+
 [[images/identifier-10.png]]
 
 An Identifier is not simply a means of locating an instance. Identity is a constraint that ensures that no two instances share certain values. To express a rule that two chess pieces may not be placed on the same square, for example, tag the attribute pair (rank, file) as an Identifier. 
