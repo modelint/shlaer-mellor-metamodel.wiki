@@ -1,4 +1,4 @@
-A typically shorter name for a Class, especially useful when the Class's name is particularly long. Aliases for long names become useful in action language. Compare these two statements:
+A typically shorter name for a Class, especially useful when the Class's name is particularly long. Aliases for long names become useful in action language. Compare these two statements in Scrall:
 
 `my aircraft .= /R1/AC( Tail number: in.ID )`
 
