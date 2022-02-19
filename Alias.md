@@ -11,11 +11,11 @@ The second example is preferable in the example above since it is easier to read
 An alias is optional since some developers may wish to just use full class names universally, or most of the time, and not bother with devising a set of aliases.
 
 ### Identifiers
-1. Name
+1. Name + Class + Domain
 
 ### Attributes
 #### Name
 
-A short name.
+A short name
 
-Type: Alias Name (suggest all caps with underscore delimiters with a limit of 16 characters)
+Type: Alias Name (style suggestion: all caps with underscore delimiters with a limit of 16 characters)
