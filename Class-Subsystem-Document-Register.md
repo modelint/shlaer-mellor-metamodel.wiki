@@ -9,7 +9,7 @@ Here's what has migrated, at least partially, so far...
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | [Class and Attribute Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Class-and-Attribute-Subsystem) | Leon Starr | 2010-9-9 | 2022-1-18 | 4.0.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/class-and-attribute-subsystem) | 20-49
+| 1   | [Class and Attribute Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Class-and-Attribute-Subsystem) | Leon Starr | 2010-9-9 | 2022-2-20 | 4.3.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/class-and-attribute-subsystem) | 20-49
 | 2   | [Domain Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Domain-Subsystem) | Leon Starr | 2006-8-20 | 2022-1-6 | 2.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/domain-subsystem) | 1-19
 | 3   | [Relationship Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Subsystem) | Leon Starr | 2006-8-20 | 2022-1-6 | 2.4.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/relationship-subsystem) | 100-149
 | 4   | [State Model Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/State-Model-Subsystem) | Leon Starr | 2006-8-20 | 2012-1-12 | 3.2.4 | [Legacy-PDF](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/legacy-miuml/miUML%20td4%20State%20Subsystem.pdf) | 500-524
