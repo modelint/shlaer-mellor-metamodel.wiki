@@ -9,4 +9,8 @@ By ‘instance invariant’ we mean that the rules abstracted by a Relationship 
 
 ### Attributes
 
-No non-referential attributes
+#### Rnum
+
+A number of the form `R<n>` such as `R1, R2, ...`. A numbering range is established for each Subsystem.
+
+**Type:** Relationship Number, based on Nominal
