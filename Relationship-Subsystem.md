@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.3 / Leon Starr / Version 2.4.0_
+_mint.sm-meta.action.td.3 / Leon Starr / Version 2.4.0 with upgrade to 3.x in progress_
 
 This subsystem ... (to be filled in)
 
