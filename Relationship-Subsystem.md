@@ -6,6 +6,14 @@ Subsystem range: 100-149
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/relationship-subsystem/relationship-subsystem-cd.pdf)
 
-#### Class descriptions
+##### Class descriptions
++ [[Association]]
++ [[Association Class]]
++ [[Asymmetric Perspective]]
++ [[P Perspective]]
++ [[Relationship]]
++ [[Symmetric Perspective]]
++ [[T Perspective]]
++ [[Unary Association]]
 
-#### Relationship descriptions
+##### Relationship descriptions
