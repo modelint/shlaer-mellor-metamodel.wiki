@@ -10,8 +10,6 @@ Here are two examples of Binary Associations. One is drawn between two Classes a
 
 There are still two distinct Perspectives in the reflexive case even though the multiplicity and conditionality happen to be the same.
 
-Had the modeler chosen the names `is executed before / is executed after` for the reflexive example, the active/passive designations would be applied arbitrarily since both names would be in the active voice.
-
 ### Identifiers
 1. Rnum + Domain
 
