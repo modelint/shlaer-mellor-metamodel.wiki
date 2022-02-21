@@ -6,7 +6,7 @@ A reflexive Binary Association may be created on a single Class such that each o
 
 Here are two examples of Binary Associations. One is drawn between two Classes and the other is reflexive on a single Class.
 
-[[images/relationship/binary-association-10.png]]
+[[images/relationship-subsystem/binary-association-10.png]]
 
 There are still two distinct Perspectives in the reflexive case even though the multiplicity and conditionality happen to be the same.
 
