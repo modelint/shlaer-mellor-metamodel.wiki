@@ -10,6 +10,7 @@ Subsystem range: 100-149
 + [[Association]]
 + [[Association Class]]
 + [[Asymmetric Perspective]]
++ [[Binary Association]]
 + [[Perspective]]
 + [[P Perspective]]
 + [[Relationship]]
