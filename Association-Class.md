@@ -15,3 +15,10 @@ As shown below, a Class may not play both the participating class role and the A
 [[images/relationship-subsystem/association-class-10.png]]
 
 [[images/relationship-subsystem/association-class-20.png]]
+
+### Identifiers
+1. Rnum + Class + Domain
+
+### Attributes
+
+(no non-referential attributes)
