@@ -6,3 +6,10 @@ So we just use the arbitrary names T and P (think Terrance and Philip from the S
 
 The important thing is that we can refer to each Perspective uniquely.
 
+### Identifiers
+1. Rnum + Domain + Side
+
+### Attributes
+
+No non-referential attributes
+
