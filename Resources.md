@@ -16,7 +16,7 @@ Here are some links to documents that inform the metamodel development.
 
 ## Papers
 
-##### [OOA96](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/OOA96.pdf)
+##### [OOA96] [OOA96](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/OOA96.pdf)
 
 
 
