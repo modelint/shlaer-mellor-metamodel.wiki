@@ -5,8 +5,22 @@ A Perspective is a point of view from one Class of an Association looking toward
 
 ### Attributes
 
+#### Side
+
+The Perspective is on this side of an Association.
+
+**Type:** Side `[ T | P | S ]`
+
 #### Phrase
+
+This is the verb phrase written on one side of an Association. It is the modeler’s responsibility to ensure that the phrase is adequately precise, descriptive and correct with respect to the specified conditionality and multiplicity.
 
 #### Conditional
 
+If true, this Perspective is conditional. So it is possible that no instances on this side are mapped in the Association.
+
+**Type:** Boolean
+
 #### Multiplicity
+
+**Type:** One Many `[ 1 | M ]`
