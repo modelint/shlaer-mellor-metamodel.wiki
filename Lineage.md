@@ -11,3 +11,8 @@ If an entity can migrate to a different specialization (change its Subclass), it
 It gets a bit more interesting when multiple Generalizations are interconnected as shown.
 
 [[images/relationship-subsystem/lineage-10.png]]
+
+In the example above, instantiation of D requires instantiation of the Facets A, E, H and G.  Note that the R3 specialization is predetermined by the choice of D in R1. E must be specialized as G. Fortunately, a straightforward algorithm can be run at metamodel population time (model edit time) to determine which lineage of Facets must be instantiated or deleted as a group. Lineages for the above example are shown here:
+
+[[images/relationship-subsystem/lineage-20.png]]
+
