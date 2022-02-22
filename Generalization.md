@@ -11,3 +11,10 @@ A real world entity in a Generalization is represented by a single Superclass in
 Certain tags should be added to class diagrams when translated from miUML to OMG UML.  Each Superclass should be tagged { abstract } and each Generalization should be tagged { disjoint, complete }. Since all Generalizations in Shlaer-Mellor conform to these tags, they can be safely assumed.
 
 [[images/relationship-subsystem/generalization-20.png]]
+
+### Identifiers
+1. Rnum + Domain
+
+### Attributes
+
+No non-referential attributes
