@@ -25,3 +25,13 @@ Furthermore, the Lineage concept is essential when verifying that a newly create
 And by incorporating a Lineage tracing algorithm into the metamodel, there is no need for each model editor to reinvent a potentially faulty algorithm.
 But perhaps the most important reason for modeling Lineage is to provide a precise meaning of ‘real/abstract world entity’.
 
+### Identifiers
+1. Lnum + Domain
+
+### Attributes
+#### Lnum
+
+A number in the form LIN<n> starting from 1, such as LIN1, LIN2, ...
+
+**Type:** Lineage Number, based on Nominal
+
