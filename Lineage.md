@@ -19,3 +19,6 @@ In the example above, instantiation of D requires instantiation of the Facets A,
 There are a few advantages to incorporating the Lineage concept into the metamodel. It makes it possible to validate the integrity of Generalization data (M0) populations. A model editor can take advantage of this information to warn the model developer when action language yields an incomplete entity. Also, the metamodel can be consulted during action language execution to verify correct instantiation.
 
 Furthermore, the Lineage concept is essential when verifying that a newly created Subclass does not, through a chain of references end up as a Superclass of itself and vice versa.
+
+[[images/relationship-subsystem/lineage-30.png]]
+
