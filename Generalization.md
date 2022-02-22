@@ -6,6 +6,6 @@ If we consider the set of all aircraft, for example, we might see Attributes suc
 
 [[images/relationship-subsystem/generalization-10.png]]
 
-A real world entity in a Generalization is represented by a single Superclass instance and a single Subclass instance. There is no such thing as an `Aircraft`, according to the model shown above, which is not either a `Fixed Wing Aircraft` or a `Rotary Wing Aircraft`.  Also, there is no such thing as an aircraft which is both, again, according to the model.  Different requirements, accommodating VTOL aircraft, for example, may necessitate a different model and possibly a combination of multiple Generalizations and additional Associations.
+A real world entity in a Generalization is represented by a single Superclass instance and a single Subclass instance. There is no such thing as an `Aircraft`, according to the model shown above, which is not either a `Fixed Wing Aircraft` or a `Rotary Wing Aircraft`. Also, there is no such thing as an aircraft which is both, again, according to the model. Different requirements, accommodating VTOL aircraft, for example, may necessitate a different model and possibly a combination of multiple Generalizations and additional Associations.
 
 Certain tags should be added to class diagrams when translated from miUML to OMG UML.  Each Superclass should be tagged { abstract } and each Generalization should be tagged { disjoint, complete }.  Since all Generalizations in miUML conform to these tags, they are unnecessary when it is understood that the class diagram is a miUML class diagram.
