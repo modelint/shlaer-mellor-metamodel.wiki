@@ -16,6 +16,7 @@ Subsystem range: 100-149
 + [[Generalization]]
 + [[Lineage]]
 + [[Minimal Partition]]
++ [[Ordinal Relationship]]
 + [[Perspective]]
 + [[P Perspective]]
 + [[Relationship]]
