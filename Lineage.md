@@ -9,3 +9,5 @@ Incomplete entities are illegal. So it is always necessary to leave a complete e
 If an entity can migrate to a different specialization (change its Subclass), it is necessary to ensure that enough new Instances are created to end up with a complete Object while ensuring that all all Instances pertinent only to the prior specialization are deleted.  In the single Generalization case, this simply means creating one new Subclass instance and deleting one old Subclass instance.
 
 It gets a bit more interesting when multiple Generalizations are interconnected as shown.
+
+[[images/relationship-subsystem/lineage-10.png]]
