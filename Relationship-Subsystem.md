@@ -11,7 +11,6 @@ Subsystem range: 100-149
 + [[Association Class]]
 + [[Asymmetric Perspective]]
 + [[Binary Association]]
-+ [[Class in Generalization]]
 + [[Class in Lineage]]
 + [[Generalization]]
 + [[Lineage]]
