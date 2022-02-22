@@ -9,3 +9,10 @@ This constraint has been formalized to preclude the abuse, in Executable UML, of
 One motivation is to slap two lifecycles on a Class. But the one-lifecycle rule is the foundation of Class definition, so the need for two distinct lifecycles implies that the analysis is flawed and that there are in fact two distinct Classes required (or the subject matter Domain is abstracted poorly or any number of possible analysis errors).
 
 The history of programming languages has repeatedly demonstrated that the best intentioned language cannot police itself against clever abuse. That’s always going to happen, and not always for the worse. On the other hand, there is no reason to provide features ripe for mischief that have no other utility.
+
+### Identifiers
+1. Rnum + Domain
+
+### Attributes
+
+No non-referential attributes
