@@ -6,4 +6,9 @@ The key principle is that one thing in the domain of interest is modeled as mult
 
 A Facet then is simply the incorporation of a Class into a Generalization as either a Superclass or a Subclass. 
 
+### Identifiers
+1. Class + Rnum + Domain
 
+### Attributes
+
+No non-referential attributes
