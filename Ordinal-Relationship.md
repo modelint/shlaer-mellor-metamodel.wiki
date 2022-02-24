@@ -1,4 +1,4 @@
-An ordinal relationship is just like an assymmetric reflexive Binary Association since it also has two perspectives.
+An ordinal relationship is just like an asymmetric reflexive Binary Association since it also has two perspectives.
 
 In the example below, OR1 is formalized by the Height and Tower stack attributes. Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
 
