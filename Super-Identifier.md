@@ -12,6 +12,11 @@ In this first example, we enforce the constraint by numbering both Students and 
 
 [[images/class-attribute-subsystem/super-identifier-10.png]]
 
+In the above class diagram we see that R2 is formalized by creating a Reference to the Professor's Identifier from the Student Class and then merging the Department referential Attribute. It is formalized as follows:
+
+    R3: Student.(Department) -> Department.ID
+    R2: Student.(Advisor, Department) -> Professor.(ID, Department)
+
 
 
 Now we can simplify by calling out a Super Identifier and then using it to formalize one of the Associations as shown:
