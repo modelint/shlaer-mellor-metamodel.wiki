@@ -21,9 +21,15 @@ But all this assumes that we have the luxury of numbering `Student` and `Profess
 
 [[images/class-attribute-subsystem/super-identifier-20.png]]
 
-In the above class diagram we see that `R2` is formalized by a reference to an Identifier with a single Identifier Attribute, `Professor.ID`. So merging the `Department` referential Attribute is no longer an option. Instead we would have to define a constraint on the value of the `Student.Department` Attribute via `R3/R1`. And this constraint would not be visible directly on the class diagram. You would have to dig into the model descriptions to find it.
+In the above class diagram we see that `R2` is formalized by a reference to an Identifier with a single Identifier Attribute, `Professor.ID`. So merging the `Department` referential Attribute is no longer an option. Instead we would have to define a constraint on the value of the `Student.Department` Attribute via `R3/R1`. And this constraint would not be visible directly on the class diagram. You would have to dig into the model descriptions to find it. The formalization and constraint are as follows:
+
+    R3: Student.(Department) -> Department.ID
+    R3c: Student.Department = R3/R1/Professor.Department
+    R2: Student.(Advisor) -> Professor.(ID)
 
 As we can see below, the declaration of a Super Identifier yields another solution.
 
 [[images/class-attribute-subsystem/super-identifier-30.png]]
+
+Here we have declared Super Key `I2` on `Professor` which includes the `Department` Identifier Attribute. The `*` symbol is a suggested notation to clarify that this is a Super Key. Now we can reference that Identifier instead on R2 which brings the `Department` reference into the `Student` class so that we can define the merge as we did originally. There is now no need to specify any additional constraint.
 
