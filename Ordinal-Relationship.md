@@ -9,3 +9,8 @@ Instead of using referential attributes, an ordinal relationship uses a relation
 Traversal in one direction or the other requires the relationship name and either the next ascending or descending value as indicated by the perspective name.
 
     next highest floor .= my floor/OR1/higher
+
+### Identifiers
+1. Rnum + Domain
+
+### Attributes
