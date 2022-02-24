@@ -12,4 +12,7 @@ Consider the following example:
 
 Now we can simplify by calling out a Super Identifier and then using it to formalize one of the Associations as shown:
 
-[[images/class-attribute-subsystem/super-identifier-10.png]]
+[[images/class-attribute-subsystem/super-identifier-20.png]]
+
+[[images/class-attribute-subsystem/super-identifier-30.png]]
+
