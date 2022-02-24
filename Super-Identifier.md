@@ -17,9 +17,7 @@ In the above class diagram we see that R2 is formalized by creating a Reference 
     R3: Student.(Department) -> Department.ID
     R2: Student.(Advisor, Department) -> Professor.(ID, Department)
 
-
-
-Now we can simplify by calling out a Super Identifier and then using it to formalize one of the Associations as shown:
+But all this assumes that we have the luxury of numbering Students and Professors locally by Department. What if that
 
 [[images/class-attribute-subsystem/super-identifier-20.png]]
 
