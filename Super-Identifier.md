@@ -17,9 +17,13 @@ In the above class diagram we see that R2 is formalized by creating a Reference 
     R3: Student.(Department) -> Department.ID
     R2: Student.(Advisor, Department) -> Professor.(ID, Department)
 
-But all this assumes that we have the luxury of numbering Students and Professors locally by Department. What if that
+But all this assumes that we have the luxury of numbering Students and Professors locally by Department. What if the university numbers all Professors, Students or both uniquely independent of Department?
 
 [[images/class-attribute-subsystem/super-identifier-20.png]]
+
+In the above class diagram we see that R2 is formalized by a reference to an Identifier with a single Identifier Attribute, `Professor.ID`. So merging the Department ID is no longer an option. Instead we would have to define a constraint on the value of the `Student.Department` Attribute via R3/R1. And this constraint would not be visible directly on the class diagram. You would have to dig into the model descriptions to find it.
+
+As we can see below, the declaration of a Super Identifier yields another solution.
 
 [[images/class-attribute-subsystem/super-identifier-30.png]]
 
