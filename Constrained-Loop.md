@@ -8,7 +8,7 @@ A constrained loop requires that B is necessarily a subset of A.
 
 [[images/relationship-subsystem/constrained-loop-10.png]]
 
-See \[HTBCM\] for a a detailed illustration of the set constraints on the above example.
+See [\[HTBCM\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#htbcm-executable-uml-how-to-build-class-models-leon-starr-prentice-hall-2002) for a a detailed illustration of the set constraints on the above example.
 [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002) refers to the case where B is always an improper subset of A, in other words, B = A as an ‘equal set constraint’.  The case where B is always a subset, but not necessarily equal to A, is referred to in [MB] as a ‘subset constraint’.   Whether or not a an equivalence or a subset constraint applies is simply the consequence of the aggregate multiplicities present in the loop.  There is no need then to record the distinction in the metamodel as the statement that a loop is constrained is adequate to make the analysis intention clear.
 
 
