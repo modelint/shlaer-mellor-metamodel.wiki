@@ -8,7 +8,7 @@ But there are cases, especially in a constrained loop like the Student-Professor
 
 In the following examples we want to model the university where each `Student` may choose an advising `Professor` who works in the same `Department` as the student's major.
 
-In this first example, we enforce the constraint by numbering both `Students` and `Professors` locally within each `Department`.
+In this first example, we enforce the constraint by numbering both `Student` and `Professor` locally within each `Department`.
 
 [[images/class-attribute-subsystem/super-identifier-10.png]]
 
