@@ -1,0 +1,1 @@
+This is what we think of as an Identifier in a Shlaer-Mellor model. If you remove any one of an Irreducible Identifier's Attributes, it no longer has the property where zero or one instance with a set of values plugged in.
