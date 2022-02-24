@@ -14,3 +14,12 @@ See [\[HTBCM\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resourc
 
 No Association in a Constrained Loop is ‘special’. This is an important point as the notation recommended in [MB] and [HTBCM] and [\[OOA96\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ooa96-the-ooa96-report-sally-shlaer-neil-lang) to indicate a Constrained Loop can be misinterpreted since the constraint is typically written next to a specific Association. Regardless of notation used, it is best to think of a Constrained Loop as simply a set of interconnected Relationships designated as constrained. In other words, the loop is the item of interest, not any particular component Association.
 See the references mentioned above for specific examples of Constrained Loops.
+
+### Identifiers
+1. CLnum + Domain
+
+#### CLnum
+
+
+
+**Type:**
