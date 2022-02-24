@@ -33,3 +33,10 @@ As we can see below, the declaration of a Super Identifier yields another soluti
 
 Here we have declared Super Key `I2` on `Professor` which includes the `Department` Identifier Attribute. The `*` symbol is a suggested notation to clarify that this is a Super Key. Now we can reference that Identifier instead on R2 which brings the `Department` reference into the `Student` class so that we can define the merge as we did originally. There is now no need to specify any additional constraint.
 
+### Identifiers
+1. Number + Class + Domain
+
+### Attributes
+
+No non-referential attributes
+
