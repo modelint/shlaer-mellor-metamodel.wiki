@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.3 / Leon Starr / Version 3.x with upgrade to 4.2.x in progress, See working-4-2-x-relationship-subsystem branch for the latest goodness_
+_mint.sm-meta.action.td.3 / Leon Starr / Version 4.3.0 in progress, See working-4-2-x-relationship-subsystem branch for the latest goodness_
 
 Here we define the overall structure of each kind of class model relationship. For example: What are all the key components in a Binary Association? How many Perspectives are there? When can an Association Class be involved? What is the mimimal Generalization you can create? These are the kinds of questions answered in this subsystem.
 
