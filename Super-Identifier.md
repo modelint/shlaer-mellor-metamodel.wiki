@@ -5,3 +5,11 @@ The name 'Super' is taken from the term 'Superkey' defined in relational theory 
 In almost all cases, we can safely ignore the potential Super Identifiers since we don't generally make use of them.
 
 But there are cases, especially in a constrained loop like the Student-Professor example from [\[OOA96\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ooa96-the-ooa96-report-sally-shlaer-neil-lang) that benefit by designation of some particular Super Identifier.
+
+Consider the following example:
+
+[[images/class-attribute-subsystem/super-identifier-10.png]]
+
+Now we can simplify by calling out a Super Identifier and then using it to formalize one of the Associations as shown:
+
+[[images/class-attribute-subsystem/super-identifier-10.png]]
