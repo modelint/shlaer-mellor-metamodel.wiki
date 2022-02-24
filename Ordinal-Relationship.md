@@ -14,3 +14,19 @@ Traversal in one direction or the other requires the relationship name and eithe
 1. Rnum + Domain
 
 ### Attributes
+
+#### Ascending perspective
+
+The meaning of increasing values is described by this perspective.
+
+For example `higher` in the context of the elevator example above is associated with increasing `Height` values.
+
+**Type:** Phrase Name, based on Name
+
+#### Descending perspective
+
+The meaning of decreasing values is described by this perspective.
+
+For example `lower` in the context of the elevator example above is associated with decreasing `Height` values.
+
+**Type:** Phrase Name, based on Name
