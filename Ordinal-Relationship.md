@@ -4,7 +4,15 @@ Instead, an Ordinal Relationship is formalized with one of its Identifiers where
 
 A ranking attribute must be defined with a Type that supports the `greater/less than` comparison operations.
 
-In the example below, OR1 is formalized by the Height and Tower stack attributes. Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
+In the example below, OR1 is formalized by Identifier `I` composing the `Height` and `Tower stack` Identifier Attributes.
+
+Here the ranking attribute is `Height` since distances can be compared to yield a sequential vertical order.
+
+
+
+
+
+ Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
 
 [[images/relationship-subsystem/ordinal-relationship-10.png]]
 
