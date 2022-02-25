@@ -12,6 +12,7 @@ One perspective on an Ordinal Relationship is associated with ascending values w
 
 In a simple Ordinal Relationship, we can use a single attribute identifier to establish a total ordering on all instances of the class.
 
+
 [[images/relationship-subsystem/ordinal-relationship-10.png]]
 
 
