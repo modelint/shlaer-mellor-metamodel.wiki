@@ -1,8 +1,20 @@
-An ordinal relationship is just like an asymmetric reflexive Binary Association since it also has two perspectives.
+Unlike Association and Generalization Relationships, an Ordinal Relationship is not formalized with referential attributes.
 
-In the example below, OR1 is formalized by the Height and Tower stack attributes. Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
+Instead, an Ordinal Relationship is formalized with one of its Identifiers where one of that Identifier's component Identifier Attributes serves as a ranking attribute on the relationship.
+
+A ranking attribute must be defined with a Type that supports the `greater/less than` comparison operations.
+
+In the example below, `OR1`  is formalized by Identifier `I` composing the `Height` and `Tower stack` Identifier Attributes.
+
+Here the ranking attribute is `Height` since distances can be compared to yield a sequential vertical order.
+
+One perspective on an Ordinal Relationship is associated with ascending values while the other corresponds to descending values.
+
+In a simple Ordinal Relationship, we can use a single attribute identifier to establish a total ordering on all instances of the class.
 
 [[images/relationship-subsystem/ordinal-relationship-10.png]]
+
+
 
 Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
 
