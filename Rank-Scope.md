@@ -1,0 +1,1 @@
+[[images/relationship-subsystem/rank-scope-10.png]]
