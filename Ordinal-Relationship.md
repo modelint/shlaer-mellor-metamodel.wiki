@@ -16,6 +16,8 @@ In a simple Ordinal Relationship, we can use a single attribute identifier to es
 
 We could have used a reflexive Binary Association instead, but we would have difficulty nailing down some important constraints. A 1:1 would require the sequence to wrap around like a ring. A 1c:1c would account for the highest and lowest cases, but would simultaneously leave open the possibility of gaps in the sequence. There's nothing about a 1c:1c Binary Association multiplicity pair that says that the 'c' case must be the highest and lowest `Priority` values only.
 
+Note also that by using an Identifier, we are assured that no two instances are at the same ranking position. In our example, there can be no two `Alert Level` instances sharing the same `Priority` value.
+
 Furthermore, we take advantage of the 'RANK' relational operation to implement an action like the following which selects the Alert Level instance with the highest priority:
 
     highest priority alert .= Alert Level(-^Priority)  // rank in descending order and return lowest priority instance reference (priority 1)
@@ -28,10 +30,11 @@ In many cases we want to model a partial ordering instead. In other words, we wa
 
 This can be accomplished by formalizing our Ordinal Relationship with a multi attribute identifier as shown in the next example:
 
-as we do in the following example:
-
 [[images/relationship-subsystem/ordinal-relationship-20.png]]
 
+Here we order 'Floors` by their vertical height. But `Floors' are constructed independently within each `Tower Stack`. Each `Tower Stack` requires its own local ordering of `Floor` instances. 
+
+But across all 'Floors' In other words, not two `'Floor` levels may be at the same height within their `Tower Stack`. And we will never compare floor levels across multiple 'Tower Stack' instances since, in our application, an elevator cabin may only traverse vertically.
 
 
 Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
