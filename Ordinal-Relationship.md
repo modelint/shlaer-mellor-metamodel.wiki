@@ -22,7 +22,16 @@ Furthermore, we take advantage of the 'RANK' relational operation to implement a
 
 Now we can find the next lowest priority like so:
 
-    downgraded priority = highest priority alert/OR13/higher
+    downgraded priority = highest priority alert/OR13/less urgent // returns instance ref (priority 2)
+
+In many cases we want to model a partial ordering instead. In other words, we want to break our population down into mutually exclusive ordered subsets.
+
+This can be accomplished by formalizing our Ordinal Relationship with a multi attribute identifier as shown in the next example:
+
+as we do in the following example:
+
+[[images/relationship-subsystem/ordinal-relationship-20.png]]
+
 
 
 Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
