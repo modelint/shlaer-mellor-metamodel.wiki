@@ -34,13 +34,17 @@ This can be accomplished by formalizing our Ordinal Relationship with a multi at
 
 Here we order 'Floors` by their vertical height. But `Floors' are constructed independently within each `Tower Stack`. Each `Tower Stack` requires its own local ordering of `Floor` instances. There can be two 'Floor' instances at the same height in different 'Tower Stacks', but within a single 'Tower Stack', no two 'Floor' instances can have the same height. It's a physical impossibility.
 
+To formalize this rule, we formalize our Ordinal Relationship with a multiple attribute Identifier. Only one of the component attributes of this Identifier is our ranking attribute, `Height`. The other component (you could have more) establishes our partial ordering within the `Floor` class as shown.
 
+Our Ordinal Relationship ensures that there are no Floors at the same level within a `Tower Stack` and that there is a complete ordering within each `Tower Stack`. A similar constraint using a Binary Association is more complex.
 
-Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
+Now imagine that we are defining an action to support the traversal of an elevator 'Cabin' within a `Tower Stack`.
 
-Traversal in one direction or the other requires the relationship name and either the next ascending or descending value as indicated by the perspective name.
+    next highest floor .= my floor/OR1/higher  // Get the next highest floor
 
-    next highest floor .= my floor/OR1/higher
+Even more useful:
+
+    nearest requested floor above .= my floor/
 
 ### Identifiers
 1. Rnum + Domain
