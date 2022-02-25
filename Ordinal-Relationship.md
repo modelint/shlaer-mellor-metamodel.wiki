@@ -4,19 +4,17 @@ Instead, an Ordinal Relationship is formalized with one of its Identifiers where
 
 A ranking attribute must be defined with a Type that supports the `greater/less than` comparison operations.
 
-In the example below, OR1 is formalized by Identifier `I` composing the `Height` and `Tower stack` Identifier Attributes.
+In the example below, `OR1`  is formalized by Identifier `I` composing the `Height` and `Tower stack` Identifier Attributes.
 
 Here the ranking attribute is `Height` since distances can be compared to yield a sequential vertical order.
 
 One perspective on an Ordinal Relationship is associated with ascending values while the other corresponds to descending values.
 
-
-
-
-
- Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
+In a simple Ordinal Relationship, we can use a single attribute identifier to establish a total ordering on all instances of the class.
 
 [[images/relationship-subsystem/ordinal-relationship-10.png]]
+
+
 
 Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
 
