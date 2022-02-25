@@ -1,7 +1,8 @@
-The Rank Scope determines the scope of any partial ordering among instances of the Ordinal Relationship's Class.
+An Identifier Attribute used to formalize an Ordinal Relationship
 
-With only a single Rank Attribute and no additional scope, all instances of the class are part of the same ordered sequence.
+### Identifiers
+1. Rnum + Attribute + Class + Domain
 
-If defined, set of one or more Rank Scope attributes will partition the instance population into individually ordered subsets as shown below:
+### Attributes
 
-[[images/relationship-subsystem/rank-scope-10.png]]
+No non-referential attributes
