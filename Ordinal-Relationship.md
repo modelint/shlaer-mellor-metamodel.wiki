@@ -8,6 +8,8 @@ In the example below, OR1 is formalized by Identifier `I` composing the `Height`
 
 Here the ranking attribute is `Height` since distances can be compared to yield a sequential vertical order.
 
+One perspective on an Ordinal Relationship is associated with ascending values while the other corresponds to descending values.
+
 
 
 
