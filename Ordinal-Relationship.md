@@ -4,9 +4,6 @@ Instead, an Ordinal Relationship is formalized with one of its Identifiers where
 
 A ranking attribute must be defined with a Type that supports the `greater/less than` comparison operations.
 
-An ordinal relationship is similar to a 1:1 asymmetric reflexive Binary Association.
-
-
 In the example below, OR1 is formalized by the Height and Tower stack attributes. Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
 
 [[images/relationship-subsystem/ordinal-relationship-10.png]]
