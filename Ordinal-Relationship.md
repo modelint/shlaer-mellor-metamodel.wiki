@@ -1,6 +1,6 @@
 Unlike Association and Generalization Relationships, an Ordinal Relationship is not formalized with referential attributes.
 
-Instead, an Ordinal Relationship is formalized with one of its Identifiers where one of that Identifier's component Identifier Attributes serves as a ranking attribute on the relationship.
+Instead, an Ordinal Relationship is formalized with one of its Identifiers where one of its component Identifier Attributes serves as a ranking attribute on the relationship.
 
 A ranking attribute must be defined with a Type that supports the `greater/less than` comparison operations.
 
