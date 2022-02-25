@@ -23,7 +23,6 @@ Subsystem range: 100-149
 + [[Ordinal Relationship]]
 + [[Perspective]]
 + [[P Perspective]]
-+ [[Rank Attribute]]
 + [[Relationship]]
 + [[Subclass]]
 + [[Superclass]]
