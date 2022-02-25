@@ -32,9 +32,8 @@ This can be accomplished by formalizing our Ordinal Relationship with a multi at
 
 [[images/relationship-subsystem/ordinal-relationship-20.png]]
 
-Here we order 'Floors` by their vertical height. But `Floors' are constructed independently within each `Tower Stack`. Each `Tower Stack` requires its own local ordering of `Floor` instances. 
+Here we order 'Floors` by their vertical height. But `Floors' are constructed independently within each `Tower Stack`. Each `Tower Stack` requires its own local ordering of `Floor` instances. There can be two 'Floor' instances at the same height in different 'Tower Stacks', but within a single 'Tower Stack', no two 'Floor' instances can have the same height. It's a physical impossibility.
 
-But across all 'Floors' In other words, not two `'Floor` levels may be at the same height within their `Tower Stack`. And we will never compare floor levels across multiple 'Tower Stack' instances since, in our application, an elevator cabin may only traverse vertically.
 
 
 Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
