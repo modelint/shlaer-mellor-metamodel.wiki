@@ -1,4 +1,9 @@
-An ordinal relationship is just like an asymmetric reflexive Binary Association since it also has two perspectives.
+Unlike Association and Generalization Relationships, an Ordinal Relationship is not formalized with referential attributes.
+
+Instead, an Ordinal Relationship is formalized with one of its Identifier's in which one of that Identifier's component attributes serves as a ranking attribute.
+
+An ordinal relationship is similar to a 1:1 asymmetric reflexive Binary Association.
+
 
 In the example below, OR1 is formalized by the Height and Tower stack attributes. Increasing values of Height are unique within a Tower Stack (separate vertical unit of a Building)
 
