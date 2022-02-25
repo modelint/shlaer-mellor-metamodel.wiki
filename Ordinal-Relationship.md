@@ -42,9 +42,9 @@ Now imagine that we are defining an action to support the traversal of an elevat
 
     next highest floor .= my floor/OR1/higher  // Get the next highest floor
 
-Even more useful:
+Even more useful, assume we've added a boolean 'Stop requested' attribute to 'Floor' and we want the next highest level in our 'Tower Stack' where this attribute holds a true value. We could write something like this:
 
-    nearest requested floor above .= my floor/
+    nearest requested floor above .= my floor/OR1/higher/~/(Stop requested)  // ~ means keep 'hopping' in that direction until condition is met
 
 ### Identifiers
 1. Rnum + Domain
