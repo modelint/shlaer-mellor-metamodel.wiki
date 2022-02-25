@@ -15,6 +15,7 @@ In a simple Ordinal Relationship, we can use a single attribute identifier to es
 
 [[images/relationship-subsystem/ordinal-relationship-10.png]]
 
+We could have used a reflexive Binary Association instead, but we would have difficulty nailing down some important constraints. A 1:1 would require the sequence to wrap around like a ring. A 1c:1c would account for the highest and lowest cases, but would simultaneously leave open the possibility of gaps in the sequence. There's nothing about a 1c:1c Binary Association multiplicity pair that says that the 'c' case must be the highest and lowest `Priority` values only.
 
 
 Instead of using referential attributes, an ordinal relationship uses a relational operation that selects all floors higher than a given floor and then chooses the lowest value in that subset effectively gives us the next highest floor.
