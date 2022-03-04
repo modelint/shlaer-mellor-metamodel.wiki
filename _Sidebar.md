@@ -1,7 +1,7 @@
 ### [[Content Overview]]
 ---
 ### Class Metamodel
-[[Class Subsystem Document Register]]
+[[Class Metamodel Document Register]]
 
 #### [[Domain Subsystem]]
 
