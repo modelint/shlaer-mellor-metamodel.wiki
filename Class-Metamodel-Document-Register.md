@@ -1,4 +1,4 @@
-I am in the progress of migrating the miUML metamodel that I built back in 2006. I am converting the diagrams from Omnigraffle to Flatland and copying text in Pages to the Github wiki. In the process I will be re-thinking a lot of this work and modifying as I go.
+I am in the progress of migrating the miUML metamodel that I built back in 2006-2011. I am converting the diagrams from Omnigraffle to Flatland and copying text in Pages to the Github wiki. In the process I will be re-thinking a lot of this work and modifying as I go.
 
 This is all going to take some time.
 
