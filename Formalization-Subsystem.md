@@ -11,7 +11,7 @@ Subsystem range: 150-199
 + [[Association Reference]]
 + [[Formalizing Class Role]]
 + [[Non Association Class]]
-+ [[Class Reference]]
++ [[Reference]]
 + [[Generalization Reference]]
 + [[Simple Association Reference]]
 + [[P Reference]]
