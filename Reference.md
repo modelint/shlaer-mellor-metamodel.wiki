@@ -1,4 +1,1 @@
-A single Class makes reference 
-
-
-An Identifier on one Perspective may be referenced from a Formalizing Class using a set of Referential Attributes in that Class, each of which corresponds to some Attribute of the referenced Identifier.  In a Reference, each Attribute of the referenced Identifier must have a corresponding Referential Attribute and each Referential Attribute in the Reference must refer to a distinct Attribute in the Identifier.  So there is a complete 1:1 unconditional mapping from Reference Attributes to Identifier Attributes within a Reference.
+A Reference is a collection of referential Attributes in some source Class that collectively refer to an Identifier in some target Class. The number of Attributes in the Reference is determined by the number of Identifier Attributes in the target class's Identifier. Depending on the type of Relationship (Generalization, simple or Association Class) the number of required References varies. For example, a Generalization requires a separate Reference for each of its Subclasses.
