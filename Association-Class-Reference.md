@@ -14,6 +14,8 @@ As shown below, these two required Association Class References are considered `
 
 In the case of a symmetric Association, there will be only one `T` Perspective and both `T` and `P` Association References will refer along that same Perspective to the same Identifier.
 
+[[images/formalization-subsystem/association-class-reference-20.png]]
+
 ### Identifiers
 1. Association class + Participating class + Ref type + Rnum + Domain
 
