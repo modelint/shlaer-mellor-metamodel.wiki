@@ -10,6 +10,8 @@ For any Association formalized by an Association Class, two Association Class Re
 
 As shown below, these two required Association Class References are considered `T` and `P` reference types. In an asymmetric Association, the `T` Reference will refer to the Identifier of the Class on the `T` Perspective with the `P` Reference referring to the Identifier of the Class on the `P` Perspective.
 
+[[images/formalization-subsystem/association-class-reference-10.png]]
+
 In the case of a symmetric Association, there will be only one `T` Perspective and both `T` and `P` Association References will refer along that same Perspective to the same Identifier.
 
 ### Identifiers
