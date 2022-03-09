@@ -1,6 +1,8 @@
-A Reference is a collection of referential Attributes in some source Class that collectively refer to an Identifier in some target Class. The number of Attributes in the Reference is determined by the number of Identifier Attributes in the target class's Identifier. Depending on the type of Relationship (Generalization, simple or Association Class) the number of required References varies
+A Reference is a collection of referential Attributes in some source Class that collectively refer to an Identifier in some target Class. The number of Attributes in the Reference is determined by the number of Identifier Attributes in the target class's Identifier. Depending on the type of Relationship (Generalization, simple or Association Class) the number of required References varies. Here is an example of a Simple Association Reference:
 
-For example, a Generalization requires a separate Reference for each of its Subclasses whereas an Association formalized by an Association Class one for each Perspective originating from the Association Class. Note that a symmetric reflexive Association has only one Perspective while an asymmetric Association always has two.
+[[images/formalization-subsystem/reference-10.png]]
+
+A Generalization requires a separate Reference for each of its Subclasses whereas an Association formalized by an Association Class one for each Perspective originating from the Association Class. Note that a symmetric reflexive Association has only one Perspective while an asymmetric Association always has two.
 
 ### Identifiers
 1. Ref + From class + Rnum + Domain
