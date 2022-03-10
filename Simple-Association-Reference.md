@@ -1,7 +1,7 @@
 If both of the following conditions are met, an Association may be formalized without an Association Class:
 
 1. The Association is asymmetric
-2. The multiplicity and conditionality of the two Perspectives is **1** (one, unconditional)
+2. The multiplicity and conditionality of the two Perspectives is `1` (one, unconditional)
 
 
 
