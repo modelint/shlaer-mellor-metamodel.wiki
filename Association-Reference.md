@@ -6,7 +6,7 @@ If the Association is formalized by an Association Class, the Association Class 
 
 ### Identifiers
 
-1. From class + To class + Rnum + Domain + Ref type + Perspective
+1. Ref type + From class + To class + Rnum + Domain
 
 ### Attributes
 
