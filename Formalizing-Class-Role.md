@@ -4,6 +4,10 @@ For example, if a Class plays the role of a Subclass in some Generalization, it 
 
 A Class can play a role in a Relationship which is not a Formalizing Class Role. A Superclass, for example, is a role that a Class can play within a Generalization where it does not house any Reference formalizing that Generalization.
 
+For each type of Relationship in Shlaer-Mellor, here is each kind of Formalizing Class Role:
+
+[[images/formalization-subsystem/formalizing-class-role-10.png]]
+
 ### Identifiers
 1. Rnum + Class + Domain
 
