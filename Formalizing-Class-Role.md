@@ -1,6 +1,8 @@
 A Class may participate in any number of Relationships. If that Class houses a Reference formalizing that Relationship, it plays a _formalizing class role_.
 
-For example, if a Class that participates in a Generalization houses a Reference formalizing that Generalization, we know that it must be playing the role of a Subclass in that Relationship. Otherwise, if the Class participates in a Generalization, but does not house any Reference for that particular Relationship, it must be a Superclass.
+For example, if a Class plays the role of a Subclass in some Generalization, it must house a Reference to that Generalization's Superclass. A Subclass is an example of a Formalizing Class Role. The same Class may play many formalizing roles, including none at all. For each such role, the Class houses one or more required References, depending on the type of Relationship.
+
+A Class can play a role in a Relationship which is not a Formalizing Class Role. A Superclass, for example, is a role that a Class can play within a Generalization where it does not house any Reference formalizing that Generalization.
 
 ### Identifiers
 1. Rnum + Class + Domain
