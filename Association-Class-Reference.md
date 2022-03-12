@@ -17,7 +17,7 @@ In the case of a symmetric Association, there will be only one `T` Perspective a
 [[images/formalization-subsystem/association-class-reference-20.png]]
 
 ### Identifiers
-1. Association class + Participating class + Ref type + Rnum + Domain
+1. Ref type + Association class + Participating class + Rnum + Domain
 
 ### Attributes
 
