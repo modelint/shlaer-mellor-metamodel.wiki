@@ -1,4 +1,10 @@
-A Reference is a collection of referential Attributes defined in some source Class that collectively refer to an Identifier in some target Class. The number of Attributes in the Reference always matches the number of Identifier Attributes in the target class's Identifier. It's a one-one mapping. Depending on how the Relationship is formalized (Generalization, simple or associative Association) the number of required References varies.
+A Reference is a collection of Attributes (referential attributes) defined in some source (formalizing) Class that collectively refer to an Identifier in some referenced Class.
+
+Each referential Attribute in the formalizing class refers to an Identifier Attribute in the referenced Class, with all of the Identifier Attributes in the Reference composing the same Identifier.
+
+As shown in the second example below, the mapping is not strictly 
+
+The number of Attributes in the Reference usually matches the number of Identifier Attributes in the target class's Identifier. It's a one-one mapping. Depending on how the Relationship is formalized (Generalization, simple or associative Association) the number of required References varies.
 
 Here is an example of a simple Association formalization using a Simple Association Reference:
 
