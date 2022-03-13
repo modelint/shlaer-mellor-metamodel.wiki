@@ -25,6 +25,6 @@ If true, this Perspective is conditional. So it is possible that no instances on
 
 #### Multiplicity
 
-The number of instances that may be related to instances of the Class at the opposite Perspective.
+The number of instances that may be related to instances of the Class at the opposite Perspective. In the case of a symmetric reflexive Association, this will just be the same Perspective.
 
 **Type:** One Many `[ 1 | M ]`
