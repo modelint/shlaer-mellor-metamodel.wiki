@@ -1,4 +1,4 @@
-A simple association is formalized without defining any Association Class.
+A simple association is formalized without defining any Association Class. Note that any Association may be formalized with an Association class if the modeler chooses.
 
 If both of the following conditions are met, an Association may be formalized without an Association Class:
 
