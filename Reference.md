@@ -4,15 +4,13 @@ Here is an example of a simple Association formalization using a Simple Associat
 
 [[images/formalization-subsystem/reference-10.png]]
 
-A Generalization requires a separate Reference for each of its Subclasses whereas an Association formalized by an Association Class one for each Perspective originating from the Association Class. Note that a symmetric reflexive Association has only one Perspective while an asymmetric Association always has two.
-
 ### Identifiers
-1. Ref + From class + Rnum + Domain
+1. Ref + From class + To class + Rnum + Domain
 
 ### Attributes
 #### Ref
 
-Each type of Reference has its own name. They are `G` for generalization, `S` for simple and `T` and `P` for the association class reference types.
+Each type of Reference has its own name. These names are `G` for generalization, `R` for simple (reference) and `T` and `P` for the association class reference types.
 
 A `G` Reference will originate in a subclass and refer to a superclass.
 
