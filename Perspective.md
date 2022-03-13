@@ -7,7 +7,9 @@ A Perspective is a point of view from one Class of an Association looking toward
 
 #### Side
 
-The Perspective is on this side of an Association.
+The Perspective is on this side of an Association. For an asymmetric Association the two opposing sides are named `T` and `P` arbitrarily.
+
+On a symmetric reflexive Association, there is only one side named `S`.
 
 **Type:** Side `[ T | P | S ]`
 
