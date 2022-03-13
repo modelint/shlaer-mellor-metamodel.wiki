@@ -10,6 +10,10 @@ Here is an example of a simple Association formalization using a Simple Associat
 
 [[images/formalization-subsystem/reference-10.png]]
 
+And here is an example where Reference to partial Identifiers are used:
+
+[[images/formalization-subsystem/reference-20.png]]
+
 ### Identifiers
 1. Ref + From class + To class + Rnum + Domain
 
