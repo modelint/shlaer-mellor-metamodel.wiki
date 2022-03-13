@@ -2,7 +2,7 @@ A Reference is a collection of Attributes (referential attributes) defined in so
 
 Each referential Attribute in the formalizing class refers to an Identifier Attribute in the referenced Class, with all of the Identifier Attributes in the Reference composing the same Identifier.
 
-As shown in the second example below, the mapping is not strictly 
+As shown in the second example below, the mapping is injective and not bijective. That is to say, each referential attribute is mapped in a Reference, but not every Identifier Attribute in the referenced Identifier need always be mapped, even though this is almost always the case.
 
 The number of Attributes in the Reference usually matches the number of Identifier Attributes in the target class's Identifier. It's a one-one mapping. Depending on how the Relationship is formalized (Generalization, simple or associative Association) the number of required References varies.
 
