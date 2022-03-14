@@ -4,7 +4,7 @@ Since a Class is the definition of a set of things with the same behavior, it sh
 
 [[images/state-subsystem/lifecycle-10.png]]
 
-A classic Lifecycle example is that of an elevator Door with a circular pattern of stages such as Open, Closing, Closed, Locked, Opening. A non-physical Class such as missile Engagement might involve a linear pattern of stages of target acquisition, tracking, shooting and either success or failure. In each of these cases it may be necessary to create the relevant instance at the beginning of its Lifecycle and then delete it at the end.  Persistent instances may be defined as well which permanently exist without the need for runtime creation and deletion.
+A classic Lifecycle example is that of an elevator Door with a circular pattern of stages such as `Open`, `Closing`, `Closed`, `Locked`, and `Opening`. A non-physical Class such as missile `Engagement` might involve a linear pattern of stages of target acquisition, tracking, shooting and either success or failure. In each of these cases it may be necessary to create the relevant instance at the beginning of its Lifecycle and then delete it at the end. Persistent instances may be defined as well which permanently exist without the need for runtime creation and deletion.
 
 ### Identifiers
 1. Class + Domain
