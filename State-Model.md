@@ -10,3 +10,7 @@ Instead, we model the Moore state table, because it best embodies the state exec
 
 ### Identifiers
 1. Name + Domain
+
+### Attributes
+
+No non-referential attributes
