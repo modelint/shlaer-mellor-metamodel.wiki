@@ -14,13 +14,13 @@ Here are some links to documents that inform the metamodel development.
 
 ##### [RTCP] [Relational Theory for Computer Professionals, C.J.Date](https://www.amazon.com/Relational-Theory-Computer-Professionals-Databases/dp/144936943X/ref=sr_1_1?crid=2HNZSGB7EFQKN&keywords=relational+theory+for+computer+professionals&qid=1644287002&sprefix=relational+theory+for+computer+professionals%2Caps%2C133&sr=8-1)
 
-## Papers
+##### [MATHDP] [Applied Mathematics for Database Professionals, Lex de Haan, Toon Koppelaars](https://link.springer.com/book/10.1007/978-1-4302-0348-3)
+
+## Papers / Articles
 
 ##### [OOA96] [The OOA96 Report, Sally Shlaer, Neil Lang](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/OOA96.pdf)
 
-
-
-##### [MATHDP] [Applied Mathematics for Database Professionals, Lex de Haan, Toon Koppelaars](https://link.springer.com/book/10.1007/978-1-4302-0348-3)
+##### [LSSYNC] [Time and Synchronization in Executable UML](https://www.modelint.com/time-and-synchronization-in-executable-uml)
 
 ## Model Realization (Andrew Mangogna)
 
