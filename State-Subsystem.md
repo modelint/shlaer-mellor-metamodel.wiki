@@ -13,4 +13,6 @@ Subsystem range: 500-549
 + [[State Model]]
 
 ##### Relationship descriptions
++ [[R500]]
++ [[R501]]
 + [[R502]]
