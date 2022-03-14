@@ -7,3 +7,6 @@ With Shlaer-Mellor, we have two distinct purposes in mind. Primarily we want to 
 In Shlaer-Mellor, the a state model is a semantic mechanism for specifying behavior known as a Moore machine. A State Model is typically shown in diagram form as a UML statechart, but this representation is almost always incomplete (which events are ignored? unexpected? is a response defined for each Event in every State?). Furthermore, statecharts do not expose the execution semantics required to drive a State Model. So rule one in metamodeling statecharts is: ‘Don’t metamodel statecharts’.  Rule two is: ‘Don’t metamodel statecharts!’
 
 Instead, we model the Moore state table, because it best embodies the state execution rules. Understand how the state table works, and this metamodel should make some sense. See the Event Response class description for an example table.
+
+### Identifiers
+1. Name + Domain
