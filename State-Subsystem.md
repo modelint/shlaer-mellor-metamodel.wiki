@@ -2,7 +2,7 @@ _mint.sm-meta.class.td.4 / Leon Starr / Version 3.2.6 / 2022-3-14_
 
 Here we model the various kinds of References used to formalize Generalization and Association Relationships.
 
-Subsystem range: 150-199
+Subsystem range: 500-549
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/formalization-subsystem/form-cd.pdf)
 
