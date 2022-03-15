@@ -1,4 +1,4 @@
-_mint.sm-meta.class.td.4 / Leon Starr / Version 3.2.6 / 2022-3-14_
+_mint.sm-meta.class.td.4a / Leon Starr / Version 3.3.0 / 2022-3-15 / in progress_
 
 Here we model assigner and lifecycle state models, states, transitions and such.
 
