@@ -4,7 +4,7 @@ The signal / creation nature of an Event is established in its Event Specificati
 
 An Event used for signaling may be polymorphic, which means that a signaling Event may be delegated.
 
-If an Event is not a Creation Event and it is handled, rather than delegated, in its State Model, it is an effective signaling event.
+If an Event is not a Creation Event and it is handled, rather than delegated, in its State Model, it is an _effective signaling event_.
 
 As such, it requires an Event Response on every State of that State Model.
 
