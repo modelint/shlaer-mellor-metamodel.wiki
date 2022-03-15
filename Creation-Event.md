@@ -2,6 +2,8 @@ An Event that causes the creation of a new Instance of a Class is a _creation ev
 
 (See also figure at [[Deletion State]] description)
 
-When a Creation Event occurs, it causes a new Instance of its Class to be created in the designated State (never a Deletion Pseudo State).  Any parameter values delivered with that Event are provided as input to the new Destination State’s Procedure executing on the new Instance.
- The UML creation pseudo-state is a notational diagram artifact and is irrelevant to the miUML semantics.  Nonetheless, a Creation Event may rendered on a UML statechart with the initial pseudo-state symbol with an arrow pointing to the designated State.
-Why must a Creation Event always monomorphic?  Consider the bank account example.  You might want to send a close signal to an instance of Account without knowing or caring whether it is checking or savings, even though the resultant behavior might be handled in only one subclass.  But you wouldn't ever try to create an instance of Account without knowing what type it should be.  (Otherwise you would create only a portion of the object, which is illegal in miUML).
+When a Creation Event occurs, it causes a new instance of its Class to be created in the designated Non Deletion State. Any parameter values delivered with that Event are provided as input to the new Destination State’s Activity executing on the newly created instance.
+
+A Creation Event is typically shown on a UML state machine diagram next to an arrow leading from the UML initial pseudo-state symbol toward an initial Non Deletion State.
+
+Why must a Creation Event always monomorphic? Consider the bank account example. You might want to send a `Close` signal to an instance of `Account` without knowing or caring whether it is checking or savings, even though the resultant behavior might be handled in only one subclass. But you wouldn't ever try to create an instance of Account without knowing what type it should be.  Otherwise you would create only a portion of the instance, which is not possible.
