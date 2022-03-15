@@ -8,9 +8,15 @@ Subsystem range: 500-549
 
 ##### Class descriptions
 + [[Assigner]]
++ [[Creation Event]]
++ [[Deletion State]]
 + [[Lifecycle]]
++ [[Non Deletion State]]
++ [[Non Transition]]
++ [[Single Assigner]]
 + [[State]]
 + [[State Model]]
++ [[Transition]]
 
 ##### Relationship descriptions
 + [[R500]]
