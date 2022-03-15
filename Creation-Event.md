@@ -1,0 +1,7 @@
+An Event that causes the creation of a new Instance of a Class is a _creation event_. This type of Event may only appear on Lifecycle State Models and is never polymorphic.
+
+(See also figure at [[Deletion State]] description)
+
+When a Creation Event occurs, it causes a new Instance of its Class to be created in the designated State (never a Deletion Pseudo State).  Any parameter values delivered with that Event are provided as input to the new Destination State’s Procedure executing on the new Instance.
+ The UML creation pseudo-state is a notational diagram artifact and is irrelevant to the miUML semantics.  Nonetheless, a Creation Event may rendered on a UML statechart with the initial pseudo-state symbol with an arrow pointing to the designated State.
+Why must a Creation Event always monomorphic?  Consider the bank account example.  You might want to send a close signal to an instance of Account without knowing or caring whether it is checking or savings, even though the resultant behavior might be handled in only one subclass.  But you wouldn't ever try to create an instance of Account without knowing what type it should be.  (Otherwise you would create only a portion of the object, which is illegal in miUML).
