@@ -9,3 +9,11 @@ If an Event is not a Creation Event and it is handled, rather than delegated, in
 As such, it requires an Event Response on every State of that State Model.
 
 Informally, the term ‘event’ generally refers to this particular classification.
+
+### Identifiers
+
+1. ID + State model + Domain
+
+### Attributes
+
+No non-referential attributes
