@@ -19,4 +19,8 @@ This is the name that appears inside the top compartment of a class rectangle on
 
 Class numbers are part of the original Shlaer-Mellor specification. In practice, they may have little value in which case they can be hidden.
 
+A number of the form C<n>` such as `C1, C2, ...`. A numbering range is established for each Subsystem.
+
 **Type:** Class Number, based on Nominal
+
+A type specific Number() operation can be defined on Class Number to extract the numeric component for those who wish to display classic Shlaer-Mellor class numbering.
