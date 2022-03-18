@@ -14,7 +14,7 @@
 ---
 ### State Metamodel
 #### [[State Subsystem]]
-#### [[Event Specification Subsystem]]
+#### [[Event Subsystem]]
 ---
 ### Action Metamodel
 [[Action Subsystem Document Register]]
