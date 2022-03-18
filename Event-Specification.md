@@ -9,4 +9,4 @@ Something that can happen and can be detected on a given State Model is defined 
 
 The meaning of an Event is conveyed by its name. Example Events for an `elevator door` lifecycle might be `Open requested`, `Cabin arrived`, etc.
 
-**Type:** Event Name based on String
+**Type:** Event Name, based on Name
