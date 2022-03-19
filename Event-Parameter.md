@@ -1,6 +1,6 @@
-The input to a State's Activity defines a set of required data items that must always be supplied. Each such data item is an _activity input_.
+The input to a State's Activity defines a set of required data items that must always be supplied. Each such data item is an _event parameter_.
 
-For example, an Activity in some State on an `Aircraft` State Model that locates reachable landing `Airports` may require a `current max range` input.
+For example, an Activity in some State on an `Aircraft` State Model that locates reachable landing `Airports` may require a `current max range` parameter.
 
 ### Identifiers
 1. Name + Signature + State model + Domain
@@ -8,6 +8,6 @@ For example, an Activity in some State on an `Aircraft` State Model that locates
 ### Attributes
 
 #### Type
-The input's data type.
+The parameter's data type.
 
 **Type:** Type Name
