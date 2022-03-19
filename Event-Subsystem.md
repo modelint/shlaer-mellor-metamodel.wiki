@@ -9,7 +9,7 @@ Subsystem range: 550-599
 _Note: The diagram above is legacy miUML and has not yet been converted to SM / Flatland. The document ID has changed and the name has been changed from Polymorphism to Event Specification_
 
 ##### Class descriptions
-+ [[Activity Input]]
++ [[Event Parameter]]
 + [[Event Signature]]
 + [[Event Specification]]
 
