@@ -1,4 +1,4 @@
-_mint.sm-meta.class.td.4a / Leon Starr / Version 3.3.4 / 2022-3-16_
+_mint.sm-meta.class.td.4 / Leon Starr / Version 3.3.5 / 2022-3-19_
 
 Here we model assigner and lifecycle state models, states, transitions and such.
 
@@ -10,7 +10,6 @@ Subsystem range: 500-549
 + [[Assigner]]
 + [[Creation Event]]
 + [[Deletion State]]
-+ [[Effective Signaling Event]]
 + [[Event Response]]
 + [[Lifecycle]]
 + [[Multiple Assigner]]
