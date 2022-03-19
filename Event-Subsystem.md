@@ -28,8 +28,20 @@ _Note: The diagram above is legacy miUML and has not yet been converted to SM / 
 + [[Polymorphic Event Specification]]
 
 ##### Relationship descriptions
++ [[R550]]
++ [[R552]]
++ [[R553]]
++ [[R554]]
 + [[R556]]
-+ [[R565]]
++ [[R557]]
++ [[R558]]
++ [[R559]]
++ [[R560]]
++ [[R561]]
 + [[R563]]
 + [[R564]]
++ [[R565]]
++ [[R567]]
++ [[R568]]
++ [[R569]]
 ---
