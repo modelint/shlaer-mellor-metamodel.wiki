@@ -6,8 +6,6 @@ Subsystem range: 550-599
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/event-specification-conversion/state-metamodel/event-subsystem/event-cd.pdf)
 
-_Note: The diagram above is legacy miUML and has not yet been converted to SM / Flatland. The document ID has changed and the name has been changed from Polymorphism to Event Specification_
-
 ##### Class descriptions
 + [[Delegated Event]]
 + [[Delegation Direction]]
