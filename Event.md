@@ -1,6 +1,7 @@
 _An event is the abstraction of an incident in the domain that tells us that something has happened._ [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 
-In other words, an Event is the abstraction of something that can happen at a specific point in time.
+The trick here is to distinguish between the specification of the event, the possibIn the Elevator Case Study, the Door Lifecycle State Model abstracts the `Door opened` Event. It models the occurrence of some elevator cabin door opening. 
+
 
 It is important to distinguish between an occurrence and the specification of something that can happen. An Event specifies a kind of thing that can happen, Door opened, for example. This is what would be defined on the State Model for the Door Class.
 
