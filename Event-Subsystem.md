@@ -9,9 +9,23 @@ Subsystem range: 550-599
 _Note: The diagram above is legacy miUML and has not yet been converted to SM / Flatland. The document ID has changed and the name has been changed from Polymorphism to Event Specification_
 
 ##### Class descriptions
++ [[Delegated Event]]
++ [[Delegation Direction]]
++ [[Delegation Path]]
++ [[Effective Event]]
++ [[Effective Signaling Event]]
++ [[Event]]
 + [[Event Parameter]]
 + [[Event Signature]]
 + [[Event Specification]]
++ [[Inherited Delegated Event]]
++ [[Inherited Effective Event]]
++ [[Inherited Event]]
++ [[Local Delegated Event]]
++ [[Local Effective Event]]
++ [[Local Effective Signaling Event]]
++ [[Monomorphic Event Specification]]
++ [[Polymorphic Event Specification]]
 
 ##### Relationship descriptions
 + [[R556]]
