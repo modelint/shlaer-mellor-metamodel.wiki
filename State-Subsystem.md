@@ -4,7 +4,7 @@ Here we model assigner and lifecycle state models, states, transitions and such.
 
 Subsystem range: 500-549
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/add-state-subsystem/state-metamodel/state-subsystem/state-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/state-metamodel/state-subsystem/state-cd.pdf)
 
 ##### Class descriptions
 + [[Assigner]]
