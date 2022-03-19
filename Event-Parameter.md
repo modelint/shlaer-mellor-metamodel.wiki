@@ -1,3 +1,13 @@
-_An **event parameter** is a data item passed along with an event._ [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
+The input to a State's Activity defines a set of required data items that must always be supplied. Each such data item is an _activity input_.
 
-Input may be flowed into a State Model as a parameter and (data) Type associated with an Event Specification.
+For example, an Activity in some State on an `Aircraft` State Model that locates reachable landing `Airports` may require a `current max range` input.
+
+### Identifiers
+1. Name + Signature + State model + Domain
+
+### Attributes
+
+#### Type
+The input's data type.
+
+**Type:** Type Name
