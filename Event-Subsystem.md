@@ -4,7 +4,7 @@ Here we look at how simple and polymorphic events are specified for state models
 
 Subsystem range: 550-599
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/event-specification-conversion/state-metamodel/event-subsystem/event-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/polymorphic-rethink/state-metamodel/event-subsystem/event-cd.pdf)
 
 ##### Class descriptions
 + [[Delegated Event]]
