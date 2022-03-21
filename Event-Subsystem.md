@@ -8,8 +8,7 @@ Subsystem range: 550-599
 
 ##### Class descriptions
 + [[Delegated Event]]
-+ [[Delegation Direction]]
-+ [[Delegation Path]]
++ [[Delegation On Generalization]]
 + [[Effective Event]]
 + [[Effective Signaling Event]]
 + [[Event]]
@@ -24,6 +23,7 @@ Subsystem range: 550-599
 + [[Local Effective Signaling Event]]
 + [[Monomorphic Event Specification]]
 + [[Polymorphic Event Specification]]
++ [[Subclass Destination]]
 
 ##### Relationship descriptions
 + [[R550]]
