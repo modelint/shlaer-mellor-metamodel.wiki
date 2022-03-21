@@ -6,7 +6,7 @@ But the `Close` Event may be polymorphic and not actually handled by any Lifecyc
 
 This Event is instead passed on to the `Account` subclasses along each Generalization where `Account` is a superclass (only one in our example).
 
-We can think of the `Close` Event combined with the Generalization like a postal forwarding address. We won't know which particular Subclass will process any given signal instance, but each Subclass must be prepared to receive the forwarded Event.
+We can think of the `Close` Event combined with the Generalization like a postal forwarding address. We won't know which particular Subclass will process any given event instance, but each Subclass must be prepared to receive the forwarded Event.
 
 A _delegated event_, then, is an Event defined on a Class playing the role of Superclass in one or more Generalizations where that Event has a corresponding Event with the same name defined on each Subclass of each Generalization stemming from the originating Class.
 
