@@ -1,12 +1,12 @@
 The name and set of parameters delivered with an Event are established by an _event specification_.
 
-For Monomorphic (non polymorphic) Events, the specification of an Event is fairly simple. In fact, were it not for Polymorphic Events, we wouldn't need to separate out the event and specification as separate concepts.
+For Monomorphic (non polymorphic) Events, the specification of an Event is fairly simple. Let's say we defined the Event 'Floor requested( Bank: Bank ID, Floor: Floor Name, Direction: Up Down )' in our elevator application
 
-Something that can happen and can be detected on a given State Model is defined with an _event specification_. An occurrence of an Event Specification may be handled locally, on the State Model in which it is specified, or, only in the case of a Lifecycle Statechart, delegated to a Subclass’s State Model.
 
-Where it not for polymorphic events, there would be no distinction between an Event Specification and an Event. We would just say 'Event' and keep things simple.
 
-But things are not simple. A Polymorphic Event Specification is associated with multiple Events all having the same name
+There is a one to one correspondence between a Monomorphic Event Specification and its application to a State Model as an Event. In fact, were it not for Polymorphic Events, we wouldn't need to separate out the event and specification as separate concepts.
+
+One Polymorphic Event Specification applies to multiple
 
 ### Identifiers
 1. Name + Subsystem element + Domain
