@@ -1,23 +1,13 @@
-A _parameter_ is a data item transmitted or received by some metamodel construct.
-
-Two usages of Parameter are of particular interest in the Event Subsystem: Event Signature and Activity Input Set.
-
-#### Event Parameter
-
 _An event parameter is a data item passed along with an event._ [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 
-#### Activity Input Set
-
-The input to a State's Activity defines a set of required data items that must always be supplied by some event parameter.
-
-For example, an Activity in some State on an `Aircraft` State Model that locates reachable landing `Airports` may require a `current max range` parameter.
+The set of Event Parameters associated with an Event Signature must match exactly the set of activity input parameters associated with any destination State.
 
 ### Identifiers
-1. Name + Parameter Set + Domain
+1. Name + Subsystem element + Domain
 
 ### Attributes
 
 #### Type
-The parameter's data type.
+The parameter's data type. There are no restrictions on the what kind of data or the degree of complexity that can be associated with an Event Parameter. Scalar, instance, and table data are all perfectly acceptable types.
 
 **Type:** Type Name
