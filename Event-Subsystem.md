@@ -12,7 +12,6 @@ Subsystem range: 550-599
 + [[Effective Event]]
 + [[Effective Signaling Event]]
 + [[Event]]
-+ [[Event Parameter]]
 + [[Event Signature]]
 + [[Event Specification]]
 + [[Forwarded Delegated Event]]
@@ -22,6 +21,8 @@ Subsystem range: 550-599
 + [[Local Effective Event]]
 + [[Local Effective Signaling Event]]
 + [[Monomorphic Event Specification]]
++ [[Parameter]]
++ [[Parameter Set]]
 + [[Polymorphic Event Specification]]
 + [[Subclass Destination]]
 
