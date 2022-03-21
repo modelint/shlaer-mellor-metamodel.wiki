@@ -10,6 +10,8 @@ We can think of the `Close` Event combined with the Generalization like a postal
 
 A _delegated event_, then, is an Event defined on a Class playing the role of Superclass in one or more Generalizations where that Event has a corresponding Event with the same name defined on each Subclass of each Generalization stemming from the originating Class.
 
+An event delegated to a Subclass may be further delegated if the target Class also plays the role of a Superclass in one or more other Generalizations.
+
 ### Identifiers
 1. ID + Class + Domain
 
