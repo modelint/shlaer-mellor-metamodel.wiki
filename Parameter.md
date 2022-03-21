@@ -13,7 +13,7 @@ The input to a State's Activity defines a set of required data items that must a
 For example, an Activity in some State on an `Aircraft` State Model that locates reachable landing `Airports` may require a `current max range` parameter.
 
 ### Identifiers
-1. Name + Signature + State model + Domain
+1. Name + Parameter Set + Domain
 
 ### Attributes
 
