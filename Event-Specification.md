@@ -1,6 +1,6 @@
 The name and set of parameters delivered with an Event are established by an _event specification_.
 
-For Monomorphic (non polymorphic) Events, the specification of an Event is fairly simple. Consider the Event Specification `Floor calling( dir: Direction )::Accessible Shaft Level` from the [Elevator Case Study](https://github.com/modelint/elevator/wiki). This specification defines an Event that is addressed to, and processed on, the `Accessible Shaft Level` Lifecycle State Model. The correspondence between this specification and the `Floor calling` Event is one to one.
+For Monomorphic (non polymorphic) Events, the specification of an Event is fairly simple. Consider the Event Specification `Floor calling( dir: Direction )::Accessible Shaft Level` from the [Elevator Case Study](https://github.com/modelint/elevator/wiki). This specification defines an Event addressed to, and processed on, the `Accessible Shaft Level` Lifecycle State Model. The correspondence between this specification and the `Floor calling` Event is one to one.
 
 In fact, were it not for Polymorphic Events, we wouldn't need to distinguish the event and specification as separate concepts.
 
