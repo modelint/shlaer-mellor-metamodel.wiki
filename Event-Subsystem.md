@@ -17,11 +17,11 @@ Subsystem range: 550-599
 + [[Forwarded Delegated Event]]
 + [[Forwarded Effective Event]]
 + [[Forwarded Event]]
-+ [[Local Delegated Event]]
 + [[Local Effective Event]]
 + [[Local Effective Signaling Event]]
 + [[Monomorphic Event Specification]]
 + [[Polymorphic Event Specification]]
++ [[Root Delegated Event]]
 + [[Subclass Destination]]
 
 ##### Relationship descriptions
