@@ -13,7 +13,7 @@ A _delegated event_, then, is an Event defined on a Class playing the role of Su
 An event delegated to a Subclass may be further delegated if the target Class also plays the role of a Superclass in one or more other Generalizations.
 
 ### Identifiers
-1. ID + Class + Domain
+1. Name + Class + Domain
 
 ### Attributes
 
