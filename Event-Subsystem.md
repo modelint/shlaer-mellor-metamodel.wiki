@@ -7,7 +7,6 @@ Subsystem range: 550-599
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/polymorphic-rethink/state-metamodel/event-subsystem/event-cd.pdf)
 
 ##### Class descriptions
-+ [[Activity Input Set]]
 + [[Delegated Event]]
 + [[Delegation On Generalization]]
 + [[Effective Event]]
