@@ -3,7 +3,7 @@ This is accomplished by defining the generic event on a Superclass Lifecycle Sta
 
 [[images/event-subsystem/polymorphic-event-specification-10.png]]
 
-An Event is defined on a Superclass Lifecycle State Model but delegated through one or more Subclass Lifecycle State Models with a polymorphic event specification.
+An Event is defined on a Class playing the role of Superclass, but delegated through one or more Subclass Lifecycle State Models with a polymorphic event specification.
 
 ### Identifiers
 1. Name + Class + Domain
