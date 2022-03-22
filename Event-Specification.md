@@ -6,7 +6,7 @@ In fact, were it not for Polymorphic Events, we wouldn't need to distinguish the
 
 In the bank account example we define a Polymorphic Event specification `Account:Open( Balance: Money )`. This one specification corresponds to multiple Events on multiple classes. We start with the `Open` Event on the `Account` Class which has no State Model. This Event delegates to a separate `Open` Event defined on each Subclass.
 
-The specification defines the name of the event and its parameter names and types, whereas an Event is an application of that specification on one or more Subsystem Elements (class or relationship). In the case of a Monomorphic Event, the application will be to an Event on a single Lifecycle or Assigner State Model. But in the case of a Polymorphic Event the specification will be applied to multiple Classes each of which may or may not define a Lifecycle State Model.
+The specification defines the name of the event and its parameter names and types, whereas an Event constitutes application of that specification on one or more Subsystem Elements (class or relationship). In the case of a Monomorphic Event, the application will be to an Event on a single Lifecycle or Assigner State Model. But in the case of a Polymorphic Event the specification will be applied to multiple Classes each of which may or may not define a Lifecycle State Model.
 
 ### Identifiers
 1. Name + Subsystem element + Domain
