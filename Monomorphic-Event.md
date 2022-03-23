@@ -1,4 +1,6 @@
-A _monomorphic event_ is neither the target of delegation, nor does it delegate and it can be defined on either a Lifecycle or an Assigner State Model. 
+A _monomorphic event_ is neither the target of delegation, nor does it delegate.
+
+A Monomorphic Event can be defined on either a Lifecycle or an Assigner State Model. 
 
 It is often referred to as a 'non-polymorphic event'.
 
