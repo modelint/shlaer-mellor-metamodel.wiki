@@ -1,10 +1,10 @@
-_mint.sm-meta.state.td.5 / Leon Starr / Version 3.1.5_
+_mint.sm-meta.state.td.5 / Leon Starr / Version 3.8.1_
 
 Here we look at how simple and polymorphic events are specified for state models.
 
 Subsystem range: 550-599
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/polymorphic-rethink/state-metamodel/event-subsystem/event-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/state-metamodel/event-subsystem/event-cd.pdf)
 
 ##### Class descriptions
 + [[Delegated Event]]
