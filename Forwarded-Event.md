@@ -4,7 +4,7 @@ From there, the Event is delegated through each Generalization to each of its Su
 
 This idea is illustrated with an example below:
 
-[[images/event-subsystem/subclass-destination-10.png]]
+[[images/event-subsystem/forwarded-event-10.png]]
 
 Let’s start with a Polymorphic Event Specification such as `Banking:Account:Close()` using the format `<domain>:<class>:<event>` for this discussion.
 
