@@ -4,6 +4,8 @@ Here's what this looks like in an example:
 
 [[images/event-subsystem/root-delegated-event-10.png]]
 
+In the example above, the Polymorphic Event Specification designates one Event one one Superclass as the Root Delegated Event.
+
 
 
 
