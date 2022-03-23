@@ -9,7 +9,7 @@ Subsystem range: 550-599
 ##### Class descriptions
 + [[Delegated Event]]
 + [[Delegation On Generalization]]
-+ [[Effective Signaled Event]]
++ [[Effective Event]]
 + [[Event]]
 + [[Event Parameter]]
 + [[Event Specification]]
