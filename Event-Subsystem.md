@@ -22,7 +22,6 @@ Subsystem range: 550-599
 + [[Monomorphic Event Specification]]
 + [[Polymorphic Event Specification]]
 + [[Root Delegated Event]]
-+ [[Subclass Destination]]
 
 ##### Relationship descriptions
 + [[R550]]
