@@ -1,6 +1,6 @@
-A local event is non-polymorphic. So it is neither the target of delegation, nor does it delegate.
+A _monomorphic event_ is neither the target of delegation, nor does it delegate and it can be defined on either a Lifecycle or an Assigner State Model. 
 
-It is defined local to its Lifecycle or Assigner State Model and effects a response in each of that State Model's States.
+It is often referred to as a 'non-polymorphic event'.
 
 ### Identifier
 1. Name + State model + Domain
