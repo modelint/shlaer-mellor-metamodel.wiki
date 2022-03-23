@@ -1,3 +1,12 @@
+Every Polymorphic Event Specification designates one Event, defined on a Superclass, that initiates the chain of delegation. This is the _root delegated event_.
+
+Here's what this looks like in an example:
+
+[[images/event-subsystem/root-delegated-event-10.png]]
+
+
+
+
 Consider three polymorphic events A, B, and C each conforming to the same Polymorphic Event Specification. All three events share the same name and Event Signature.
 These events are defined on a Generalization G consisting of one Superclass and two Subclasses.
 
@@ -5,14 +14,8 @@ Now let's say that A is defined on the Superclass with B defined on one Subclass
 
 Since A is defined on a Superclass, it must delegate to the B and C events. In other words, a signal addressed to A will be forwarded to either B or C depending on how G is instantiated.
 
+No event delegates to A since it is at the highest level. We consider A to be the _root delegated event_ since no event delegates to it.
 
+Every Polymorphic Event Specification will designated one such Root Delegated Event to initiate the chain of delegation.
 
-A Polymorphic Event Specification defines the name and signature of multiple polymorphic Events distributed throughout one or more Generalizations. All such Events will share the same name and signature, but be defined on different Classes. Only one of these Events precedes all delegation since it will be defined on a Superclass that is not the Subclass of any Generalization where 
-
-Only one of these Events initiates the process of delegation.
-
-The most general of these Events will be defined on some Superclass and no other polymorphic events will have delegated to this 
-
-The most general of these Events will be defined on the highest level Superclass. This event won't have been delegated to from any other Event.
-
-In the bank account example, the `Open` and `Close` events associated with the Account Superclass are Root Delegated Events. This is because the Account class does not play a Subclass role in any Generalization, but more importantly
+Let's consider all this in the context of a concrete example.
