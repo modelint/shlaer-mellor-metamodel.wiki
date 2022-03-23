@@ -17,9 +17,9 @@ Subsystem range: 550-599
 + [[Forwarded Delegated Event]]
 + [[Forwarded Effective Event]]
 + [[Forwarded Event]]
-+ [[Local Effective Event]]
-+ [[Local Effective Signaled Event]]
++ [[Monomorphic Event]]
 + [[Monomorphic Event Specification]]
++ [[Monomorphic Signaled Event]]
 + [[Polymorphic Event Specification]]
 + [[Root Delegated Event]]
 
