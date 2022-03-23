@@ -10,7 +10,7 @@ Subsystem range: 550-599
 + [[Delegated Event]]
 + [[Delegation On Generalization]]
 + [[Effective Event]]
-+ [[Effective Signaling Event]]
++ [[Effective Signaled Event]]
 + [[Event]]
 + [[Event Parameter]]
 + [[Event Specification]]
