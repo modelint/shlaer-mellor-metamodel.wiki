@@ -6,8 +6,8 @@ This idea is illustrated with an example below:
 
 [[images/event-subsystem/forwarded-event-10.png]]
 
-Let’s start with a Polymorphic Event Specification such as `Banking:Account:Close()` using the format `<domain>:<class>:<event>` for this discussion.
+Let’s start with a Polymorphic Event Specification such as `Close():Account` using the format `<event-sig>:<class>`. We'll ignore the domain value for this discussion.
 
-This specification defines a Delegated Event with the same name. At this point one Forwarded Event must be defined for each Subclass to guarantee that an occurrence of `Close()` will be handled regardless of which Subclass happens to be instantiated. These destinations are `Account:Savings:R1:Close():Banking` and `Account:Checking:R1:Close():Banking`.
+This specification defines a Delegated Event with the same name. At this point one Forwarded Event must be defined for each Subclass to guarantee that an occurrence of `Close` will be handled regardless of which Subclass happens to be instantiated. These destinations are `Close:Account->Savings:R1` and `Close:Account->Checking:R1`.
 
 Each Forwarded Event then represents a re-addressed Delegated Event on a Subclass.
