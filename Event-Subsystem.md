@@ -14,12 +14,14 @@ Subsystem range: 550-599
 + [[Event]]
 + [[Event Parameter]]
 + [[Event Specification]]
++ [[Forwarded Delegated Event]]
 + [[Forwarded Effective Event]]
 + [[Forwarded Event]]
 + [[Local Effective Event]]
 + [[Local Effective Signaling Event]]
 + [[Monomorphic Event Specification]]
 + [[Polymorphic Event Specification]]
++ [[Root Delegated Event]]
 + [[Subclass Destination]]
 
 ##### Relationship descriptions
