@@ -4,6 +4,8 @@ This is all going to take some time.  UPDATE: March 23, 2022, I have just posted
 
 Here are all the Class and State and Domain subsystems:
 
+## Technical Documents
+
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
 | 1   | [Class and Attribute Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Class-and-Attribute-Subsystem) | Leon Starr | 2010-9-9 | 2022-2-20 | 4.3.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/class-and-attribute-subsystem) | 20-49
@@ -12,3 +14,11 @@ Here are all the Class and State and Domain subsystems:
 | 4   | [State Model Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/State-Subsystem) | Leon Starr | 2006-8-20 | 2022-3-16 | 3.3.4 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/state-metamodel/state-subsystem) | 500-524
 | 5   | [Event Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/state-metamodel/event-subsystem) | Leon Starr | 2006-8-20 | 2022-3-23 | 3.8.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/event-specification-conversion/state-metamodel/event-subsystem) | 550-599
 | 6   | [Formalization Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Formalization-Subsystem) | Leon Starr | 2010-9-9 | 2022-3-13 | 2.6.4 | [Flatland]() | 150-199
+
+## Technical Notes
+
+Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
+
+| #   | Title | Author | Creation | Modification | Version | Native |
+| :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
+| 1   | [Reading and Updating Attributes](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reading-and-Updating-Attributes-Tech-Note) | Leon Starr | 2022-1-5 | 2022-1-6 | 0.2.0 | OmniGraffle |  
