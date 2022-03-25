@@ -15,6 +15,9 @@
 ### State Metamodel
 #### [[State Subsystem]]
 #### [[Event Subsystem]]
+
+### Technical Notes
+[1 Synchronous and Asynchronous Creation]()
 ---
 ### Action Metamodel
 [[Action Subsystem Document Register]]
