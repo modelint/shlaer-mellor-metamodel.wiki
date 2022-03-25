@@ -17,7 +17,7 @@
 #### [[Event Subsystem]]
 
 ### Technical Notes
-#### [1 Synchronous and Asynchronous Creation]()
+#### [1 Synchronous and Asynchronous Creation States](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Asynchronous-and-Synchronous-Creation-States)
 ---
 ### Action Metamodel
 [[Action Subsystem Document Register]]
