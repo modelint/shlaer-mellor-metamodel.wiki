@@ -10,9 +10,15 @@ A signal is issued with enough information to create the target instance with al
 
 The MX domain then ensures that the instance is created and triggers a transition into the initial state with any parameters supplied by the creation signal.
 
+The activity associated with the initial state is executed since there is a transition into the state.
+
 [[images/state-subsystem/tn1/asynch-10.png]]
 
 
 #### Synchronous Creation
+
+Here a create action is executed which supplies the initial attribute values and may specify the target state.
+
+The instance is created in this state which means that any activity in the target state will not be executed. Note that re-entry into the state after creation would trigger that activity.
 
 [[images/state-subsystem/tn1/synch-10.png]]
