@@ -21,4 +21,4 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [Reading and Updating Attributes](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reading-and-Updating-Attributes-Tech-Note) | Leon Starr | 2022-1-5 | 2022-1-6 | 0.2.0 | OmniGraffle |  
+| 1   | [Asynchronous and Synchronous Creation States]() | Leon Starr | 2022-3-25 | 2022-3-25 | 0.1.0 ip | Wiki |  
