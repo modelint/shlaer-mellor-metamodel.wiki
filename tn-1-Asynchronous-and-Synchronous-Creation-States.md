@@ -4,7 +4,7 @@ Shlaer-Mellor specifies two ways to create an instance, asynchronously and synch
 
 #### Asynchronous Creation
 
-We use this method when the source of the a creation signal does not need to have an instance created immediately. It may synch up with that instance at a future point in time.
+We use this method when the source of the creation signal does not need to have an instance created immediately. It may synch up with that instance at a future point in time.
 
 A signal is issued with enough information to create the target instance with all attributes, including referential attributes, with initial values. The signal may also specify the initial state.
 
