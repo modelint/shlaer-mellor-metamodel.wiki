@@ -16,7 +16,8 @@ In Scrall, for example we might say in our `Toaster` state model:
     Make toast( bread : .bagel ) ->* Toast( heat: .medium ) &R1
 
 The components being: <signal name>( <event_params> ) CREATION_SIGNAL_SYMBOL <class_name>( <non-referential initial attribute values> ) REF_SYMBOL<rnum> <referenced instance>
-(The referenced instance at the end is not required since self is assumed by default. So we relate the new instance to our Toaster instance.
+
+(The referenced instance at the end is not required since self is assumed by default. So we relate the new instance to our Toaster instance. And the dot notation designates enumeration values.
 
 
 We use this method when the source of the creation signal does not need to have an instance created immediately. It may synch up with that instance at a future point in time.
