@@ -6,7 +6,17 @@ Shlaer-Mellor specifies two ways to create an instance in both OOA96 and Mellor-
 
 Asynchronous creation is called self creation in OOA96. MB calls it asynchronous creation. I will stick to the MB terminology as it appears to be the most common.
 
-This method involves sending a signal from some [[Activity]] 
+This method involves sending a signal from some [[Activity]] along with the following information:
+* Event parameters
+* Initialization values for any attributes that cannot be determined by attribute or type defaults specified elsewhere
+* Instances to be referenced on specific relationships so that the values of any referential attributes can be determined
+
+In Scrall, for example we might say in our `Toaster` state model:
+
+    Make toast( bread : .bagel ) ->* Toast( heat: .medium ) &R1
+
+The components being: <signal name>( <event_params> ) CREATION_SIGNAL_SYMBOL <class_name>( <non-referential initial attribute values> ) REF_SYMBOL<rnum> <referenced instance>
+(The referenced instance at the end is not required since self is assumed by default. So we relate the new instance to our Toaster instance.
 
 
 We use this method when the source of the creation signal does not need to have an instance created immediately. It may synch up with that instance at a future point in time.
