@@ -1,8 +1,13 @@
 _mint.sm-meta.state.tn.1 / Leon Starr / Version 0.1.0 / 22-3-26 in progress_
 
-Shlaer-Mellor specifies two ways to create an instance, asynchronously and synchronously.
+Shlaer-Mellor specifies two ways to create an instance in both OOA96 and Mellor-Balcer, asynchronous and synchronous.
 
 #### Asynchronous Creation
+
+Asynchronous creation is called self creation in OOA96. MB calls it asynchronous creation. I will stick to the MB terminology as it appears to be the most common.
+
+This method involves sending a signal from some [[Activity]] 
+
 
 We use this method when the source of the creation signal does not need to have an instance created immediately. It may synch up with that instance at a future point in time.
 
