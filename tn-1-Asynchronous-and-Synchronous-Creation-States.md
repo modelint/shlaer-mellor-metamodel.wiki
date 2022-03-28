@@ -18,6 +18,14 @@ Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied inte
 
 With asynchronous creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
+#### Instance creation requirements
+
+Here in the Model Integration/Model Realization camp, we take a strictly relational view of instance creation. The following relational rules are observed:
+
+1. Every attribute has a meaningful value at all times.
+2. A referential attribute is constrained (at all times) such that its value corresponds to the same value of a referenced attribute for some instance.
+3. 
+
 #### Three questions
 
 In evaluating the stated proposal, there are at least three things to consider:
