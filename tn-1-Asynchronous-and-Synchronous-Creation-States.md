@@ -14,7 +14,7 @@ Shlaer-Mellor (SM) specifies two ways to create an instance in both OOA96 and Me
 
 With synchronous creation, a [[Creation Action]] is invoked within an [[Activity]]. This Action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
 
-Shlaer-Mellor used the term 'object' in OOA96. This term can lead to some varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
+Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
 
 With asynchronous creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately directed at an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. The [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
