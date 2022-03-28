@@ -22,7 +22,7 @@ With asynchronous creation, a signal is generated with a specified Class destina
 
 In evaluating the stated proposal, there are a few things to determine.
 
-1. With respect to the subject matter being modeled is there any meaningful distinction between either method of creation? In other words, if a model that specifies asynchronous creation is recast to specify synchronous creation, does that model specify a different system? In other words, were we to hand simulate the models would we find that the system behaved differently in each case in a way that supported distinct functional requirements?
+1. With respect to the subject matter being modeled, is there any meaningful distinction between either method of creation? In other words, if a model that specifies asynchronous creation is recast to specify synchronous creation, does that model specify a different system? In other words, were we to hand simulate the models would we find that the system behaved differently in each case in a way that supported distinct functional requirements?
 
 2. Do the two creation methods necessarily result in distinct implementations? In other words, are there circumstances where an asynchronous creation specification would require an implementation different than one specified with an equivalent synchronous creation specification? And by 'equivalent' I mean a faithful recasting of the asynchronous method into the synchronous method.
 
