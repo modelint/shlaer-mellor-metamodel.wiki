@@ -18,9 +18,9 @@ Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied inte
 
 With asynchronous creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
-#### Three questions to consider
+#### Three questions
 
-In evaluating the stated proposal, there are a few things to determine.
+In evaluating the stated proposal, there are at least three things to consider:
 
 1. With respect to the subject matter being modeled, is there any meaningful distinction between either method of creation? In other words, if a model that specifies asynchronous creation is recast to specify synchronous creation, does that model specify a different system? In other words, were we to hand simulate the models would we find that the system behaved differently in each case in a way that supported distinct functional requirements?
 
@@ -28,6 +28,7 @@ In evaluating the stated proposal, there are a few things to determine.
 
 3. Are there circumstances where one method of creation better communicates and clarifies the desired system behavior better than the other even if items 1 and 2 above show that the two methods are entirely equivalent?
 
+We'll use concrete and at times contrived examples as a basis for exploration of these questions.
 
 
 #### Asynchronous Creation
