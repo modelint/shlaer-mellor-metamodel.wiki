@@ -20,11 +20,11 @@ With asynchronous creation, a signal is generated with a specified Class destina
 
 #### Instance creation requirements
 
-Here in the Model Integration/Model Realization camp, we take a strictly relational view of instance creation. The following relational rules are observed:
+Here in the Model Integration/Model Realization camp, we take a strictly relational view of instance creation. We believe this view is consistent with the intended application of relational theory originally envisioned by SM. The following relational rules are observed:
 
-1. Every attribute has a meaningful value at all times.
+1. Every attribute has a meaningful value at all times. Despite many SQL implementations, relational theory itself does not permit NULL assignment.
 2. A referential attribute is constrained (at all times) such that its value corresponds to the same value of a referenced attribute for some instance.
-3. 
+3. To create an instance all initial attribute values (referential and non-referential) must be determined at the time of creation.
 
 #### Three questions
 
