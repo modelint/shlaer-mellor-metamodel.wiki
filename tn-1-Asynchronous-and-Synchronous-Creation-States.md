@@ -38,6 +38,14 @@ In evaluating the stated proposal, there are at least three things to consider:
 
 We'll use concrete and at times contrived examples as a basis for exploration of these questions.
 
+#### Synchronous Creation
+
+Here's a simple example of Asynchronous Creation taken from an autonomous driving example:
+
+<create single lane change>
+
+
+
 
 #### Asynchronous Creation
 
