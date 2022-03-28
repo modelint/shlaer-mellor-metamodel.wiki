@@ -1,5 +1,13 @@
 _mint.sm-meta.state.tn.1 / Leon Starr / Version 0.1.0 / 22-3-27 in progress_
 
+This technical note is motivated by a proposal submitted to the Shlaer-Mellor Commons. As originally written, it reads as follows:
+
+---
+
+_The creation state has always been a bit anomalous. The behaviour of the creation state entry action is class-based (since no instance exists at this point) whereas all other states have instance-based entry actions. With the addition of synchronous behaviour on classes (functions, operations) a creation state is no longer necessary. Creation occurs in a synchronous operation (where identifier, appropriate attributes and initial state can be set). The newly created instance is then ready to receive events directed to that instance and all the states of the state model have instance-based behaviour. The initial state could have an entry action associated with it but that action is not executed on creation. If the state model ever returns to that state then the entry action would be executed. More than one state of the state model could be used as the initial state in a creation operation. By extension creation events are no longer required either._
+
+---
+
 Shlaer-Mellor specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous.
 
 With synchronous creation, a [[Creation Action]] is invoked within an [[Activity]]. This Action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
@@ -7,6 +15,8 @@ With synchronous creation, a [[Creation Action]] is invoked within an [[Activity
 Shlaer-Mellor used the term 'object' in OOA96. This term can lead to some varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
 
 With asynchronous creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately directed at an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain.
+
+
 
 #### Asynchronous Creation
 
