@@ -2,7 +2,7 @@ _mint.sm-meta.state.tn.1 / Leon Starr / Version 0.1.0 / 22-3-27 in progress_
 
 Shlaer-Mellor specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous.
 
-With synchronous creation, a creation action is invoked within an Activity. It is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
+With synchronous creation, a [[Creation Action]] is invoked within an [[Activity]]. This Action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
 
 Shlaer-Mellor used the term 'object' in OOA96. This term can lead to some varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one Class. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
 
