@@ -38,16 +38,15 @@ In evaluating the stated proposal, there are at least three things to consider:
 
 We'll use concrete and at times contrived examples as a basis for exploration of these questions.
 
-#### Synchronous Creation
+#### Asynchronous Creation
 
 Here's a simple example of Asynchronous Creation taken from an autonomous driving example:
 
-<create single lane change>
+[[images/state-tn1/10-asynch-creation.png]]
 
 
 
 
-#### Asynchronous Creation
 
 Asynchronous creation is called self creation in OOA96. MB calls it asynchronous creation. I will stick to the MB terminology as it appears to be the most common.
 
