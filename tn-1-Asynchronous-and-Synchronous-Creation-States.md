@@ -44,7 +44,7 @@ Here's a simple example of Asynchronous Creation taken from an autonomous drivin
 
 [[images/state-tn1/10-asynch-creation.png]]
 
-
+The instance being created is an association class. To ensure its referential attributes are initialized two instances (self, implicit) and `next dl` (next driving lane, explicit) are supplied with the assumption that a built in operation will fill in the referential attribute values.  
 
 
 
