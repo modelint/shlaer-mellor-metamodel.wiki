@@ -44,35 +44,15 @@ Here's a simple example of Asynchronous Creation taken from an autonomous drivin
 
 [[images/state-tn1/10-asynch-creation.png]]
 
-The instance being created is an association class. To ensure its referential attributes are initialized two instances (self, implicit) and `next dl` (next driving lane, explicit) are supplied with the assumption that a built in operation will fill in the referential attribute values.  
+The instance being created is an association class. To ensure its referential attributes are initialized, the association name and two instances (self, implicit) and `next dl` (next driving lane, explicit) are supplied with the assumption that a built in operation will fill in the referential attribute values.  No initial attribute values are supplied explicitly since these can be determined by default initial values specified on the class diagram. Also, no event parameters are packaged with this particular creation event.
 
+Old style Shlaer-Mellor performed the creation (setting attributes and references) directly in the initial state activity, but our camp sees this activity as architectural and defers it to the MX domain. Only non-initialization activity is performed, such as coordinating with other state machines, for example.
 
+By issuing an asynchronous signal resulting in instance creation, the model is basically saying: 'Go create yourself Driving Lane Change instance, I got other things to do. We'll synch up later, maybe.'
 
-Asynchronous creation is called self creation in OOA96. MB calls it asynchronous creation. I will stick to the MB terminology as it appears to be the most common.
+In fact, the `Initialize next maneuver` state generates a signal to self (not shown) and then sits in the `CHANGING DRIVING LANE` state until the new instance reports back, not right after creating itself, but after working through a variety of states leading either to success or failure.
 
-This method involves sending a signal from some [[Activity]] along with the following information:
-* Event parameters
-* Initialization values for any attributes that cannot be determined by attribute or type defaults specified elsewhere
-* Instances to be referenced on specific relationships so that the values of any referential attributes can be determined
-
-In Scrall, for example we might say in our `Toaster` state model:
-
-    Make toast( bread : .bagel ) ->* Toast( heat: .medium ) &R1
-
-The components being: <signal name>( <event_params> ) CREATION_SIGNAL_SYMBOL <class_name>( <non-referential initial attribute values> ) REF_SYMBOL<rnum> <referenced instance>
-
-(The referenced instance at the end is not required since self is assumed by default. So we relate the new instance to our Toaster instance. And the dot notation designates enumeration values)
-
-
-We use this method when the source of the creation signal does not need to have an instance created immediately. It may synch up with that instance at a future point in time.
-
-A signal is issued with enough information to create the target instance with all attributes, including referential attributes, with initial values. The signal may also specify the initial state.
-
-The MX domain then ensures that the instance is created and triggers a transition into the initial state with any parameters supplied by the creation signal.
-
-The activity associated with the initial state is executed since there is a transition into the state.
-
-[[images/state-subsystem/tn1/asynch-10.png]]
+Thus the sending instance entirely delegates creation of the new instance and goes about its business.
 
 
 #### Synchronous Creation
