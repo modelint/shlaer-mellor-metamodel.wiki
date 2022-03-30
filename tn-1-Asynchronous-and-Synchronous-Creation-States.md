@@ -63,3 +63,11 @@ The instance is created directly in this state. Since there no transition into t
 Note that re-entry into the state after creation could trigger its activity. This usually a bad idea in practice.
 
 [[images/state-tn1/20-synch-creation.png]]
+
+#### Equivalence or not?
+
+Without looking too closely, one could argue that the resultant behavior is identical.
+
+There is a small difference though.
+
+In the asynchronous example, the 
