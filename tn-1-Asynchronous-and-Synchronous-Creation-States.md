@@ -57,8 +57,9 @@ Thus the sending instance entirely delegates creation of the new instance and go
 
 #### Synchronous Creation
 
-Here a create action is executed which supplies the initial attribute values and may specify the target state.
+Here a create action is executed which creates an new instance of `Driving Lane Change` in the newly added `Created` state.
 
-The instance is created in this state which means that any activity in the target state will not be executed. Note that re-entry into the state after creation would trigger that activity.
+The instance is created directly in this state. Since there no transition into this state occurs at creation time, any activity would not execute.
+Note that re-entry into the state after creation could trigger its activity. This usually a bad idea in practice.
 
 [[images/state-tn1/20-synch-creation.png]]
