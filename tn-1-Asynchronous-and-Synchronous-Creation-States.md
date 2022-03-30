@@ -61,4 +61,4 @@ Here a create action is executed which supplies the initial attribute values and
 
 The instance is created in this state which means that any activity in the target state will not be executed. Note that re-entry into the state after creation would trigger that activity.
 
-[[images/state-subsystem/tn1/synch-10.png]]
+[[images/state-tn1/20-synch-creation.png]]
