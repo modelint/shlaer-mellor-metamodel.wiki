@@ -1,4 +1,4 @@
-_mint.sm-meta.state.tn.1 / Leon Starr / Version 0.1.0 / 22-3-27 in progress_
+_mint.sm-meta.state.tn.1 / Leon Starr / Version 0.2.0 / 22-4-2 in progress_
 
 This technical note is motivated by a proposal submitted to the Shlaer-Mellor Commons. As originally written, it reads as follows:
 
