@@ -73,3 +73,10 @@ There is a small difference though.
 In the asynchronous example, the state machine on the left 'Multi Lane Change Maneuver' can exit its state before the target instance is created. Let's say that it enters a state with a lot of computation. It may be the case that the computation is completed before or during creation of the `Driving Lane Change` instance.
 
 But in the second example, the state machine on the left is stuck in its starting state until the Driving Lane Change instance is created.
+
+#### Contrived Asynchronous Example
+
+Here is a situation where asynchronous creation might make a big difference:
+
+[[images/state-tn1/30-synch-creation.png]]
+
