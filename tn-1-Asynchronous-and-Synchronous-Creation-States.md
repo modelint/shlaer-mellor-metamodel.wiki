@@ -78,5 +78,5 @@ But in the second example, the state machine on the left is stuck in its startin
 
 Here is a situation where asynchronous creation might make a big difference:
 
-[[images/state-tn1/30-synch-creation.png]]
+[[images/state-tn1/30-asynch-example.png]]
 
