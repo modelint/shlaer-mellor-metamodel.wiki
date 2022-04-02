@@ -74,9 +74,16 @@ In the asynchronous example, the state machine on the left 'Multi Lane Change Ma
 
 But in the second example, the state machine on the left is stuck in its starting state until the Driving Lane Change instance is created.
 
-#### Contrived Asynchronous Example
+#### Contrived Asynchronous Examples
 
 Here is a situation where asynchronous creation might make a big difference:
 
 [[images/state-tn1/30-asynch-example.png]]
+
+And here's one that's a bit more minimal. Same idea, but this time we are creating a lot more instances.
+
+[[images/state-tn1/40-asynch-example.png]]
+
+
+
 
