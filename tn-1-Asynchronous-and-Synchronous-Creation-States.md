@@ -10,13 +10,13 @@ _The creation state has always been a bit anomalous. The behaviour of the creati
 
 Before diving in, let's clarify terms and elements of the instance creation process. 
 
-Shlaer-Mellor (SM) specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous. SM also introduced the corresponding terms 'self created' and 'non-self created'. While these last two terms never gained any traction, as far as I can tell, they may say more about the analysis distinction we really need to make.
+Shlaer-Mellor (SM) specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous. SM also introduced the corresponding terms 'self created' and 'non-self created'. While these last two terms never gained any traction, as far as I can tell, they may say more about the analysis distinction we really need to make. In fact, I'm going to go a bit further and propose the term 'delegated creation' as a less awkward way to say 'non-self creation' without losing the original meaning.
 
 With synchronous creation (non-self creation), a [[Creation Action]] is invoked within an [[Activity]]. This Action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
 
 Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
 
-With asynchronous (non-self) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
+With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
 #### Instance creation requirements
 
