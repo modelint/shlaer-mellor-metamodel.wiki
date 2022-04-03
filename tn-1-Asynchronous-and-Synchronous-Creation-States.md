@@ -10,7 +10,7 @@ _The creation state has always been a bit anomalous. The behaviour of the creati
 
 Before diving in, let's clarify terms and elements of the instance creation process. 
 
-Shlaer-Mellor (SM) specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous. SM also introduced the corresponding terms 'self created' and 'non-self created'. While these last two terms never gained any traction, as far as I can tell, they may say more about the analysis distinction we really need to make. In fact, I'm going to go a bit further and propose the term 'delegated creation' as an alternative to 'self creation' to keep the perspective on the initiator.
+Shlaer-Mellor (SM) specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous. SM also introduced the corresponding terms 'self created' and 'non-self created'. While these last two terms never gained any traction as far as I can tell, they may say more about the analysis distinction we really need to make. In fact, I'm going to go a bit further and propose the term 'delegated creation' as an alternative to 'self creation' to keep the perspective on the initiator.
 
 With synchronous creation (non-self creation), a [[Creation Action]] is invoked within an [[Activity]]. This Action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
 
