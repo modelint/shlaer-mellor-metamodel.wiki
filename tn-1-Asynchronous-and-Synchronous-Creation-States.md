@@ -12,6 +12,8 @@ Before diving in, let's clarify terms and elements of the instance creation proc
 
 Shlaer-Mellor (SM) specifies two ways to create an instance in both OOA96 and Mellor-Balcer: asynchronous and synchronous. SM also introduced the corresponding terms 'self created' and 'non-self created'. While these last two terms never gained any traction as far as I can tell, they may say more about the analysis distinction we really need to make. In fact, I'm going to go a bit further and propose the term 'delegated creation' as an alternative to 'self creation' to keep the perspective on the initiator.
 
+And by 'initiator', I mean the Activity that triggers either type of creation.
+
 With synchronous creation (non-self creation), a [[Creation Action]] is invoked within an [[Activity]]. This Action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance.
 
 Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
