@@ -80,6 +80,12 @@ Here is a situation where asynchronous creation might make a big difference:
 
 [[images/state-tn1/30-asynch-example.png]]
 
+The example above has been contrived to suit an application where the creates instances require a bit of computation. And we want to create ten of them let's say.
+
+While those instances are busily creating themselves, we have some computation of our own to do. Why wait?
+
+
+
 And here's one that's a bit more minimal. Same idea, but this time we are creating a lot more instances.
 
 [[images/state-tn1/40-asynch-example.png]]
