@@ -96,11 +96,11 @@ This next example is a bit more minimal. Same idea, but this time we are creatin
 
 In this example we tell one million `Things` to create themselves. Our source state machine doesn't ever synch with those `Things`. It just moves on with its lifecycle, while the creation is in progress, and then eventually deletes itself.
 
-This example is contrived to magnify the issue associated with the creation process itself, and not any other initialization actions. When we are implementing on a single CPU platform the creation process can be fast and predictable. But when creation is on a distributed or massively parallel platform network latencies and other factors may influence the creation process such that we don't want the initiating state machine to lock up while a process that is both potentially time consuming
+This example is contrived to magnify the issue associated with the creation process itself, and not any other initialization actions. When we are implementing on a single CPU platform the creation process can be fast and predictable. But when creation is on a distributed or massively parallel platform network latencies and other factors may influence the creation process such that we don't want the initiating state machine to lock up while a process that is both potentially time consuming and time variant.
 
 #### Asynchronous creation and delegation
 
-An important idea supported by asynchronous creation is the idea of delegating 
+An important idea supported by asynchronous creation is the idea of delegating instantiation. Strategic distribution and encapsulation of class activity is a big part of analysis and modeling.
 
 
 
