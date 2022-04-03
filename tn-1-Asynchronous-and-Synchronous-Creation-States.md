@@ -76,17 +76,21 @@ But in the second example, the state machine on the left is stuck in its startin
 
 #### Contrived Asynchronous Examples
 
-Here is a situation where asynchronous creation might make a big difference:
+Here is a situation where asynchronous creation might make a difference:
 
 [[images/state-tn1/30-asynch-example.png]]
 
-The example above has been contrived to suit an application where the creates instances require a bit of computation. And we want to create ten of them let's say.
+The example above has been contrived to suit an application where the new instances require a bit of computation. A single instance of `Simulation Environment`
+wants to create, let's say ten instances of `Agent`.
 
-While those instances are busily creating themselves, we have some computation of our own to do. Why wait?
+While those `Agent` instances are busily creating themselves, we have some computation of our own to do. Why wait?
 
+Once our `Simulation Environment` has entered the `READY FOR AGENTS` state it can check to see if all of the requested `Agent` instances have been created. If not,
+we wait.
 
+Keep in mind we could have multiple instances of `Simulation Environment` each creating their own `Agent` set.
 
-And here's one that's a bit more minimal. Same idea, but this time we are creating a lot more instances.
+This next example is a bit more minimal. Same idea, but this time we are creating a lot more instances.
 
 [[images/state-tn1/40-asynch-example.png]]
 
