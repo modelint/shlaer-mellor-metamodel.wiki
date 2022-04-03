@@ -24,13 +24,13 @@ With asynchronous (delegated) creation, a signal is generated with a specified C
 
 Here in the Model Integration/Model Realization camp, we take a strictly relational view of instance creation. We believe this view is consistent with the intended application of relational theory originally envisioned by SM. The following relational rules are observed:
 
-1. Every attribute has a meaningful value at all times. Despite many SQL implementations, relational theory itself does not permit NULL assignment.
+1. Every attribute has a meaningful value at all times. Despite many SQL implementations, relational theory itself does not accommodate NULL as some sort of special value. By definition NULL is not a value and only a value may be assigned to an attribute.
 2. A referential attribute is constrained (at all times) such that its value corresponds to the same value of a referenced attribute for some instance.
-3. To create an instance all initial attribute values (referential and non-referential) must be determined at the time of creation.
+3. To create an instance, all initial attribute values (referential and non-referential) must be determined at the time of creation.
 
 #### Three questions
 
-In evaluating the stated proposal, there are at least three things to consider:
+In evaluating the proposal to deprecate delegated creation, there are at least three things to consider:
 
 1. With respect to the subject matter being modeled, is there any meaningful distinction between either method of creation? In other words, if a model that specifies asynchronous creation is recast to specify synchronous creation, does that model specify a different system? In other words, were we to hand simulate the models would we find that the system behaved differently in each case in a way that supported distinct functional requirements?
 
