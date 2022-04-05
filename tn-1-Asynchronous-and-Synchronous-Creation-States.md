@@ -12,7 +12,7 @@ Before diving in, let's clarify terms and elements of the instance creation proc
 
 Shlaer-Mellor (SM) specifies two ways to create an instance in both [\[OOA96\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ooa96-the-ooa96-report-sally-shlaer-neil-lang) and [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002): asynchronous and synchronous. SM also introduced the corresponding terms _self created_ and _non-self created_. While these last two terms never gained any traction as far as I can tell, they may say more about the analysis distinction we really need to make. In fact, I'm going to go a bit further and propose the term _delegated creation_ as an alternative to self creation to keep the perspective on the initiator.
 
-And by _initiator_, I mean the Activity (state, method, ee or domain operation) that triggers either type of creation.
+And by _initiator_, I mean the _activity_ (state, method, ee or domain operation) that triggers either type of creation.
 
 Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term _instance_ to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term instance refers to a row in that table.
 
