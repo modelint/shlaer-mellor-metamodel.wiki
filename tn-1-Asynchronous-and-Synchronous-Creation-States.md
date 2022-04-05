@@ -55,6 +55,18 @@ Let's take a look at two such examples:
 
 [[images/state-tn1/6-SM-asynch-creation.png]]
 
+The example above has been contrived to suit an application where the new instances require a bit of computation. A single instance of `Simulation Environment`
+wants to create, let's say ten instances of `Agent`.
+
+While those `Agent` instances are busily creating themselves, we have some computation of our own to do. Why wait?
+
+Once our `Simulation Environment` has entered the `READY FOR AGENTS` state it can check to see if all of the requested `Agent` instances have been created. If not,
+we wait.
+
+Keep in mind we could have multiple instances of `Simulation Environment` each creating their own `Agent` set.
+
+This next example is a bit more minimal. Same idea, but this time we are creating a lot more instances.
+
 < recast the examples in the original SM form >
 
 ### Rethinking how we specify asynchronous creation
