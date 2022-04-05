@@ -53,6 +53,12 @@ Another thing to consider is the whole object-oriented encapsulation idea. When 
 
 ### Changing the way we delegate creation
 
+Before jumping into our examples, let's rethink how we can specify asynchronous creation.
+
+The first thing we can do is to dispense with the special creation event and replace it with an ordinary event directed at an instance. The purpose of this event will not be to provide initial attribute values. It will just be an event that initiates activity in the newly created instance similar to the one we use after synchronous creation.
+
+The initial attribute values will instead be bundled into an asynchronous creation action.
+
 We can dispense with the special creation state and just use an ordinary state. Recall that the SM creation state implies instance creation without any explicit action. We can go further and initialize all of the attributes using the same logic. If we supply the initial values, we can leave it to the MX domain to invoke the create accessor. We can then use the creation event to enter a non-creation state via the creation event.
 
 Instead we combine an ordinary instance directed event with a delegated instance creation specification.
