@@ -8,13 +8,15 @@ _The creation state has always been a bit anomalous. The behaviour of the creati
 
 ---
 
-Before diving in, let's clarify terms and elements of the instance creation process.
+Before diving in, let's clarify terms and elements of the instance creation process. Here and there I will replace some of the ancient scroll terminology with more recent UML terms.
 
 Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term _instance_ to refer to an instance of one, and only one class. If you consider the table view of a populated class, the term instance refers to a row in that table.
 
 Shlaer-Mellor (SM) specifies two ways to create an instance in both [\[OOA96\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ooa96-the-ooa96-report-sally-shlaer-neil-lang) and [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002): asynchronous and synchronous. SM also introduced the corresponding terms _self created_ and _non-self created_. While these last two terms never gained any traction as far as I can tell, they may say more about the analysis distinction we really need to make. In fact, I'm going to go a bit further and propose the term _delegated creation_ as an alternative to self creation to keep the perspective on the initiator.
 
 And by _initiator_, I mean a state activity of a lifecycle (instance based) state machine. OOA96 indicates that this restriction is intended to prevent assigner state machines from being able to create non-associative instances. While I agree with this specific restriction, I am not sure that the authors of OOA96 considered that the rule limiting creation initiation to a lifecycle state machine also prevents class methods, domain operations and ee operations from creating instances. But that's a different discussion that we can sidestep for now.
+
+And by _state activity_ I am referring to the set of zero or more actions executed upon entry to a state. Every state defines an activity, but not every activity defines actions.
 
 Both types of creation rely on some variation of the _create accessor_ defined in chapter 9 of OOA96. A create accessor initializes all attributes of a newly created instance and may or may not set the initial state of that instance (depending on which variation is employed).
 
