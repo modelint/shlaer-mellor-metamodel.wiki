@@ -62,7 +62,11 @@ I'm going to argue that the real problem here is not whether or not we should de
 Here's how it works.
 
 
+<< all the stuff above looks good so far >>
 
+---
+
+<< All the stuff below is being reoganized >>
 
 
 
