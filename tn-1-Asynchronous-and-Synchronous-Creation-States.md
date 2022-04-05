@@ -41,6 +41,8 @@ The creation event is even more peculiar.
 
 It behaves like a non-creation event since it triggers transition into a state. Unlike a non-creation event, it may only trigger a transition into a creation state. Consequently, a creation event may only be associated with an initial pseudo-state transition. Furthermore, when a creation event occurs it always triggers an initial pseudo state transition. The ignore and can't happen responses do not apply to creation events. Also, a creation event is not addressed to an instance. A creation event may not be addressed to an assigner state machine. A creation event must specify the name of a class with a modeled lifecycle.
 
+All that said, the desire to deprecate both creation states and events is understandable. In doing so, however, we effectively deprecate asynchronous creation. The next part of this note illustrates why this may lead us to throw the baby out with the bath water.
+
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
 #### Instance creation requirements
