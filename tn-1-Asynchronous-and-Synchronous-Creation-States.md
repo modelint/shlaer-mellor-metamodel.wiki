@@ -1,4 +1,4 @@
-_mint.sm-meta.state.tn.1 / Leon Starr / Version 0.2.0 / 22-4-2 in progress_
+_mint.sm-meta.state.tn.1 / Leon Starr / Version 0.3.0 / 22-4-5 in progress_
 
 This technical note is motivated by a proposal submitted to the Shlaer-Mellor Commons. As originally written, it reads as follows:
 
@@ -25,7 +25,7 @@ With synchronous creation (non-self creation), the create accessor is invoked wi
 
 #### Asynchronous creation definitions
 
-As defined in OOA96 and MB, an asynchronous creation (self creation) requires a _creation event_ and a _creation state_. The creation event specifies 
+As defined in OOA96 and MB, an asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. 
 
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
