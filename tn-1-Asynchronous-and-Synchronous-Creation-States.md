@@ -14,6 +14,8 @@ Shlaer-Mellor (SM) specifies two ways to create an instance in both [\[OOA96\]](
 
 And by _initiator_, I mean the Activity (state, method, ee or domain operation) that triggers either type of creation.
 
+Both types of creation rely on the create accessor defined in OOA96.
+
 With synchronous creation (non-self creation), a [[Creation Action]] is invoked within an [[Activity]]. This action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance. This means that the creation action must block until creation is complete. Assuming no data dependencies, other actions may run in parallel and complete within the same activity while the creation action blocks.
 
 Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term 'instance' to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term 'instance' refers to a row in that table.
