@@ -27,7 +27,7 @@ With synchronous creation (non-self creation), the create accessor is invoked wi
 
 #### Asynchronous creation definitions
 
-As defined in OOA96 and MB, an asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. 
+As defined in OOA96 and MB, asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. Also, according to OOA96 the activity of a creation state must contain one or more actions that collectively apply the create accessor. In other words, the creation state activity must explicitly create the new instance. Since a create accessor makes a new instance and initializes all of the instances attributes.
 
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
