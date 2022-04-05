@@ -66,7 +66,7 @@ Here's how it works.
 
 ---
 
-<< All the stuff below is being reoganized >>
+<< All the stuff below is being reorganized and re-incorporated into the above material >>
 
 
 
