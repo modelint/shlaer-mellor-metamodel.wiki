@@ -51,6 +51,15 @@ With synchronous creation, the initiating activity must block until the new inst
 
 Another thing to consider is the whole object-oriented encapsulation idea. When a modeler says that an instance is created asynchronously, the modeler is saying that the initiator is delegating creation of the instance. Elimination of asynchronous creation effectively requires that the initiator get wrapped up in the mechanics of creating an instance that is better suited to create itself. The resultant model has its encapsulation muddied as a consequence.
 
+### Changing the way we delegate creation
+
+We can dispense with the special creation state and just use an ordinary state. Recall that the SM creation state implies instance creation without any explicit action. We can go further and initialize all of the attributes using the same logic. If we supply the initial values, we can leave it to the MX domain to invoke the create accessor. We can then use the creation event to enter a non-creation state via the creation event.
+
+Instead we combine an ordinary instance directed event with a delegated instance creation specification.
+
+We can dispense with the creation event as it is defined in SM, but we still need a less special event. Rather than supply the initial values, we will send ordinary event parameters. These are not the initial attribute values.
+
+
 Let's take a look at two such examples:
 
 [[images/state-tn1/6-SM-asynch-creation.png]]
