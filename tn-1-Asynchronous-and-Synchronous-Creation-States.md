@@ -31,7 +31,13 @@ As defined in OOA96 and MB, asynchronous creation (self creation) requires a _cr
 
 [[images/state-tn1/5-mb-creation-state.png]]
 
-In the above example we see a number of actions that initialize the values of the instance's attributes. This includes the initialization of any referential attributes and, hence, required references from the newly created instance. 
+In the above example we see a number of actions initializing the values of the instance's attributes. This includes the initialization of any referential attributes and, hence, required references from the newly created instance. Taken together, these actions constitute a complete create accessor as defined in OOA96. Well, except for the actual instance creation which is implied by the creation state itself.
+
+As indicated in the proposal at the top of this note, both the creation state and creation event have anomalous properties.
+
+The creation state is an ordinary state in the sense that its activity is executed and, upon completion, the newly created instance remains in that state waiting to process any incoming non-creation event. It is anomalous in that the instance does not exist until the creation state activity has been completed. The state also has the unique property that it may not be re-entered by any other transition for reasons made clear in OOA96.
+
+The creation event is even more peculiar. 
 
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
