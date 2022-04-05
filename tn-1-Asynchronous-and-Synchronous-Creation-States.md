@@ -35,9 +35,11 @@ In the above example we see a number of actions initializing the values of the i
 
 As indicated in the proposal at the top of this note, both the creation state and creation event have anomalous properties.
 
-The creation state is an ordinary state in the sense that its activity is executed and, upon completion, the newly created instance remains in that state waiting to process any incoming non-creation event. It is anomalous in that the instance does not exist until the creation state activity has been completed. The state also has the unique property that it may not be re-entered by any other transition for reasons made clear in OOA96.
+The creation state is an ordinary state in the sense that its activity is executed and, upon completion, the newly created instance remains in that state waiting to process any incoming non-creation event. It is anomalous in that the instance does not exist until the creation state activity has been completed. The state also has the unique property that it may not be re-entered by any other transition for reasons made clear in OOA96. In fact, a creation state may only be entered by a special transition which has no source state. When we use UML notation, we make use of the initial pseudo-state transition to illustrate this source-less transition into the creation state.
 
-The creation event is even more peculiar. 
+The creation event is even more peculiar.
+
+It behaves like a non-creation event since it triggers transition into a state. Unlike a non-creation event, it may only trigger a transition into a creation state.
 
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
