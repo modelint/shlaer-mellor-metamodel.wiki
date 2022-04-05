@@ -47,7 +47,21 @@ All that said, the desire to deprecate both creation states and events is unders
 
 Setting aside the peculiarities of creation events and states, let's consider the key properties of the two types of creation.
 
-With synchronous creation, the initiating activity must block until the new instance is created. There are benefits and disadvantages to this fact. The clear benefit is that the initiating state machine knows with certainty that the instance it created exists upon completion of the creation action. In fact, the action returns a reference to the newly created instance. On the downside, the initiating activity cannot exit and proceed with any other tasks until creation is complete. Time and synchronization play out differently in each case. In many cases, the specified system will be similar enough in behavior that the difference won't matter much. In some target platforms, the results can be greatly magnified depending on how many instances are created at once, and how long it takes to create an individual instance.
+With synchronous creation, the initiating activity must block until the new instance is created. There are benefits and disadvantages to this fact. The clear benefit is that the initiating state machine knows with certainty that the instance it created exists upon completion of the creation action. In fact, the action returns a reference to the newly created instance. On the downside, the initiating activity cannot exit and proceed with any other tasks until creation is complete. Time and synchronization play out differently in each case. In many cases, the specified system will be similar enough in behavior that the difference won't matter much. In some target platforms though, the results can be greatly magnified depending on how many instances are created at once, and how long it takes to create an individual instance.
+
+Another thing to consider is the whole object-oriented encapsulation idea. When a modeler says that an instance is created asynchronously, the modeler is saying that the initiator is delegating creation of the instance. Elimination of asynchronous creation effectively requires that the initiator get wrapped up in the mechanics of creating an instance that is better suited to create itself. The resultant model has its encapsulation muddied as a consequence.
+
+Let's take a look at two such examples:
+
+< recast the examples in the original SM form >
+
+### Rethinking how we specify asynchronous creation
+
+I'm going to argue that the real problem here is not whether or not we should deprecate asynchronous creation or not. The real problem is that we need a simpler mechanism for specifying asynchronous creation that still supports the fundamental SM principles.
+
+Here's how it works.
+
+
 
 
 
