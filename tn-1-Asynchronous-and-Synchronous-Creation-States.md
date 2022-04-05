@@ -53,6 +53,8 @@ Another thing to consider is the whole object-oriented encapsulation idea. When 
 
 Let's take a look at two such examples:
 
+[[images/6-SM-asynch-creation.png]]
+
 < recast the examples in the original SM form >
 
 ### Rethinking how we specify asynchronous creation
