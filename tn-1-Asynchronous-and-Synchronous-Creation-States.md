@@ -18,10 +18,12 @@ Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied inte
 
 Both types of creation rely on some variation of the _create accessor_ defined in chapter 9 of OOA96. A create accessor initializes all attributes of a newly created instance and may or may not set the initial state of that instance (depending on which variation is employed).
 
-With synchronous creation (non-self creation), a [[Creation Action]] is invoked within an [[Activity]]. This action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance. This means that the creation action must block until creation is complete. Assuming no data dependencies, other actions may run in parallel and complete within the same activity while the creation action blocks.
+#### Synchronous creation definitions
+
+With synchronous creation (non-self creation), the create accessor is invoked within an activity. I'm going to refer to the _synchronous create action_ as the action that invokes any variation of the create accessor directly. This action is synchronous because the target instance is guaranteed to be created upon completion of the action. In fact, the action returns a reference to the newly created instance. This means that the synchronous creation action must block until creation is complete. Assuming no data dependencies, other actions within the same activity may run in parallel and possibly complete while the creation action is blocked.
 
 
-
+#### Asynchronous creation definitions
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
 #### Instance creation requirements
