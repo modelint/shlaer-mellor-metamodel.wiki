@@ -16,7 +16,7 @@ And by _initiator_, I mean the Activity (state, method, ee or domain operation) 
 
 Shlaer-Mellor used the term 'object' in OOA96. This term may lead to varied interpretation when considering real world entities modeled as one or more levels of specialization. Here I am using the term _instance_ to refer to an instance of one, and only one [[Class]]. If you consider the table view of a populated Class, the term instance refers to a row in that table.
 
-Both types of creation rely on some variation of the _create accessor_ defined in chapter 9 of OOA96. A create accessor initializes all attributes of a newly created instance and may or may not set the initial state of that instance
+Both types of creation rely on some variation of the _create accessor_ defined in chapter 9 of OOA96. A create accessor initializes all attributes of a newly created instance and may or may not set the initial state of that instance (depending on which variation is employed).
 
 With synchronous creation (non-self creation), a [[Creation Action]] is invoked within an [[Activity]]. This action is synchronous because the target instance is guaranteed to be created upon completion of the creation action. In fact, the action returns a reference to the newly created instance. This means that the creation action must block until creation is complete. Assuming no data dependencies, other actions may run in parallel and complete within the same activity while the creation action blocks.
 
