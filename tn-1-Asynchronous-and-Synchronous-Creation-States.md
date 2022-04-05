@@ -43,6 +43,18 @@ It behaves like a non-creation event since it triggers transition into a state. 
 
 All that said, the desire to deprecate both creation states and events is understandable. In doing so, however, we effectively deprecate asynchronous creation. The next part of this note illustrates why this may lead us to throw the baby out with the bath water.
 
+### In defense of asynchronous creation
+
+Setting aside the peculiarities of creation events and states, let's consider the key properties of the two types of creation.
+
+With synchronous creation, the initiating activity must block until the new instance is created. There are benefits and disadvantages to this fact. The clear benefit is that the initiating state machine knows with certainty that the instance it created exists upon completion of the creation action. In fact, the action returns a reference to the newly created instance. On the downside, the initiating activity cannot exit and proceed with any other tasks until creation is complete. Time and synchronization play out differently in each case. In many cases, the specified system will be similar enough in behavior that the difference won't matter much. In some target platforms, the results can be greatly magnified depending on how many instances are created at once, and how long it takes to create an individual instance.
+
+
+
+
+
+
+
 With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
 
 #### Instance creation requirements
