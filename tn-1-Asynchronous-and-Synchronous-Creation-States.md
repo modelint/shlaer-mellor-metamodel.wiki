@@ -57,7 +57,9 @@ Before jumping into our examples, let's rethink how we can specify asynchronous 
 
 The first thing we can do is to dispense with the special creation event and replace it with an ordinary event directed at an instance. The purpose of this event will not be to provide initial attribute values. It will just be an event that initiates activity in the newly created instance similar to the one we use after synchronous creation.
 
-The initial attribute values will instead be bundled into an asynchronous creation action.
+The initial attribute values will instead be bundled into an asynchronous creation action. To obtain initial referential attribute values we will make use of an MX domain accessor that examines a relationship and a referenced instance to gather the necessary values. Andrew's paper describes how all this works.
+
+So we provide a normal event to be issued to the newly create instance. We need not address it specifically to the instance since our asynchronous creation action provides context to assure that the signal is directed at the newly created instance.
 
 We can dispense with the special creation state and just use an ordinary state. Recall that the SM creation state implies instance creation without any explicit action. We can go further and initialize all of the attributes using the same logic. If we supply the initial values, we can leave it to the MX domain to invoke the create accessor. We can then use the creation event to enter a non-creation state via the creation event.
 
