@@ -70,119 +70,27 @@ wants to create, let's say ten instances of `Agent`.
 
 [[images/state-tn1/30-asynch-example.png]]
 
+As an aside, we specified the quantity of desired instances as part of the creation action to simplify the activity. No point writing the same action
+ten times, especially when the total quantity could change at runtime.
+
 While those `Agent` instances are busily creating themselves, we have some computation of our own to do. Why wait?
 
-Once our `Simulation Environment` has entered the `READY FOR AGENTS` state it can check to see if all of the requested `Agent` instances have been created. If not,
-we wait.
+Once our `Simulation Environment` has entered the `READY FOR AGENTS` state, it can check to see if all of the requested `Agent` instances have been created. If not,
+it waits.
 
 Keep in mind we could have multiple instances of `Simulation Environment` each creating their own `Agent` set.
 
 ### Example 2: Creating many distributed instances
 
-This next example is a bit more minimal. Same idea, but this time we are creating a lot more instances.
+This next example is a variation on this theme, but this time we are creating a lot more instances. Also we put the focus on the creation process itself as opposed to any additional initialization actions.
 
 [[images/state-tn1/40-asynch-example.png]]
 
-In this example we tell one million `Things` to create themselves. Our source state machine doesn't ever synch with those `Things`. It just moves on with its lifecycle, while the creation is in progress, and then eventually deletes itself.
+In this example we tell one million `Things` to create themselves. Our source state machine need not synch with those `Things`. It just moves on with its lifecycle, while the creation is in progress, and then eventually deletes itself.
 
-This example is contrived to magnify the issue associated with the creation process itself, and not any other initialization actions. When we are implementing on a single CPU platform the creation process can be fast and predictable. But when creation is on a distributed or massively parallel platform network latencies and other factors may influence the creation process such that we don't want the initiating state machine to lock up while a process that is both potentially time consuming and time variant.
+When we are implementing on a single CPU the creation process can be fast and predictable. But when creation is on a distributed or massively parallel platform network latencies and other factors may influence the creation process such that we don't want the initiating state machine to lock up while a process that is both potentially time consuming and time variant.
 
-<< all the stuff above looks good so far >>
-
----
-
-<< All the stuff below is being reorganized and re-incorporated into the above material >>
-
-
-
-
-
-
-With asynchronous (delegated) creation, a signal is generated with a specified Class destination. Other than this specification, there is nothing special about the signal as it is ultimately delivered to an instance just like any other signal. It's just that the instance has to be created first by the MX (model execution) domain. That said, the [[Creation Event]] corresponding to that signal is a special kind of [[Event]] as we'll explore below.
-
-#### Instance creation requirements
-
-Here in the Model Integration/Model Realization camp, we take a strictly relational view of instance creation. We believe this view is consistent with the intended application of relational theory originally envisioned by SM. The following relational rules are observed:
-
-1. Every attribute has a meaningful value at all times. Despite many SQL implementations, relational theory itself does not accommodate NULL as some sort of special value. By definition NULL is not a value and only a value may be assigned to an attribute.
-2. A referential attribute is constrained (at all times) such that its value corresponds to the same value of a referenced attribute for some instance.
-3. To create an instance, all initial attribute values (referential and non-referential) must be determined at the time of creation.
-
-#### Three questions
-
-In evaluating the proposal to deprecate delegated creation, there are at least three things to consider:
-
-1. With respect to the subject matter being modeled, is there any meaningful distinction between either method of creation? In other words, if a model that specifies asynchronous creation is recast to specify synchronous creation, does that model specify a different system? In other words, were we to hand simulate the models would we find that the system behaved differently in each case in a way that supported distinct functional requirements?
-
-2. Do the two creation methods necessarily result in distinct implementations? In other words, are there circumstances where an asynchronous creation specification would require an implementation different than one specified with an equivalent synchronous creation specification? And by 'equivalent' I mean a faithful recasting of the asynchronous method into the synchronous method.
-
-3. Are there circumstances where one method of creation better communicates and clarifies the desired system behavior better than the other even if items 1 and 2 above show that the two methods are entirely equivalent?
-
-We'll use concrete and at times contrived examples as a basis for exploration of these questions.
-
-#### Asynchronous Creation
-
-Here's a simple example of Asynchronous Creation taken from an autonomous driving example:
-
-[[images/state-tn1/10-asynch-creation.png]]
-
-The instance being created is an association class. To ensure its referential attributes are initialized, the association name and two instances (self, implicit) and `next dl` (next driving lane, explicit) are supplied with the assumption that a built in operation will fill in the referential attribute values.  No initial attribute values are supplied explicitly since these can be determined by default initial values specified on the class diagram. Also, no event parameters are packaged with this particular creation event.
-
-Old style Shlaer-Mellor performed the creation (setting attributes and references) directly in the initial state activity, but our camp sees this activity as architectural and defers it to the MX domain. Only non-initialization activity is performed, such as coordinating with other state machines, for example.
-
-By issuing an asynchronous signal resulting in instance creation, the model is basically saying: 'Go create yourself Driving Lane Change instance, I got other things to do. We'll synch up later, maybe.'
-
-In fact, the `Initialize next maneuver` state generates a signal to self (not shown) and then sits in the `CHANGING DRIVING LANE` state until the new instance reports back, not right after creating itself, but after working through a variety of states leading either to success or failure.
-
-Thus the sending instance entirely delegates creation of the new instance and goes about its business.
-
-
-#### Synchronous Creation
-
-Here a create action is executed which creates an new instance of `Driving Lane Change` in the newly added `Created` state.
-
-The instance is created directly in this state. Since there no transition into this state occurs at creation time, any activity would not execute.
-Note that re-entry into the state after creation could trigger its activity. This usually a bad idea in practice.
-
-[[images/state-tn1/20-synch-creation.png]]
-
-#### Equivalence or not?
-
-Without looking too closely, one could argue that the resultant behavior is identical.
-
-There is a small difference though.
-
-In the asynchronous example, the state machine on the left 'Multi Lane Change Maneuver' can exit its state before the target instance is created. Let's say that it enters a state with a lot of computation. It may be the case that the computation is completed before or during creation of the `Driving Lane Change` instance.
-
-But in the second example, the state machine on the left is stuck in its starting state until the Driving Lane Change instance is created.
-
-#### Contrived Asynchronous Examples
-
-Here is a situation where asynchronous creation might make a difference:
-
-[[images/state-tn1/30-asynch-example.png]]
-
-The example above has been contrived to suit an application where the new instances require a bit of computation. A single instance of `Simulation Environment`
-wants to create, let's say ten instances of `Agent`.
-
-While those `Agent` instances are busily creating themselves, we have some computation of our own to do. Why wait?
-
-Once our `Simulation Environment` has entered the `READY FOR AGENTS` state it can check to see if all of the requested `Agent` instances have been created. If not,
-we wait.
-
-Keep in mind we could have multiple instances of `Simulation Environment` each creating their own `Agent` set.
-
-This next example is a bit more minimal. Same idea, but this time we are creating a lot more instances.
-
-[[images/state-tn1/40-asynch-example.png]]
-
-In this example we tell one million `Things` to create themselves. Our source state machine doesn't ever synch with those `Things`. It just moves on with its lifecycle, while the creation is in progress, and then eventually deletes itself.
-
-This example is contrived to magnify the issue associated with the creation process itself, and not any other initialization actions. When we are implementing on a single CPU platform the creation process can be fast and predictable. But when creation is on a distributed or massively parallel platform network latencies and other factors may influence the creation process such that we don't want the initiating state machine to lock up while a process that is both potentially time consuming and time variant.
-
-#### Asynchronous creation and delegation
-
-An important idea supported by asynchronous creation is the idea of delegating instantiation. Strategic distribution and encapsulation of class activity is a big part of analysis and modeling.
+The models are platform independent so they specify the same behavior in either case.
 
 
 
