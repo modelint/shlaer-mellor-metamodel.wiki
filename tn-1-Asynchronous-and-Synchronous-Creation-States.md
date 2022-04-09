@@ -27,11 +27,11 @@ With synchronous creation (non-self creation), the create accessor is invoked wi
 
 #### Asynchronous creation definitions
 
-As defined in OOA96 and MB, asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. Also, according to OOA96 the activity of a creation state must contain one or more actions that collectively apply the create accessor. OOA96 provides no such example, but MB offers a few examples of creation states. Here's one:
+As defined in OOA96 and MB, asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. Also, according to OOA96 the activity of a creation state must contain one or more actions that collectively apply the create accessor. OOA96 provides no such example, but MB features an example of a creation event/state combination as excerpted below:
 
 [[images/state-tn1/5-mb-creation-state.png]]
 
-In the above example we see a number of actions initializing the values of the instance's attributes. This includes the initialization of any referential attributes and, hence, required references from the newly created instance. Taken together, these actions constitute a complete create accessor as defined in OOA96. Well, except for the actual instance creation which is implied by the creation state itself.
+In the above example we see a number of actions initializing the values of the newly created instance's attributes. This includes the initialization of any referential attributes and, hence, required references from the newly created instance. Taken together, these actions constitute a complete create accessor as defined in OOA96. Well, except for the actual instance creation which is implied by the creation state itself.
 
 As indicated in the proposal at the top of this note, both the creation state and creation event have anomalous properties.
 
@@ -41,7 +41,7 @@ The creation event is even more peculiar.
 
 It behaves like a non-creation event since it triggers transition into a state. Unlike a non-creation event, it may only trigger a transition into a creation state. Consequently, a creation event may only be associated with an initial pseudo-state transition. Furthermore, when a creation event occurs it always triggers an initial pseudo state transition. The ignore and can't happen responses do not apply to creation events. Also, a creation event is not addressed to an instance. A creation event may not be addressed to an assigner state machine. A creation event must specify the name of a class with a modeled lifecycle.
 
-All that said, the desire to deprecate both creation states and events is understandable. In doing so, however, we effectively deprecate asynchronous creation. The next part of this note illustrates why this may lead us to throw the baby out with the bath water.
+All that said, the desire to deprecate both creation states and events is understandable. In doing so, however, we effectively deprecate asynchronous creation. In doing so we may throw the baby out with the bath water.
 
 ### In defense of asynchronous creation
 
@@ -51,33 +51,24 @@ With synchronous creation, the initiating activity must block until the new inst
 
 Another thing to consider is the whole object-oriented encapsulation idea. When a modeler says that an instance is created asynchronously, the modeler is saying that the initiator is delegating creation of the instance. Elimination of asynchronous creation effectively requires that the initiator get wrapped up in the mechanics of creating an instance that is better suited to create itself. The resultant model has its encapsulation muddied as a consequence.
 
-### Changing the way we delegate creation
+### Changing the way we delegate self-creation
 
 Before jumping into our examples, let's rethink how we can specify asynchronous creation.
 
-The first thing we can do is to dispense with the special creation event and replace it with an ordinary event directed at an instance. The purpose of this event will not be to provide initial attribute values. It will just be an event that initiates activity in the newly created instance similar to the one we use after synchronous creation.
+The Model Integration/Realization approach is to define an asynchronous creation action that consists of an instance directed event and an attribute initialization specification that the MX (Model Execution) domain can use to instantiate the target class. Rather than have the modeler explicitly assign initial attribute values, we can let the MX domain invoke the OOA96 create accessor using the information supplied in the asynchronous create action. There is no work left over for a creation state to perform, so we can simply enter a normal (non-creation) state with the supplied initial event.
 
-The initial attribute values will instead be bundled into an asynchronous creation action. To obtain initial referential attribute values we will make use of an MX domain accessor that examines a relationship and a referenced instance to gather the necessary values. Andrew's paper describes how all this works.
-
-So we provide a normal event to be issued to the newly create instance. We need not address it specifically to the instance since our asynchronous creation action provides context to assure that the signal is directed at the newly created instance. The syntax in Scrall looks like this:
-
-    <event name>( <params> )[qty]
-
-We can dispense with the special creation state and just use an ordinary state. Recall that the SM creation state implies instance creation without any explicit action. We can go further and initialize all of the attributes using the same logic. If we supply the initial values, we can leave it to the MX domain to invoke the create accessor. We can then use the creation event to enter a non-creation state via the creation event.
-
-Instead we combine an ordinary instance directed event with a delegated instance creation specification.
-
-We can dispense with the creation event as it is defined in SM, but we still need a less special event. Rather than supply the initial values, we will send ordinary event parameters. These are not the initial attribute values.
+Here we see the MB example recast using this scheme:
 
 [[images/state-tn1/50-mir-mb-asynch-style.png]]
 
+### Example 1: Creation requires extensive computation
+
+The example below has been contrived to suit an application where the new instances require a bit of computation. A single instance of `Simulation Environment`
+wants to create, let's say ten instances of `Agent`.
 
 Let's take a look at two such examples:
 
 [[images/state-tn1/6-SM-asynch-creation.png]]
-
-The example above has been contrived to suit an application where the new instances require a bit of computation. A single instance of `Simulation Environment`
-wants to create, let's say ten instances of `Agent`.
 
 While those `Agent` instances are busily creating themselves, we have some computation of our own to do. Why wait?
 
@@ -86,16 +77,15 @@ we wait.
 
 Keep in mind we could have multiple instances of `Simulation Environment` each creating their own `Agent` set.
 
+### Example 2: Creating many distributed instances
+
 This next example is a bit more minimal. Same idea, but this time we are creating a lot more instances.
 
-< recast the examples in the original SM form >
+[[images/state-tn1/40-asynch-example.png]]
 
-### Rethinking how we specify asynchronous creation
+In this example we tell one million `Things` to create themselves. Our source state machine doesn't ever synch with those `Things`. It just moves on with its lifecycle, while the creation is in progress, and then eventually deletes itself.
 
-I'm going to argue that the real problem here is not whether or not we should deprecate asynchronous creation or not. The real problem is that we need a simpler mechanism for specifying asynchronous creation that still supports the fundamental SM principles.
-
-Here's how it works.
-
+This example is contrived to magnify the issue associated with the creation process itself, and not any other initialization actions. When we are implementing on a single CPU platform the creation process can be fast and predictable. But when creation is on a distributed or massively parallel platform network latencies and other factors may influence the creation process such that we don't want the initiating state machine to lock up while a process that is both potentially time consuming and time variant.
 
 << all the stuff above looks good so far >>
 
