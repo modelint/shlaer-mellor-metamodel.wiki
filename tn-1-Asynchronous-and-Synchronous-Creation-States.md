@@ -69,6 +69,8 @@ Instead we combine an ordinary instance directed event with a delegated instance
 
 We can dispense with the creation event as it is defined in SM, but we still need a less special event. Rather than supply the initial values, we will send ordinary event parameters. These are not the initial attribute values.
 
+[[images/state-tn1/50-mir-mb-asynch-style.png]]
+
 
 Let's take a look at two such examples:
 
