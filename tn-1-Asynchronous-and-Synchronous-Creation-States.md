@@ -45,7 +45,7 @@ The creation event is even more peculiar.
 
 It behaves like a normal (non-creation) event since it also triggers a transition into a state. Unlike a non-creation event, however, it may only trigger a transition into a creation state. Consequently, a creation event may only be associated with an initial pseudo-state transition. Also, the ignore and can't happen responses do not apply to creation events, a creation event is not addressed to an instance, a creation event may not be addressed to an assigner state machine, and finally, a creation event must specify the name of a class with a modeled lifecycle.
 
-All that said, the desire to deprecate both creation states and events is understandable. In doing so, however, we effectively deprecate asynchronous creation. Are we then throwing out the baby with the bath water?
+All that said, the desire to deprecate both creation states and events is understandable. In doing so, however, we effectively deprecate asynchronous creation. Are we then throwing out the baby with the bath water? Wahhh!
 
 ### In defense of asynchronous creation
 
