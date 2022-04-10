@@ -1,5 +1,7 @@
 _mint.sm-meta.state.tn.1 / Leon Starr / Version 0.4.0 / 22-4-9_
 
+Comments, questions, and other feedback welcome in the [discussions area](https://github.com/modelint/shlaer-mellor-metamodel/discussions).
+
 This technical note is motivated by a proposal submitted to the Shlaer-Mellor Commons. As originally written, it reads as follows:
 
 ---
