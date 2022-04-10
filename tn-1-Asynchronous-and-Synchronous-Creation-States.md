@@ -22,7 +22,7 @@ Both types of creation rely on some variation of the _create accessor_ defined i
 
 #### Synchronous creation definitions
 
-With synchronous creation (non-self creation), the create accessor is invoked within an activity. I'm going to refer to the _synchronous create action_ as the action that invokes any variation of the create accessor directly. This action is synchronous because the target instance is guaranteed to be created upon completion of the action. In fact, the action returns a reference to the newly created instance. This means that the synchronous creation action must block until creation is complete. Assuming no data dependencies, other actions within the same activity may run in parallel and possibly complete while the creation action is blocked.
+With synchronous creation (non-self creation), the create accessor is invoked within an activity in the initiator lifecycle. I'm going to refer to the _synchronous create action_ as the action that invokes any variation of the create accessor directly. This action is synchronous because the target instance is guaranteed to be created upon completion of the action. In fact, the action returns a reference to the newly created instance. This means that the synchronous creation action must block until creation is complete. Assuming no data dependencies, other actions within the same activity may run in parallel and possibly complete while the creation action is blocked.
 
 
 #### Asynchronous creation definitions
