@@ -27,7 +27,7 @@ With synchronous creation (non-self creation), the create accessor is invoked wi
 
 #### Asynchronous creation definitions
 
-As defined in OOA96 and MB, asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. Also, according to OOA96 the activity of a creation state must contain one or more actions that collectively apply the create accessor. OOA96 provides no such example, but MB features an example of a creation event/state combination as excerpted below:
+As defined in OOA96 and MB, asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. Also, according to OOA96, the activity of a creation state must contain one or more actions that collectively apply the create accessor. OOA96 provides no such example, but MB features an example of a creation event/state combination as excerpted below:
 
 [[images/state-tn1/5-mb-creation-state.png]]
 
