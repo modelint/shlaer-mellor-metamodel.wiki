@@ -40,3 +40,5 @@ This paper explores the problem of how ot formulate model level operations to cr
 Andrew has some useful notes on implementing implicit bridges between a Remote Sensor Upload and a Bluetooth domain.
 
 ##### [Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/upld_bleclient.pdf)
+
+##### [Code to Models]()
