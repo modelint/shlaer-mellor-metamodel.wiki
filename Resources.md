@@ -1,4 +1,4 @@
-Here are some links to documents that inform the metamodel development.
+Here are some links to documents that inform the metamodel development effort.
 
 ## Books
 
