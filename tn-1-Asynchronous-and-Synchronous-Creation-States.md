@@ -100,6 +100,8 @@ The models are platform independent so they specify the same behavior in either 
 
 ### Final thoughts: delegated creation
 
+Can you refactor all of your models to use only synchronous creation and still get them to specify the same overall behavior? Maybe. But will those same models be as resilient, expressive, and manageable?
+
 Earlier in this note I proposed the term 'delegated creation'. Asynchronous creation provides the modeler with a way to initiate creation of one or more instances without having to incorporate the actual creation process into the initiator's lifecycle. This concept is a fundamental aspect of OOA and the whole object oriented paradigm where each class is responsible for its own lifecycle, coordinating as necessary with other classes. If we refactor all of our models so that creation is only synchronous, I fear that the paradigm would be compromised in favor of a more intrusive, controller-like collaboration among classes.
 
 
