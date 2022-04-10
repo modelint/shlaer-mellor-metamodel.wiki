@@ -59,7 +59,7 @@ Another thing to consider is the whole object-oriented encapsulation idea. When 
 
 Before jumping into our examples, let's rethink how we can specify asynchronous creation.
 
-The Model Integration/Realization approach is to define an asynchronous creation action that consists of an instance directed event and an attribute initialization specification that the MX (Model Execution) domain can use to instantiate the target class. Rather than have the modeler explicitly assign initial attribute values, we can let the MX domain invoke the OOA96 create accessor using the information supplied in the asynchronous create action. There is no work left over for a creation state to perform, so we can simply enter a normal (non-creation) state with the supplied initial event.
+The Model Integration/Realization approach defines an asynchronous creation action that consists of an instance directed event and an attribute initialization specification that the MX (Model Execution) domain can use to instantiate the target class. Rather than have the modeler explicitly assign initial attribute values, we can let the MX domain invoke the OOA96 create accessor using the information supplied in the asynchronous create action. There is no work left over for a creation state to perform, so we can simply enter a normal (non-creation) state with the supplied initial event.
 
 If you want to know more about how the referential attributes can be initialized, see Andrew Mangogna's [\[Relops\]](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf) paper.
 
