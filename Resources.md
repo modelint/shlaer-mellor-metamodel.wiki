@@ -24,24 +24,17 @@ Here are some links to documents that inform the metamodel development.
 
 ## Model Realization (Andrew Mangogna)
 
+##### [Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
+This paper explores the problem of how ot formulate model level operations to create, delete and update relationship instances in Executable UML
 
 ##### [Micca: Translating xUML Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micca.pdf)
-
 Describes Andrew's micca translation environment 
 
 ##### [How to Translate xUML Models using micca draft](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/howto.pdf)
-
 Specific notes on translating action language to micca actions 
-
-##### [Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
-
-This paper explores the problem of how ot formulate model level operations to create, delete and update relationship instances in Executable UML
-
 
 ##### [Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/upld_bleclient.pdf)
 Andrew has some useful notes on implementing implicit bridges between a Remote Sensor Upload and a Bluetooth domain.
-
-
 
 ##### NEW!!! [Code to Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micro_bottom_up.pdf)
 Here is an early draft of Andrew's Code to Models Book
