@@ -15,3 +15,11 @@ The data flow diagram for this statement looks like this:
 The filter expression is composed by a separate predicate expression domain. Metamodeling has little to do with this subject matter so we don't attempt to incorporate predicate building into our metamodeling domain. We are responsible for identifying the expression inputs and configuring the necessary comparison operators.
 
 The filter expression is built using an external domain represented by the gray box in the figure above.
+
+### Single selection
+
+Under certain circumstances we can be assured that only one or zero instances will ever be selected. Let's say, for example, that our selection criteria includes an identifier of the source class.
+
+    my lead aircraft .= Aircraft( Tail number: in.lead aircraft id )
+
+[[images/action/tn9-20.png]]
