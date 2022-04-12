@@ -30,5 +30,11 @@ There is one other circumstance where zero or one instance is guaranteed. That's
 
 [[images/action/tn9-30.png]]
 
+In the example above, no filter expression is required since we want (for some reason) to select an arbitrary instance of Aircraft. Even if a filter expression were provided such as...
+
+    high aircraft .= Aircraft(1, Altitude > ceiling )  // One cardinality with criteria
+
+...we are still assured that at most one instance will be selected.
+
 
 
