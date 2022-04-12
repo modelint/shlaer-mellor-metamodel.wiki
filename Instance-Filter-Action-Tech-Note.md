@@ -23,3 +23,12 @@ Under certain circumstances we can be assured that only one or zero instances wi
     my lead aircraft .= Aircraft( Tail number: in.lead aircraft id )
 
 [[images/action/tn9-20.png]]
+
+There is one other circumstance where zero or one instance is guaranteed. That's when a `one` cardinality limitation is supplied.
+
+    some aircraft .= Aircraft(1)
+
+[[images/action/tn9-30.png]]
+
+
+
