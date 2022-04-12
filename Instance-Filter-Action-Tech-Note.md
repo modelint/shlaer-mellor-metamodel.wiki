@@ -36,7 +36,7 @@ In the example above, no filter expression is required since we want (for some r
 
 ...we are still assured that at most one instance will be selected.
 
-When no cardinality is specified, the default assumption is `all`. In other words, we select all instances meeting our filter expression criteria unless the `one` cardinality is specified.
+When no cardinality is specified, the default assumption is `all`. In other words, we select all instances meeting our filter expression criteria unless an alternate cardinality value is specified.
 
 
 
