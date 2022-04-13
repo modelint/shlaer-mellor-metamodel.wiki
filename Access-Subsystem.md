@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.3 / Leon Starr / Version 0.5.2_
+_mint.sm-meta.action.td.3 / Leon Starr / Version 0.6.0 in progress_
 
 Here we model instance and attribute access.
 
