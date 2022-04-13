@@ -1,0 +1,1 @@
+This is a primitive action that selects a subset of a single Class's instances based on some criteria.
