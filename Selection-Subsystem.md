@@ -16,25 +16,6 @@ Relationship numbering range: R875-R899
 + [[Single Selection]]
 + [[Zero One Cardinality Selection]]
 
-
----
-
-fix these
-
-+ [[Many Cardinality Selection]]
-+ [[Zero One Cardinality Selection]]
-+ [[Attribute In Selection]]
-+ [[Attribute Update]]
-+ [[Criteria Many Selection]]
-+ [[Criteria One Selection]]
-+ [[Criteria Selection]]
-+ [[Identifier Selection]]
-+ [[Selection Action]]
-+ [[Selection Input]]
-+ [[Write Action]]
-+ [[Zero One Selection]]
-+ [[Zero Many Selection]]
-
 ##### Relationship descriptions
 + [[R875]]
 + [[R876]]
