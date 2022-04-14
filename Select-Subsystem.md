@@ -7,11 +7,11 @@ Relationship numbering range: R875-R899
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/select-action-subsystem/select-action-cd.pdf)
 
 ##### Class descriptions
-+ [[Filter Attribute]]
-+ [[Selection Criteria]]
 + [[Identifier Select]]
 + [[Many Select]]
 + [[Select Action]]
++ [[Selection Attribute]]
++ [[Selection Criteria]]
 + [[Selection Input]]
 + [[Single Select]]
 + [[Zero One Cardinality Select]]
