@@ -1,9 +1,9 @@
 This is a primitive action that selects a subset of a single Class's instances based on some criteria.
 
-The criteria consists of a cardinality and an optional filter expression. If the user does not supply any cardinality, `ALL` is assumed.
+The criteria consists of a cardinality and optional Selection Criteria. If the user does not supply any cardinality, `ALL` is assumed.
 Thus, the minimal selection specification returns the set of all instances.
 
-The filter expression is constructed using an external predicate construction domain based an a subset of the Class's attributes and a corresponding set of comparison scalar values.
+The Selection Criteria expression is constructed using an external predicate construction domain based an a subset of the Class's attributes and a corresponding set of comparison scalar values.
 
 ### Identifiers
 1. Action + Activity + Domain
@@ -11,9 +11,9 @@ The filter expression is constructed using an external predicate construction do
 ### Attributes
 #### Selection cardinality
 
-By default, the `ALL` value is assumed. Thus all instances matching the filter expression are selected. If no filter expression is provided, all instances are selected.
+By default, the `ALL` value is assumed. Thus all instances matching the Selection Criteria are selected. If no Selection Criteria is provided, all instances are selected.
 
-If a numeric cardinality is supplied, typically `1`, a maximum number of instances matching the filter expression up to this cardinality are returned. If cardinality of found instances is greater than the selection cardinality, only a proper subset of those will be selected. If the number of found instances is less than the selection cardinality, all of those that are found will be returned.
+If a numeric cardinality is supplied, typically `1`, a maximum number of instances matching the Selection Criteria up to this cardinality are returned. If cardinality of found instances is greater than the selection cardinality, only a proper subset of those will be selected. If the number of found instances is less than the selection cardinality, all of those that are found will be returned.
 
 It is always possible that zero instances will be returned.
 
