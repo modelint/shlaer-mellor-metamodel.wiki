@@ -1,6 +1,6 @@
 A subset of instances in a Class may be selected by applying criteria to one or more Attributes of the Class. Here's an example:
 
-[[images/selection-action-subsystem/filter-expression-10.png]]
+[[images/selection-action-subsystem/selection-criteria-10.png]]
 
 ### Identifiers
 1. Selection action + Activity + Domain
