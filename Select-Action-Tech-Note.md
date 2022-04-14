@@ -1,4 +1,4 @@
-_mint.sm-meta.action.tn.9 / Leon Starr / Version 0.1.0 / 22-4-10_
+_mint.sm-meta.action.tn.9 / Leon Starr / Version 0.2.0 / 22-4-14_
 
 To select subset of instances from a class we apply the instance filter action.
 
