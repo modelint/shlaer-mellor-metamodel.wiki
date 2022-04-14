@@ -10,7 +10,7 @@ Relationship numbering range: R875-R899
 + [[Filter Attribute]]
 + [[Selection Criteria]]
 + [[Identifier Select]]
-+ [[Many Selection]]
++ [[Many Select]]
 + [[Select Action]]
 + [[Selection Input]]
 + [[Single Select]]
