@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.3 / Leon Starr / Version 0.6.0 in progress_
+_mint.sm-meta.action.td.3 / Leon Starr / 2022-4-14 / Version 0.7.0_
 
 Here we model the primitive select action.
 
