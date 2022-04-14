@@ -24,7 +24,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | 6   | [Activities](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Activities-Tech-Note) | Leon Starr | 2021-11-1 | 2022-1-6 | 0.2.0 | OmniGraffle |
 | 7   | [Signal Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-Tech-Note) | Leon Starr | 2022-2-7 | 2022-2-10 | 1.0.0 | Wiki |
 | 8   | [Signal Action to and from Metamodel Exploration](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-to-and-from-Metamodel-Exploration-Tech-Note) | Leon Starr | 2022-2-10 | 2022-2-10 | 0.1.0 | Wiki |
-| 9   | [Selection Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Selection-Action-Tech-Note) | Leon Starr | 2022-4-10 | 2022-4-10 | 0.1.0 | Wiki |
+| 9   | [Select Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Select-Action-Tech-Note) | Leon Starr | 2022-4-14 | 2022-4-14 | 0.2.0 | Wiki |
 
 
 
@@ -40,7 +40,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
 | 1   | Signal Action Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2021-11-7 | 0.3.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/signal-action-subsystem) | 850-874
 | 2   | Flow Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/flow-subsystem) | 800-824
-| 3   | Selection Action Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.6.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/selection-action-subsystem) | 875-899 |
+| 3   | Select Action Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.7.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/select-action-subsystem) | 875-899 |
 | 4   | Link Action Subsystem <br /> Class Model | Leon Starr | 2021-11-7 | 2021-11-23 | 0.5.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/link-action-subsystem) | 825-849
 | 5   | Action Subsystem <br /> Class Model | Leon Starr | 2021-11-87 | 2021-11-7 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/action-subsystem) | 900-924 |
 | 6   | Navigation Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2021-11-13 | 0.1.0 | Flatland | 925-949
