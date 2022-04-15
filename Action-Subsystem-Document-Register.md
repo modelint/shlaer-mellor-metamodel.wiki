@@ -45,6 +45,10 @@ For class models, the **Other** column shows the relationship numbering range.
 | 5   | Action Subsystem <br /> Class Model | Leon Starr | 2021-11-87 | 2021-11-7 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/action-subsystem) | 900-924 |
 | 6   | Navigation Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2021-11-13 | 0.1.0 | Flatland | 925-949
 | 7   | Migrate Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2021-11-25 | 0.1.0 | Flatland | 950-974 |
+| 8   | Attribute Access Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2022-4-15 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/attribute-access-subsystem) | 1000-1024 |
+
+
+
 
 
   
