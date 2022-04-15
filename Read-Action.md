@@ -1,4 +1,17 @@
-The values of one or more attributes of a single Class may accessed by a _read action_.
+The values of one or more attributes of a single Class are accessed by a _read action_.
+
+As shown below, the Read Action takes a single instance as input along with a set of Attributes to be read.
 
 [[images/attribute-access-subsystem/read-action-10.png]]
+
+All attribute values are returned as a Tuple Flow. The Scalar Extract action (not shown) can be used to extract individual scalar values from any Tuple Flow.
+
+Here is the Scrall corresponding to the above example:
+
+    atc name, atc rating = Air Traffic Controller.(Name, Rating)
+
+### Identifiers
+1. Action + Activity + Domain
+
+
 
