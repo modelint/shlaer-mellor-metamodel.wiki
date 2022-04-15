@@ -6,7 +6,7 @@ As shown below, the Read Action takes a single instance as input along with a se
 
 All attribute values are returned as a Tuple Flow. The Scalar Extract action (not shown) can be used to extract individual scalar values from any Tuple Flow.
 
-Here is the Scrall corresponding to the above example:
+Here is the Scrall corresponding to the above example (in combination with an implicit Scalar Extract action)
 
     atc name, atc rating = Air Traffic Controller.(Name, Rating)
 
