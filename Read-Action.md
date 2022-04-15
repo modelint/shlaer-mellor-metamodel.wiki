@@ -10,8 +10,14 @@ Here is the Scrall corresponding to the above example (in combination with an im
 
     atc name, atc rating = Air Traffic Controller(ID: atc id).(Name, Rating)
 
+The Scrall above combines an [[Identifier Select]] action which reduces to a [[Single Instance Flow]] input to the Read Action.
+
 ### Identifiers
 1. Action + Activity + Domain
+
+### Attributes
+
+No non-referential attributes
 
 
 
