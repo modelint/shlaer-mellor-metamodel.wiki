@@ -8,14 +8,12 @@ Relationship numbering range: R1000-R1024
 
 ##### Class descriptions
 + [[Attribute Read Access]]
-+ [[Attribute Write Access]]
-+ [[Attribute Value Tuple]]
-+ [[Attribute Update Tuple]]
 + [[Attribute Read Tuple]]
++ [[Attribute Update Tuple]]
++ [[Attribute Value Tuple]]
++ [[Attribute Write Access]]
 + [[Read Action]]
 + [[Update Action]]
-+ [[Update Flow]]
-
 
 ##### Relationship descriptions
 + [[R1000]]
