@@ -7,8 +7,11 @@ Relationship numbering range: R1000-R1024
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/attribute-access-subsystem/attribute-access-cd.pdf)
 
 ##### Class descriptions
-+ [[Attribute Access]]
++ [[Attribute Read Access]]
++ [[Attribute Write Access]]
 + [[Attribute Value Tuple]]
++ [[Attribute Update Tuple]]
++ [[Attribute Read Tuple]]
 + [[Read Action]]
 + [[Update Action]]
 + [[Update Flow]]
