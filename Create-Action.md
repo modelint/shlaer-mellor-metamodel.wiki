@@ -3,3 +3,10 @@ The Create Action implements all variations of the Shlaer-Mellor create accessor
 We can visualize it as a data flow process as shown:
 
 [[images/create-delete-subsystem/create-action-10.png]]
+
+### Identifiers
+1. Action + Activity + Domain
+
+### Attributes
+
+No non-referential attributes
