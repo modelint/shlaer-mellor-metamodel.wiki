@@ -19,4 +19,13 @@ Relationship numbering range: R975-R999
 + [[Reference Initialization]]
 
 ##### Relationship descriptions
++ [[R975]]
++ [[R976]]
++ [[R977]]
++ [[R978]]
++ [[R979]]
++ [[R980]]
++ [[R981]]
++ [[R982]]
++ [[R983]]
 
