@@ -7,7 +7,16 @@ Relationship numbering range: R975-R999
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/create-delete-subsystem/create-delete-cd.pdf)
 
 ##### Class descriptions
-
++ [[Attribute Initialization]]
++ [[Create Action]]
++ [[Create In State]]
++ [[Default Initialization]]
++ [[Delegated Create]]
++ [[Delete Action]]
++ [[Explicit Initialization]]
++ [[Local Create]]
++ [[New Instance Flow]]
++ [[Reference Initialization]]
 
 ##### Relationship descriptions
 
