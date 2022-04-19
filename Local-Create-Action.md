@@ -4,6 +4,8 @@ The synchronous or non-self create action defined in [\[OOA96\]](https://github.
 
 This type of action must specify an initial state if the target class has a Lifecycle.
 
+A Single Instance Flow yields a reference to the newly created instance. This is possible since we know that the creation completes in the duration of the create action.
+
 ### Identifiers
 1. Action + Activity + Domain
 
