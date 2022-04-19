@@ -1,0 +1,1 @@
+When an instance is created, each referential attribute, just like any other attribute, requires an initial value. Since this value can, and should, be determined systematically, the modeler does not supply it explicitly. Instead, the modeler provides the name of the relationship and a reference to the target instances.
