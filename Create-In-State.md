@@ -1,0 +1,1 @@
+For a Class that defines a [[Lifecycle]], a Local Create (synchronous create) must specify the initial state of the newly create instance.
