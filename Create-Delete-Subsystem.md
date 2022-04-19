@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.9 / Leon Starr / 2022-4-19 / Version 1.2.x descriptions in progress_
+_mint.sm-meta.action.td.9 / Leon Starr / 2022-4-19 / Version 1.2.x with descriptions in progress_
 
 Here we model the primitive create and delete actions.
 
