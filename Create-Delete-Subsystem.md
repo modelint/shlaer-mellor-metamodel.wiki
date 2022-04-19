@@ -11,10 +11,10 @@ Relationship numbering range: R975-R999
 + [[Create Action]]
 + [[Create In State]]
 + [[Default Initialization]]
-+ [[Delegated Create]]
++ [[Delegated Create Action]]
 + [[Delete Action]]
 + [[Explicit Initialization]]
-+ [[Local Create]]
++ [[Local Create Action]]
 + [[New Instance Flow]]
 + [[Reference Initialization]]
 
