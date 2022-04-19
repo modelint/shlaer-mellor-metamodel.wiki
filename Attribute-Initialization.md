@@ -1,4 +1,7 @@
-The process of obtaining a value for an Attribute of a newly created instances is an _attribute initialization_.
+To create an instance of a Class, an initial value is required for each Attribute of that Class.
+
+The process of obtaining such a value is an _attribute initialization_.
+
 
 ### Identifiers
 1. Create action + Activity + Attribute + Class + Domain
