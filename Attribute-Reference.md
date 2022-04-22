@@ -7,7 +7,8 @@ An Attribute Reference is nothing more than a relational constraint restricting 
 Essentially what we are saying by creating an Attribute Reference is: _This Attribute X fully or partially formalizes some Relationship Rn by holding a value found in Identifier Attribute Y. Attributes X and Y may or may not be in the same Class depending on Relationship Rn_.
 
 ### Identifiers
-1. From attribute + From class + To identifier + To attribute + To class + Domain
+1. From attribute + From class + To identifier + To attribute + To class + Rnum + Domain
+2. From attribute + from class + Ref + Rnum
 
 ### Attributes
 (no non-referential attributes)
