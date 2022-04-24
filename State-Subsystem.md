@@ -8,7 +8,6 @@ Subsystem range: 500-549
 
 ##### Class descriptions
 + [[Assigner]]
-+ [[Creation Event]]
 + [[Deletion State]]
 + [[Event Response]]
 + [[Initial Pseudo State]]
