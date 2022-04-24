@@ -16,8 +16,7 @@ Relationship numbering range: R975-R999
 + [[Explicit Initialization]]
 + [[Local Create Action]]
 + [[New Instance Flow]]
-+ [[Reference Initialization]]
-+ [[Reference Value]]
++ [[Single Referenced Instance Flow]]
 
 ##### Relationship descriptions
 + [[R975]]
@@ -27,8 +26,9 @@ Relationship numbering range: R975-R999
 + [[R979]]
 + [[R980]]
 + [[R981]]
-+ [[R982]]
 + [[R983]]
 + [[R984]]
++ [[R985]]
++ [[R986]]
 
 
