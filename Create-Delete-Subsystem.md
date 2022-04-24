@@ -14,9 +14,10 @@ Relationship numbering range: R975-R999
 + [[Delegated Create Action]]
 + [[Delete Action]]
 + [[Explicit Initialization]]
++ [[Initializing Attribute Reference]]
++ [[Initializing Instance Reference]]
 + [[Local Create Action]]
 + [[New Instance Flow]]
-+ [[Single Referenced Instance Flow]]
 + [[Reference Initialization]]
 
 ##### Relationship descriptions
