@@ -7,4 +7,10 @@ In other words, we can think of a State as representing some period of time or a
 
 ### Attributes
 
-No non-referential attributes
+#### Name
+
+A name that describes the context represented by the State.
+
+The name of an Initial Pseudo State is always `Initial`.
+
+**Type:** State Name, based on Name
