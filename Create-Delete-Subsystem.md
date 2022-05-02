@@ -8,7 +8,6 @@ Relationship numbering range: R975-R999
 
 ##### Class descriptions
 + [[Attribute Initialization]]
-+ [[Class Initialization]]
 + [[Create Action]]
 + [[Create In State]]
 + [[Default Initialization]]
@@ -19,6 +18,7 @@ Relationship numbering range: R975-R999
 + [[Facet Instantiation Reference]]
 + [[Initializing Attribute Reference]]
 + [[Initializing Instance Reference]]
++ [[Instance Initialization]]
 + [[Local Create Action]]
 + [[Multiple Create Action]]
 + [[Multiple Delegated Create Action]]
