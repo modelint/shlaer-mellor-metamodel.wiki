@@ -8,6 +8,8 @@ Here are some links to documents that inform the metamodel development effort.
 
 ##### [SM1] Object-Oriented Systems Analysis, Modeling the World in Data, Sally Shlaer, Stephen J. Mellor, Yourdon Press, 1988
 
+##### [SM2] Object Lifecycles, Modeling the World in States, Sally Shlaer, Stephen J. Mellor, Yourdon Press, 1992
+
 ##### [MTC] [Models to Code, Leon Starr, Andrew Mangogna, Stephen Mellor](https://modelstocode.com)
 
 ##### [TTM] [Databases, Types, and The Relational Model: The Third Manifesto, C.J. Date, Hugh Darwen](https://www.dcs.warwick.ac.uk/~hugh/TTM/DTATRM.pdf)  <- _Links to the actual book as a downloadable PDF_
