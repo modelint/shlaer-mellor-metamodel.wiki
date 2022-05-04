@@ -4,7 +4,7 @@ The creation of a single Class in the specified Lineage is a _facet instantiatio
 
 ### Identifiers
 
-1. Rnum + Class + Creation action + Activity + Domain
+1. Rnum + Class + Create action + Activity + Domain
 
 ### Attributes
 
