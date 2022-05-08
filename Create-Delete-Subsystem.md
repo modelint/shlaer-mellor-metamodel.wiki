@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.9 / Leon Starr / 2022-5-6 / Version 1.9.0_
+_mint.sm-meta.action.td.9 / Leon Starr / 2022-5-8 / Version 2.0.x in progress_
 
 Here we model the primitive create and delete actions.
 
@@ -12,14 +12,17 @@ Relationship numbering range: R975-R999
 + [[Create In State]]
 + [[Default Initialization]]
 + [[Delegated Create Action]]
++ [[Delegated Facet Instantiation]]
 + [[Delete Action]]
 + [[Explicit Initialization]]
++ [[Facet Create In State]]
 + [[Facet Instantiation]]
 + [[Facet Instantiation Reference]]
 + [[Initializing Attribute Reference]]
 + [[Initializing Instance Reference]]
 + [[Instance Initialization]]
 + [[Local Create Action]]
++ [[Local Facet Instantiation]]
 + [[Multiple Create Action]]
 + [[Multiple Delegated Create Action]]
 + [[Multiple Local Create Action]]
