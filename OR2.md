@@ -1,8 +1,10 @@
 ## OR2 / Ordinal
 
-Number is greater or less than another Number within the same Domain
+[[Domain Partition]] _is ordered by_ Number 
 
 ---
+
+The numeric ordering of Domain Partitions makes it possible to defined non-overlapping numeric ranges.
 
 ### Formalization
 
