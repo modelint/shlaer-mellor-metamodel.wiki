@@ -5,11 +5,11 @@ Subsystem Ranges may not overlap. So if, for example, you have a Subsystem with 
 In practice, it is much more common to refer to Rnums than Cnums. That is probably because Class names, having only one part, are easier to use than Association verb phrases. Some modelers ignore Cnums entirely.
 
 ### Identifiers
-1. Floor + Subsystem + Domain
+1. Floor + Domain
 
 Ranges may not overlap within a Domain.
 
-2. Ceiling + Subsystem + Domain
+2. Ceiling + Domain
 
 Same as above.
 
