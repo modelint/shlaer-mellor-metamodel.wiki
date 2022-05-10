@@ -9,6 +9,7 @@ Subsystem range: 1-19
 ##### Class descriptions
 + [[Bridge]]
 + [[Domain]]
++ [[Domain Partition]]
 + [[Element]]
 + [[Modeled Domain]]
 + [[Realized Domain]]
@@ -20,6 +21,7 @@ Subsystem range: 1-19
 
 ##### Relationship descriptions
 + [[R1]]
++ [[OR2]]
 + [[R3]]
 + [[R7]]
 + [[R14]]
