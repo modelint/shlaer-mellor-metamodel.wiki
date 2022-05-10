@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.2 / Leon Starr / Version 2.4.0 in progress_
+_mint.sm-meta.action.td.2 / Leon Starr / Version 2.4.0_
 
 This subsystem is lumped in with the class metamodel though its scope is wider and describes how all model elements within a domain are managed. We may split it out later, but keeping it here for now.
 
