@@ -10,7 +10,7 @@ In Scrall, we could write the action like this:
 
     a1 >> C(x, y) // migrate the instance in variable a1 initializing attributes x and y
 
-Any newly created Facet requires the appropriate attribute initializations. Here the attributes X and Y are initialized
+Any newly created Facet requires the appropriate attribute initializations. Here the attributes X and Y are initialized with supplied values x and y.
 
 In fact, multiple instances can be migrated as well, so let's say we would like to migrate all instances of `B` to `C`. We could do this:
 
