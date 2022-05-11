@@ -8,14 +8,16 @@ Here is a simple example where an instance of `B` migrates to the `C` Subclass i
 
 In Scrall, we could write the action like this:
 
-    a1 >> C // migrate the instance in variable a1
+    a1 >> C(x, y) // migrate the instance in variable a1 initializing attributes x and y
+
+Any newly created Facet requires the appropriate attribute initializations. Here the attributes X and Y are initialized
 
 In fact, multiple instances can be migrated as well, so let's say we would like to migrate all instances of `B` to `C`. We could do this:
 
-    A(*) >> C // migrate all instances of A
+    A(*) >> C(x, y) // migrate all instances of A using the same values for x and y
 
 Now consider multiple adjacent Generalizations. In the example below we add in Generalizations `R2` and `R3`.
 
 Both the `G` and `B` Facets must be deleted with both the `C` and `E` Facets created.
 
-From the modeler's perspective
+The modeler must specify any 
