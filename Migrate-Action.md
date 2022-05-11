@@ -4,13 +4,13 @@ This is referred to as a reclassify operation in [\[MB\]](https://github.com/mod
 
 We choose to use the term 'migrate' synonymous with 'reclassify' as we think it stands up better when considering multiple adjacent Generalizations.
 
-Here is a simple example where an instance of B migrates to the C Subclass in `R1`. The Migrate Action must delete the C Facet and create a C Facet retaining the reference to the A Superclass instances in the process.
+Here is a simple example where an instance of B migrates to the C Subclass in `R1`. The Migrate Action must delete the `B` Facet and create a `C` Facet retaining the reference to the A Superclass instances in the process.
 
 In Scrall, we could write the action like this:
 
     a1 >> C
 
-In fact, multiple instances can be migrated as well, so let's say we would like to migrate all instances of B to C. We could do this:
+In fact, multiple instances can be migrated as well, so let's say we would like to migrate all instances of `B` to `C`. We could do this:
 
     A(*) >> C
 
