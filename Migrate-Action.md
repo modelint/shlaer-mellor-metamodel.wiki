@@ -20,4 +20,4 @@ Now consider multiple adjacent Generalizations. In the example below we add in G
 
 Both the `G` and `B` Facets must be deleted with both the `C` and `E` Facets created.
 
-The modeler must specify any 
+    a1 >> { C(x, y), E( z ) &R4 q1 }
