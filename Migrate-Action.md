@@ -18,6 +18,8 @@ In fact, multiple instances can be migrated as well, so let's say we would like 
 
 Now consider multiple adjacent Generalizations. In the example below we add in Generalizations `R2` and `R3`.
 
+[[images/create-delete-subsystem/migrate-action-10.png]]
+
 Both the `G` and `B` Facets must be deleted with both the `C` and `E` Facets created.
 
     a1 >> { C(x, y), E( z ) &R4 q1 }
