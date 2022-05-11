@@ -8,11 +8,11 @@ Here is a simple example where an instance of `B` migrates to the `C` Subclass i
 
 In Scrall, we could write the action like this:
 
-    a1 >> C
+    a1 >> C // migrate the instance in variable a1
 
 In fact, multiple instances can be migrated as well, so let's say we would like to migrate all instances of `B` to `C`. We could do this:
 
-    A(*) >> C
+    A(*) >> C // migrate all instances of A
 
 Now consider multiple adjacent Generalizations. In the example below we add in Generalizations `R2` and `R3`.
 
