@@ -2,7 +2,7 @@ In the simplest terms, an instance of a Subclass can be migrated so that it beco
 
 This is referred to as a reclassify operation in [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002).
 
-We choose to use the term 'migrate' synonymous with 'reclassify'.
+We choose to use the term 'migrate' synonymous with 'reclassify' as we think it stands up better when considering multiple adjacent Generalizations.
 
 Here is a simple example where an instance of B migrates to the C Subclass in `R1`. The Migrate Action must delete the C Facet and create a C Facet retaining the reference to the A Superclass instances in the process.
 
