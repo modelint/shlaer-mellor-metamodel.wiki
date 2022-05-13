@@ -7,12 +7,17 @@ Relationship numbering range: R1050-1099
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/conditional-logic-subsystem/conditional-logic-cd.pdf)
 
 ##### Class descriptions
-+ [[Action Block]]
-+ [[Conditional Output]]
++ [[Case]]
++ [[Condition Dependency]]
++ [[Condition Flow]]
 + [[Decision Action]]
 + [[Decision Input]]
-+ [[Decision Predicate]]
-
++ [[False Result]]
++ [[Scalar Switch Action]]
++ [[Sequence Dependency]]
++ [[Subclass Switch Action]]
++ [[Switch Action]]
++ [[True Result]]
 
 ##### Relationship descriptions
 + [[Rxxx]]
