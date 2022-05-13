@@ -20,6 +20,16 @@ Relationship numbering range: R1050-1099
 + [[True Result]]
 
 ##### Relationship descriptions
-+ [[Rxxx]]
++ [[R1050]]
++ [[R1051]]
++ [[R1052]]
++ [[R1053]]
++ [[R1054]]
++ [[R1055]]
++ [[R1056]]
++ [[R1057]]
++ [[R1058]]
++ [[R1059]]
++ [[R1060]]
 
 
