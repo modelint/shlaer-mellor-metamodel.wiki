@@ -21,3 +21,9 @@ Here's an example with Scrall notation:
             }
     }
 
+### Identifiers
+1. Action + Activity + Domain
+
+### Attributes
+
+No non-referential attributes
