@@ -5,8 +5,8 @@ Action language will provide this flow either as a temporary variable or an outp
 Here is an example in Scrall:
 
     valve position? {
-	.open : close -> my valve
-	.closed : open -> my valve
+        .open : close -> my valve
+        .closed : open -> my valve
     }
 
 The above example takes its input from the `valve position` temporary variable and applies one case for each possible enumerated value.
