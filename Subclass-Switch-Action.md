@@ -4,5 +4,20 @@ With that capability, the modeler can then simply specify an instance of a Super
 
 Here's an example with Scrall notation:
 
-
+    R38? {
+        .Top Bank Level:
+            // If this is a top level and down is requested, clear the down request
+            // set/unset are type specific operators defined on the Boolean type
+            (in.dir == .down) /R38/Top Bank Level.Calling down.unset
+        .Bottom Bank Level:
+            // If this is a bottom level and up is requested, clear the up request
+            (in.dir == .up) /R38/Bottom Bank Level.Calling up.unset
+        .Middle Bank Level:
+            in.dir? {
+                // If this is a middle level and up is requested, clear up
+                // If this is a middle level and down is requested, clear up
+                .up: /R38/Middle Bank Level.Calling up.unset
+                .down: /R38/Middle Bank Level.Calling down.unset
+            }
+    }
 
