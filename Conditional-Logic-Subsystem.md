@@ -15,6 +15,7 @@ Relationship numbering range: R1050-1099
 + [[False Result]]
 + [[Scalar Switch Action]]
 + [[Sequence Dependency]]
++ [[Sequence Flow]]
 + [[Subclass Switch Action]]
 + [[Switch Action]]
 + [[True Result]]
@@ -31,5 +32,6 @@ Relationship numbering range: R1050-1099
 + [[R1058]]
 + [[R1059]]
 + [[R1060]]
++ [[R1061]]
 
 
