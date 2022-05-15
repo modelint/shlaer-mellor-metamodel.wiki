@@ -2,7 +2,7 @@ If an Action requires the evaluation of some condition to be true in order to ex
 
 ### Identifiers
 
-1.Condition flow + Action + Activity + Domain
+1. Condition flow + Action + Activity + Domain
 
 ### Attributes
 
