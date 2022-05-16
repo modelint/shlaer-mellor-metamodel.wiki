@@ -9,7 +9,6 @@ Relationship numbering range: R1050-1099
 ##### Class descriptions
 + [[Case]]
 + [[Control Dependency]]
-+ [[Condition Flow]]
 + [[Decision Action]]
 + [[Decision Input]]
 + [[Result]]
