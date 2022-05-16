@@ -1,7 +1,8 @@
 A specific enumerated value in a Scalar Flow can enable a set of Actions as a _case_.
 
 ### Identifiers
-1. Switch action + Activity + Domain
+1. Flow + Activity + Domain
+2. Value + Switch action + Activity + Domain
 
 ### Attributes
 
