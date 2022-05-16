@@ -21,6 +21,9 @@ The second action is prepended with this same sequence flow, so we know that it 
 
 On a data flow diagram it can be seen as a dashed arrow output from an upstream Action leading to one or more downstream Actions.
 
+If a given Action has more than one Sequence Flow input, it must wait until all of the source Actions have completed.
+
+
 ### Identifiers
 1. Flow + Activity + Domain
 2. Name + Source action + Activity + Domain
