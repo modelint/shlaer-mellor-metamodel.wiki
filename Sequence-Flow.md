@@ -3,7 +3,8 @@ An explicit sequence from one Action to one or more other Actions in the same Ac
 On a data flow diagram it can be seen as a dashed arrow output from an upstream Action leading to one or more downstream Actions.
 
 ### Identifiers
-1. Name + Action + Activity + Domain
+1. Flow + Activity + Domain
+2. Name + Source action + Activity + Domain
 
 ### Attributes
 
