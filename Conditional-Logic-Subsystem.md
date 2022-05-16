@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.10 / Leon Starr / 2022-5-15 / Version 0.6.0 in progress_
+_mint.sm-meta.action.td.10 / Leon Starr / 2022-5-15 / Version 0.6.2_
 
 Here we model decisions, case branching and other conditional logic.
 
