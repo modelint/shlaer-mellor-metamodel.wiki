@@ -2,7 +2,7 @@ If an Action requires a condition to be true in order to execute it has a _contr
 
 ### Identifiers
 
-1. Condition flow + Action + Activity + Domain
+1. Control flow + Action + Activity + Domain
 
 ### Attributes
 
