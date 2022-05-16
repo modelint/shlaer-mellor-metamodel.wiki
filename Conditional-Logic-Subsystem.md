@@ -12,13 +12,12 @@ Relationship numbering range: R1050-1099
 + [[Condition Flow]]
 + [[Decision Action]]
 + [[Decision Input]]
-+ [[False Result]]
++ [[Result]]
 + [[Scalar Switch Action]]
 + [[Sequence Dependency]]
 + [[Sequence Flow]]
 + [[Subclass Switch Action]]
 + [[Switch Action]]
-+ [[True Result]]
 
 ##### Relationship descriptions
 + [[R1050]]
