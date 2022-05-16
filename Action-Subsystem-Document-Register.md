@@ -46,7 +46,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | 7   | Migrate Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2021-11-25 | 0.1.0 | Flatland | 950-974 |
 | 8   | Attribute Access Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2022-4-16 | 0.3.5 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/attribute-access-subsystem) | 1000-1024 |
 | 9   | Create Delete Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2022-5-11 | 2.1.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/create-delete-subsystem) | 975-999 |
-| 10   | Conditional Logic Subsystem <br /> Class Model | Leon Starr | 2022-5-12 | 2022-5-12 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/conditional-logic-subsystem) | 1050-1099 |
+| 10   | Conditional Logic Subsystem <br /> Class Model | Leon Starr | 2022-5-12 | 2022-5-15 | 0.6.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/conditional-logic-subsystem) | 1050-1099 |
 
 
 
