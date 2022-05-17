@@ -1,4 +1,4 @@
-_mint.sm-meta.class.td.6 / Leon Starr / Version 2.6.3 / 2022-3-12_
+_mint.sm-meta.class.td.6 / Leon Starr / Version 2.7.0 / 2022-5-17 in progress_
 
 Here we model the various kinds of References used to formalize Generalization and Association Relationships.
 
@@ -9,11 +9,15 @@ Subsystem range: 150-199
 ##### Class descriptions
 + [[Association Class Reference]]
 + [[Association Reference]]
++ [[Classifier Attribute Reference]]
 + [[Formalizing Class Role]]
 + [[Generalization Reference]]
++ [[Globally Distinct Generalization Reference]]
++ [[Locally Distinct Generalization Reference]]
 + [[Reference]]
 + [[Referring Class]]
 + [[Simple Association Reference]]
++ [[Subclass Classification Value]]
 + [[P Reference]]
 + [[T Reference]]
 
@@ -28,5 +32,8 @@ Subsystem range: 150-199
 + [[R157]]
 + [[R158]]
 + [[R159]]
++ [[R160]]
++ [[R161]]
++ [[R162]]
 + [[R170]]
 + [[R176]]
