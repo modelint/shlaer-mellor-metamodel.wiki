@@ -1,4 +1,4 @@
-_mint.sm-meta.class.td.1 / Leon Starr / Version 4.3.2_
+_mint.sm-meta.class.td.1 / Leon Starr / Version 4.7.0 in progress_
 
 This subsystem is a good starting point for understanding the class metamodel. Here the focus is on classes, attributes, identifiers, referential and derived attributes.
 
@@ -9,6 +9,7 @@ Subsystem range: 20-49
 + [[Alias]]
 + [[Attribute]]
 + [[Attribute In Derivation]]
++ [[Classifier Attribute]]
 + [[Derived Attribute]]
 + [[Attribute Reference]]
 + [[Class]]
@@ -30,4 +31,5 @@ Subsystem range: 20-49
 + [[R29]]
 + [[R30]]
 + [[R31]]
++ [[R32]]
 ---
