@@ -14,7 +14,6 @@ Subsystem range: 150-199
 + [[Reference]]
 + [[Referring Class]]
 + [[Simple Association Reference]]
-+ [[Subclass Classification Value]]
 + [[P Reference]]
 + [[T Reference]]
 
@@ -29,8 +28,5 @@ Subsystem range: 150-199
 + [[R157]]
 + [[R158]]
 + [[R159]]
-+ [[R160]]
-+ [[R161]]
-+ [[R162]]
 + [[R170]]
 + [[R176]]
