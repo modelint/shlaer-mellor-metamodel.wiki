@@ -17,6 +17,7 @@ Subsystem range: 20-49
 + [[Identifier Attribute]]
 + [[Irreducible Identifier]]
 + [[Non Derived Attribute]]
++ [[Subclass Classification Value]]
 + [[Super Identifier]]
 ##### Relationship descriptions
 + [[R20]]
@@ -32,4 +33,5 @@ Subsystem range: 20-49
 + [[R30]]
 + [[R31]]
 + [[R32]]
++ [[R33]]
 ---
