@@ -12,5 +12,7 @@ A Value used to name a Subclass in the classified Generalization. It can be the 
 
 In the example shown in the [[Classifier Attribute]] description, the values are `F` for `Forward Lane` and `R` for `Reverse Lane`.
 
+The Values along with the Classifier Attribute.Type are used to generate an enuperated type in the type system (external to the metamodel domain).
 
-**Type:**
+
+**Type:** Enumeration Value, based on String
