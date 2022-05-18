@@ -4,6 +4,8 @@ The modeler supplies one or more values corresponding to each Subclass in the cl
 ### Identifier
 1. Value + Subclass + Generalization + Domain
 
+The Value attribute ensures associative multiplicity of [[R33]]
+
 ### Attributes
 
 #### Value
