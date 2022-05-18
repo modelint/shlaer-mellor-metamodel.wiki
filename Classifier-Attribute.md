@@ -8,3 +8,11 @@ But when instances are identified in such a way that they are unique by subclass
 
 [[images/class-attribute-subsystem/classifier-attribute-20.png]]
 
+### Identifiers
+1. Superclass + Generalization + Domain
+2. Superclass + Identifier + Attribute + Domain
+
+### Attributes
+
+No non-referential attributes
+
