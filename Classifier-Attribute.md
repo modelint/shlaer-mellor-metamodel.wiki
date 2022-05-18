@@ -14,5 +14,8 @@ But when instances are identified in such a way that they are unique by subclass
 
 ### Attributes
 
-No non-referential attributes
+#### Type
 
+The modeler supplied name for this Classifier Attribute
+
+**Type:** Type Name, based on String
