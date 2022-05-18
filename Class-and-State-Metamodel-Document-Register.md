@@ -21,4 +21,4 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [Asynchronous and Synchronous Creation States]() | Leon Starr | 2022-3-25 | 2022-3-25 | 0.1.0 ip | Wiki |  
+| 1   | [Asynchronous and Synchronous Creation States]() | Leon Starr | 2022-3-25 | 2022-3-25 | 0.4.0 | Wiki |  
