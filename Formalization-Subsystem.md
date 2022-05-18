@@ -1,4 +1,4 @@
-_mint.sm-meta.class.td.6 / Leon Starr / Version 2.7.0 / 2022-5-17 in progress_
+_mint.sm-meta.class.td.6 / Leon Starr / Version 2.6.4 / 2022-3-14_
 
 Here we model the various kinds of References used to formalize Generalization and Association Relationships.
 
