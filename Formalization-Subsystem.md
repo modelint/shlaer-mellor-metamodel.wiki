@@ -9,11 +9,8 @@ Subsystem range: 150-199
 ##### Class descriptions
 + [[Association Class Reference]]
 + [[Association Reference]]
-+ [[Classifier Attribute Reference]]
 + [[Formalizing Class Role]]
 + [[Generalization Reference]]
-+ [[Globally Distinct Generalization Reference]]
-+ [[Locally Distinct Generalization Reference]]
 + [[Reference]]
 + [[Referring Class]]
 + [[Simple Association Reference]]
