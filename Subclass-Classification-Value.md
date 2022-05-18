@@ -1,6 +1,5 @@
 The modeler supplies one or more values corresponding to each Subclass in the classified Generalization.
 
-In the example shown in the [[Classifier Attribute]] description, the values are `F` for `Forward Lane` and `R` for `Reverse Lane`.
 
 ### Identifier
 1. Value + Subclass + Generalization + Domain
@@ -8,5 +7,10 @@ In the example shown in the [[Classifier Attribute]] description, the values are
 ### Attributes
 
 #### Value
+
+A Value used to name a Subclass in the classified Generalization. It can be the exact name of the Subclass, but is often shorter to yield a convenient identifier format.
+
+In the example shown in the [[Classifier Attribute]] description, the values are `F` for `Forward Lane` and `R` for `Reverse Lane`.
+
 
 **Type:**
