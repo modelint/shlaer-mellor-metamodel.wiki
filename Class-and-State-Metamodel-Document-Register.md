@@ -13,7 +13,7 @@ Here are all the Class and State and Domain subsystems:
 | 3   | [Relationship Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Subsystem) | Leon Starr | 2006-8-20 | 2022-5-10 | 4.7.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/relationship-subsystem) | 100-149
 | 4   | [State Model Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/State-Subsystem) | Leon Starr | 2006-8-20 | 2022-4-24 | 3.4.3 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/state-metamodel/state-subsystem) | 500-524
 | 5   | [Event Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/state-metamodel/event-subsystem) | Leon Starr | 2006-8-20 | 2022-3-23 | 3.8.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/event-specification-conversion/state-metamodel/event-subsystem) | 550-599
-| 6   | [Formalization Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Formalization-Subsystem) | Leon Starr | 2010-9-9 | 2022-3-13 | 2.6.4 | [Flatland]() | 150-199
+| 6   | [Formalization Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Formalization-Subsystem) | Leon Starr | 2010-9-9 | 2022-3-13 | 2.6.4 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/formalization-subsystem) | 150-199
 
 ## Technical Notes
 
