@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.2 / Leon Starr / Version 2.4.1_
+_mint.sm-meta.action.td.2 / Leon Starr / Version 2.6.0 / 22-5-19 in progress_
 
 This subsystem is lumped in with the class metamodel though its scope is wider and describes how all model elements within a domain are managed. We may split it out later, but keeping it here for now.
 
@@ -21,9 +21,13 @@ Subsystem range: 1-19
 
 ##### Relationship descriptions
 + [[R1]]
-+ [[OR2]]
 + [[R3]]
-+ [[R7]]
++ [[R4]]
++ [[R5]]
++ [[R8]]
++ [[R9]]
++ [[R10]]
++ [[R13]]
 + [[R14]]
 + [[R15]]
 + [[R16]]
