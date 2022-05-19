@@ -11,6 +11,7 @@ Subsystem range: 1-19
 + [[Domain]]
 + [[Domain Partition]]
 + [[Element]]
++ [[External Entity]]
 + [[Modeled Domain]]
 + [[Realized Domain]]
 + [[Spanning Element]]
