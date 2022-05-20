@@ -38,7 +38,7 @@ For class models, the **Other** column shows the relationship numbering range.
 
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
-| 1   | Signal Action Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2021-11-7 | 0.3.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/signal-action-subsystem) | 850-874
+| 1   | Signal Action Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2022-5-1 | 0.6.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/signal-action-subsystem) | 850-874
 | 2   | Flow Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2021-11-23 | 0.5.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/flow-subsystem) | 800-824
 | 3   | Select Action Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2021-11-12 | 0.7.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/select-action-subsystem) | 875-899 |
 | 5   | Action Subsystem <br /> Class Model | Leon Starr | 2021-11-87 | 2021-11-7 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/action-subsystem) | 900-924 |
