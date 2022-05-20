@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.11 / Leon Starr / 2022-5-20 / Version 0.1.0_
+_mint.sm-meta.action.td.11 / Leon Starr / 2022-5-20 / Version 0.1.0 in progress on add-iteration-action branch_
 
 In rare cases we may need to iterate a set of Actions. Here we model the iteration action.
 
