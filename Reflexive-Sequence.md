@@ -12,7 +12,13 @@ For example, let's say we find this broken sequence among the following set of i
 
 (where ... indicates a gap in the sequence)
 
-During iteration we know that we will iterate on instance `a` before `b` and `b` before `c`. But we do not know if `r` and then `s` will be processed before `a`. Or maybe `g`, `h`, and `i` will go first, then `f`, then `a`, `b`, `c` and then `r` and `s`.
+Possible sequences are:
+
+    r-s-a-b-c-g-h-i-f
+    a-b-c-g-h-i-f-r-s
+    f-g-h-i-a-b-c-r-s
+
+and so on.
 
 ### Identifiers
 1. Iteration action + Activity + Domain
