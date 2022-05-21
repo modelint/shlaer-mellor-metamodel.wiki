@@ -8,6 +8,12 @@ We can order a set of Aircraft instances as follows:
 
 All instances of Aircraft in the Iteration Instance Input flow are ordered by ascending Altitude and descending Airspeed.
 
+If two or more Aircraft share the same values for the ordering attributes, the order of iteration on those instances will be indeterminate.
+
+In the example above, let's say that two of the Aircraft instances in the input are at `Altitude:10000` and `Airspeed:376`. Those two instances may be processed in either order.
+
+If ordering is essential, them modeler may need to apply some computation yielding a table flow with an added ordering attribute.
+
 ### Identifiers
 1. Iteration action + Activity + Domain
 
