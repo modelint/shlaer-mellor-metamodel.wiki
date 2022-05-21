@@ -13,4 +13,8 @@ Iteration starts with the first instance and proceeds in the `next` direction on
 
 ### Attributes
 
-No non-referential attributes
+#### Ascending
+
+An Ordinal Relationship has an ascending and descending perspective each with its own phrase name. Either the ascending or descending perspective.
+
+**Type:** Boolean
