@@ -6,6 +6,7 @@ We can order a set of Aircraft instances as follows:
         LOG.LogData( Item1: Altitude, Item2: Airspeed )
     }
 
+All instances of Aircraft in the Iteration Instance Input flow are ordered by ascending Altitude and descending Airspeed.
 
 ### Identifiers
 1. Iteration action + Activity + Domain
