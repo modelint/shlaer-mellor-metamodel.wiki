@@ -2,6 +2,10 @@ A _selection sequence_ may be defined by specifying ascending or descending orde
 
 We can order a set of Aircraft instances as follows:
 
+    << Aircraft( +^Altitude, -^Airspeed ) >> {
+        LOG.LogData( Item1: Altitude, Item2: Airspeed )
+    }
+
 
 ### Identifiers
 1. Iteration action + Activity + Domain
