@@ -4,7 +4,15 @@ But sometimes it may be necessary to operate on the input elements in a specific
 
 To accomplish this, a combination of an input flow and a sequence specification is used to trigger a set of Actions, once per input element, in the specified order.
 
-Here is an example:
+Here is an example in Scrall:
+
+    << Point(*), /OR1/next >> {
+        DRIVER.Write( PointID : ID, Value )
+    }
+
+The top part specifies both the Iteration Input flow and the Sequence. All instances of Point have been selected and they flow into the Iteration Action. The `OR1` Ordinal Relationship, defined on the Point class, is traversed in the `next` direction. That gives us the Sequence.
+
+Inside the brackets we see a single External Entity Egress Action which accesses the ID and Value attributes of an instance of Point on each iteration.
 
 
 ### Identifiers
