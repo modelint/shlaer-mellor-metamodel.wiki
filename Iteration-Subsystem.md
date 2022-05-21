@@ -7,12 +7,12 @@ Relationship numbering range: R1025-1049
 #### [Class Diagram]()
 
 ##### Class descriptions
-+ [[Instance Order]]
 + [[Iterated Action]]
 + [[Iteration Action]]
 + [[Iteration Instance Input]]
 + [[Ordering Relationship]]
 + [[Ordering Selection]]
++ [[Sequence]]
 
 ##### Relationship descriptions
 + [[R1025]]
