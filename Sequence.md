@@ -1,4 +1,4 @@
-The sequence in which instances are processed is defined by an _instance order_.
+The order in which instances are processed is defined by a _sequence_.
 
 ### Identifiers
 1. Iteration action + Activity + Domain
