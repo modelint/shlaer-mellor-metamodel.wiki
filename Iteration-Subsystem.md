@@ -12,6 +12,7 @@ Relationship numbering range: R1025-1049
 + [[Iteration Input]]
 + [[Reflexive Sequence]]
 + [[Ordinal Sequence]]
++ [[Ordering Attribute]]
 + [[Selection Sequence]]
 + [[Sequence]]
 
