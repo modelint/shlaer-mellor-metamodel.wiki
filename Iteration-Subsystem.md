@@ -9,7 +9,7 @@ Relationship numbering range: R1025-1049
 ##### Class descriptions
 + [[Iterated Action]]
 + [[Iteration Action]]
-+ [[Iteration Instance Input]]
++ [[Iteration Input]]
 + [[Reflexive Sequence]]
 + [[Ordinal Sequence]]
 + [[Selection Sequence]]
