@@ -8,3 +8,9 @@ Here's an example where a Multiple Instance Flow provides references to a `Point
 
 Iteration starts with the first instance and proceeds in the `next` direction on that relationship.
 
+### Identifiers
+1. Iteration action + Activity + Domain
+
+### Attributes
+
+No non-referential attributes
