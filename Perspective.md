@@ -2,6 +2,7 @@ A Perspective is a point of view from one Class of an Association looking toward
 
 ### Identifiers
 1. Rnum + Side + Domain
+2. Phrase + Rnum + Domain
 
 ### Attributes
 
