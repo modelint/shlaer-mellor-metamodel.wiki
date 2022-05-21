@@ -4,6 +4,8 @@ A Perspective is a point of view from one Class of an Association looking toward
 1. Rnum + Side + Domain
 2. Phrase + Rnum + Domain
 
+You cannot use the same phrase name twice on any Association.
+
 ### Attributes
 
 #### Side
