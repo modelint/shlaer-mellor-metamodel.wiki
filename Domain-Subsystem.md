@@ -1,6 +1,6 @@
 _mint.sm-meta.action.td.2 / Leon Starr / Version 2.6.0 / 22-5-19 in progress on branch add-ee_
 
-Currently integrating external entities.  See add-ee branch for latest.
+Currently integrating external entities.
 
 This subsystem is lumped in with the class metamodel though its scope is wider and describes how all model elements within a domain are managed. We may split it out later, but keeping it here for now.
 
