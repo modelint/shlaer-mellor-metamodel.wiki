@@ -10,17 +10,18 @@ If the association is conditional on one or both sides and there are gaps in the
 
 For example, let's say we find this broken sequence among the following set of input instances:
 
-    a, b, c ... r, s ... f ... g, h, i
+    a-b-c, r-s, f, g-h-i
 
-(where ... indicates a gap in the sequence)
+(where a comma indicates a gap in the sequence)
 
 We then have a partial ordering and a number of permutations are possible:
 
-    r-s-a-b-c-g-h-i-f
-    a-b-c-g-h-i-f-r-s
-    f-g-h-i-a-b-c-r-s
+    r-s, a-b-c, g-h-i, f
+    a-b-c, g-h-i, f, r-s
+    f, g-h-i, a-b-c, r-s
+    ...
 
-and so on. (Our example above features four instance sequences yielding 4! = 24 permutations).
+(Our example above features four instance sequences yielding 4! = 24 permutations).
 
 ### Identifiers
 1. Iteration action + Activity + Domain
