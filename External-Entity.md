@@ -2,7 +2,7 @@ An External Entity (EE) represents an interface to an external Domain.
 
 There are various approaches to defining External Entities. One possibility is to define an interface as a proxy for another Domain or portion of a Domain.
 
-Another approach for External Entities defined within a Modeled Domain, is to define each External Entity as a proxy for a class within the defining Modeled Domain. This approach is described in detail in \[[EE]\](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
+Another approach for External Entities defined within a Modeled Domain, is to define each External Entity as a proxy for a class within the defining Modeled Domain. This approach is described in detail in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
 
 ### Identifiers
 1. Name + Domain
