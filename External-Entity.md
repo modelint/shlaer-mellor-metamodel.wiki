@@ -15,6 +15,8 @@ An approach that has promising support for implicit bridging as described in [\[
 A descriptive name. In some cases this name matches the name of the Domain where the EE is defined. For example, an EE named `Signal IO` might be a proxy for the entire `Signal IO` Domain.
 Alternatively, the name could represent a subset of a Domain's capabilities such as `User Panel Interface` and `Cabin Control`, both rooted in the example `Signal IO` Domain.
 
+Alternatively, the name could be a proxy for an existing Class. The Elevator Case Study application domain might defined a `CABIN` External Entity as a proxy for the `Cabin` Class as a Service Facing Entity. Similarly, the `Transport` Service Domain could define a `LOAD` External Entity as a proxy for its `Load` Class as a Client Facing Entity.
+
 **Type:** External Entity Name, based on Name
 
 ### Alias
