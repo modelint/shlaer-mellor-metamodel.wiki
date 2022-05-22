@@ -2,6 +2,8 @@ I am in the progress of migrating the miUML metamodel that I built back in 2006-
 
 This is all going to take some time.  UPDATE: March 23, 2022, I have just posted a completed Event Subsystem which is the last major piece of the Class and State facets. That just leaves the Action Metamodel. With any luck the action subsystems will be ready to view by mid summer.
 
+ANOTHER UPDATE: May 22, 2022, Mid summer is coming and I'm on track to complete the metamodel by then. All major subsystems complete. In the process of consolidating the various action metamodel pieces and resolving into a functioning whole.
+
 Here are all the Class and State and Domain subsystems:
 
 ## Technical Documents
