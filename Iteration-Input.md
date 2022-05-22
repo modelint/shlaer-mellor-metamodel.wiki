@@ -1,6 +1,6 @@
-A Non Scalar Flow that feeds a set of instance references or tuples to an Iteration Action is an _iteration input_.
+An _iteration input_ is an Instance Flow that feeds a set of instance references to an Iteration Action.
 
-Each such element will trigger a single iteration with that elements attribute values available to each Action participating in the iteration.
+Each such instance will trigger a single iteration with that instance's attribute values available to each Action executed by the Iteration Action.
 
 ### Identifier
 1. Iteration action + Activity + Domain
