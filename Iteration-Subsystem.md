@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.11 / Leon Starr / 2022-5-21 / Version 0.5.0 in progress on add-iteration-action branch_
+_mint.sm-meta.action.td.11 / Leon Starr / 2022-5-22 / Version 0.7.0_
 
 Iteration should never be used when a set operation will get the job done. In rare cases we may need to iterate a set of Actions. Here we model the iteration action.
 
