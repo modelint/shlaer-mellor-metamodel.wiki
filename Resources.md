@@ -26,10 +26,10 @@ Here are some links to documents that inform the metamodel development effort.
 
 ## Model Realization (Andrew Mangogna)
 
-##### [Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
+##### [RELOP] [Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
 This paper explores the problem of how ot formulate model level operations to create, delete and update relationship instances in Executable UML
 
-##### [Notes on External Entities in xUML: Organizing and Understanding Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/ee.pdf)
+##### [EE] [Notes on External Entities in xUML: Organizing and Understanding Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/ee.pdf)
 Andrew's latest thinking on External Entities, bridging and why we really don't need domain operations anymore
 
 ##### [Micca: Translating xUML Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micca.pdf)
@@ -41,5 +41,5 @@ Specific notes on translating action language to micca actions
 ##### [Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/upld_bleclient.pdf)
 Andrew has some useful notes on implementing implicit bridges between a Remote Sensor Upload and a Bluetooth domain.
 
-##### NEW!!! [Code to Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micro_bottom_up.pdf)
+##### NEW!!! [CTM] [Code to Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micro_bottom_up.pdf)
 Here is an early draft of Andrew's Code to Models Book
