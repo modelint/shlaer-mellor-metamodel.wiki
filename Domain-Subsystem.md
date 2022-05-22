@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.2 / Leon Starr / Version 2.6.0 / 22-5-19 in progress_
+_mint.sm-meta.action.td.2 / Leon Starr / Version 2.6.0 / 22-5-19 in progress on branch add-ee_
 
 Currently integrating external entities.  See add-ee branch for latest.
 
