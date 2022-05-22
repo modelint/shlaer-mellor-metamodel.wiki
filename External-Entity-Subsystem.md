@@ -7,6 +7,21 @@ Subsystem range:
 #### [Class Diagram]()
 
 ##### Class descriptions
-
++ [[Bridge]]
++ [[Channel]]
++ [[Client Domain]]
++ [[Client Facing Entity]]
++ [[Domain Role]]
++ [[External Entity]]
++ [[Service Domain]]
++ [[Service Facing Entity]]
 
 ##### Relationship descriptions
++ [[R50]]
++ [[R51]]
++ [[R52]]
++ [[R53]]
++ [[R54]]
++ [[R55]]
++ [[R56]]
++ [[R57]]
