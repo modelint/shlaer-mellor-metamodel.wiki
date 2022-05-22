@@ -12,7 +12,7 @@ If two or more Aircraft share the same values for the ordering attributes, the o
 
 In the example above, let's say that two of the Aircraft instances in the input are at `Altitude:10000` and `Airspeed:376`. Those two instances may be processed in either order.
 
-If strict ordering is essential, the modeler may want to define an Ordinal Relationship and Ordinal Sequence on the source Class.
+If strict ordering is essential, the modeler may want to instead define an Ordinal Relationship and Ordinal Sequence on the source Class.
 
 ### Identifiers
 1. Iteration action + Activity + Domain
