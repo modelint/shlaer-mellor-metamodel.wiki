@@ -29,6 +29,9 @@ Here are some links to documents that inform the metamodel development effort.
 ##### [Notes on Relationship Operations](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/rellinks.pdf)
 This paper explores the problem of how ot formulate model level operations to create, delete and update relationship instances in Executable UML
 
+##### [Notes on External Entities]()
+Andrew's latest thinking on External Entities, bridging and why we really don't need domain operations anymore
+
 ##### [Micca: Translating xUML Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micca.pdf)
 Describes Andrew's micca translation environment 
 
