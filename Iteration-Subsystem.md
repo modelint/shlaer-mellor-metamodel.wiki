@@ -4,7 +4,7 @@ Iteration should never be used when a set operation will get the job done. In ra
 
 Relationship numbering range: R1025-1049
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/iteration-action-subsystem/iter-cd.pdf)
 
 ##### Class descriptions
 + [[Iterated Action]]
