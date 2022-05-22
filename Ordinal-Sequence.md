@@ -1,12 +1,12 @@
-An _ordinal sequence_ is established by an Ordinal Relationship. If the input flow is a Multiple Instance Flow and there is an Ordinal Relationship defined on the Class providing instance references in that flow, the Ordinal Relationship can be traversed in either direction.
+If an Ordinal Relationship is defined on the Iteration Input, an _ordinal sequence_ may be established by traversing that relationship in either the ascending or descending direction.
 
-Here's an example where a Multiple Instance Flow provides references to a `Point` class with the Ordinal Relationship `OR1` defined on it:
+Here's an example where an Instance Flow provides references to a `Point` class with the Ordinal Relationship `OR1` defined on it:
 
     << /OR1/next >> {
         DRIVER.Write( PointID : ID, Value )
     }
 
-Iteration starts with the first instance and proceeds in the `next` direction on that relationship.
+The ascending direction is defined as `next` on that relationship so iteration starts with the lowest valued instance and proceeds upward.
 
 ### Identifiers
 1. Iteration action + Activity + Domain
