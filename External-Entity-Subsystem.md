@@ -4,7 +4,7 @@ Here we focus on Bridges between Domains and the External Entities that establis
 
 Subsystem range: 
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/add-ee/class-metamodel/ee-subsystem/ee-cd.pdf)
 
 ##### Class descriptions
 + [[Bridge]]
