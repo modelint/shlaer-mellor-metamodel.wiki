@@ -8,10 +8,10 @@ Subsystem range:
 
 ##### Class descriptions
 + [[Bridge]]
-+ [[Channel]]
 + [[Client Domain]]
 + [[Client Facing Entity]]
 + [[Domain Role]]
++ [[EE Counterpart Relationship]]
 + [[Egress Operation]]
 + [[External Entity]]
 + [[External Entity Operation]]
