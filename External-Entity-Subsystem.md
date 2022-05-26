@@ -12,9 +12,13 @@ Subsystem range:
 + [[Client Domain]]
 + [[Client Facing Entity]]
 + [[Domain Role]]
++ [[Egress Operation]]
 + [[External Entity]]
++ [[External Entity Operation]]
++ [[Ingress Operation]]
 + [[Service Domain]]
 + [[Service Facing Entity]]
++ [[Wire]]
 
 ##### Relationship descriptions
 + [[R50]]
@@ -25,3 +29,8 @@ Subsystem range:
 + [[R55]]
 + [[R56]]
 + [[R57]]
++ [[R58]]
++ [[R59]]
++ [[R60]]
++ [[R61]]
+
