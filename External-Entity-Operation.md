@@ -8,7 +8,7 @@ An External Entity Operation takes a set of parameters defined by the modeler.
 
 ### Identifier
 
-1. Name + External Entity
+1. Name + External Entity + Domain
 
 ### Attributes
 
