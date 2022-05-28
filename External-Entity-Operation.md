@@ -1,6 +1,15 @@
 Operations can be defined on an External Entity for the purposes of interacting with another Domain.
 
-Egress Operations are invoked in the calling Domain and executed in the called Domain.
+These can be either Egress or Ingress Operations.
 
-An operation specifies a set of parameters
+An Egress Operation is invoked within some Domain and executed in the called Domain, whereas an Ingress Operation is invoked from an external Domain and then executed internally.
 
+An External Entity Operation takes a set of parameters defined by the modeler.
+
+### Identifier
+
+1. Name + External Entity
+
+### Attributes
+
+No non-referential attributes
