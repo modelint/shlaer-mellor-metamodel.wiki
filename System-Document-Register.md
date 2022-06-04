@@ -1,0 +1,21 @@
+There are three core models necessary to define a fully executable system: Class, State, and Action and we have a separate document register for each.
+
+But we also need yet another grouping to represent a delivered system as a whole. Here we focus on how Domains themselves are organized as well as how Domains are wired together in the context of a delivered System.
+
+Here are all the System level subsystems:
+
+## Technical Documents
+
+| #   | Title | Author | Creation | Modification | Version | Native | Other |
+| :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
+| 1   | [Domain Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Domain-Subsystem) | Leon Starr | 2006-8-20 | 2022-5-18 | 2.4.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/domain-subsystem) | 1-19
+| 2   | [Bridge Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Subsystem) | Leon Starr | 2022-6-4 | 2022-6-4 | 4.8.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/relationship-subsystem) | 1300-1399
+
+## Technical Notes
+
+Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
+
+| #   | Title | Author | Creation | Modification | Version | Native |
+| :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
+| 1   | [Asynchronous and Synchronous Creation States](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Asynchronous-and-Synchronous-Creation-States) | Leon Starr | 2022-3-25 | 2022-4-9 | 0.4.0 | Wiki |
+| 2   | [Half Table Study]() | Leon Starr | 2022-6-1 | 2022-6-1 | 0.1.0 | Omnigraffle |   
