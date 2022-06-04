@@ -3,9 +3,10 @@
 ### System Metamodel
 
 
+#### [[Domain Subsystem]]
+
 #### [[Bridge Subsystem]]
 
-#### [[Domain Subsystem]]
 
 ### Class Metamodel
 [[Class and State Metamodel Document Register]]
