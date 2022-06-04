@@ -5,7 +5,7 @@
 
 #### [[Domain Subsystem]]
 
-#### [[External Entity Subsystem]]
+#### [[Bridge Subsystem]]
 
 #### [[Class and Attribute Subsystem]]
 
