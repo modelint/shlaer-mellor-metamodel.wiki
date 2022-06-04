@@ -1,6 +1,8 @@
-_mint.sm-meta.class.ee.td.7 / Leon Starr / Version 0.3.0 / 22-5-26 in progress on branch add-ee_
+_mint.sm-meta.class.bridge.td.7 / Leon Starr / Version 0.4.0 / 22-6-4 in progress on branch add-ee_
 
-Here we focus on Bridges between Domains and the External Entities that establish run-time interactions on these Bridges. 
+This was formerly the External Entity Subsystem, but the scope has expanded to model both explicit and implicit bridging.
+
+So now this is the Bridge Subsystem which will include external entities as a component, primarily relevant to explicit bridging.
 
 Subsystem range: 
 
