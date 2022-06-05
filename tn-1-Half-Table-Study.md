@@ -15,3 +15,5 @@ The Animation domain views the world as a big set of parameters, a timeline and 
 [[images/bridge-subsystem/tn-1-10.png]]
 
 Now let's take a look at an excerpt of the Animation domain's class diagram:
+
+[[images/bridge-subsystem/tn-1-20.png]]
