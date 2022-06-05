@@ -6,4 +6,8 @@ The purpose of this note is to discover a minimal set of metamodel elements nece
 
 ---
 
-We're going to start with an animation system example. In this example, the application domain defines a stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed.
+We're going to start with an animation system example. In this example, the application domain defines a stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed. A camera class might have a focus and zoom setting. Numerous other attributes exist, but this should be enough for our exercise.
+
+The Scene Application domain defines the kinds of things that can be animated, their properties, and their various structural relationships, filters affixed to a camera, for example. The Scene Application will take on the role of a client domain with respect to an Animation service domain.
+
+The Animation domain views the world as a big set of parameters, a timeline and a series of keyframes.
