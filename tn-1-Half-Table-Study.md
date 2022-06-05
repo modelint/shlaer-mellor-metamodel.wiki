@@ -17,3 +17,10 @@ The Animation domain views the world as a big set of parameters, a timeline and 
 Now let's take a look at an excerpt of the Animation domain's class diagram:
 
 [[images/bridge-subsystem/tn-1-20.png]]
+
+And here are a few classes in the Scene Application having one or more attributes each that can be animated:
+
+[[images/bridge-subsystem/tn-1-30.png]]
+
+
+
