@@ -9,6 +9,12 @@
 
 #### [[Bridge Subsystem]]
 
+### Technical Notes
+
+#### [1 Half Table Study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study)
+
+---
+
 
 ### Class Metamodel
 [[Class and State Metamodel Document Register]]
