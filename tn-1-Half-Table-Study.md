@@ -1,4 +1,4 @@
-_mint.sm-meta.system.tn.1 / Leon Starr / Version 0.1.0 / 22-6-5_
+_mint.sm-meta.system.tn.1 / Leon Starr / Version 0.1.0 / 22-6-5 in progress (and may take some time to complete) _
 
 This note explores the concepts first defined in [\[BB94\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#bb94-building-bridges-a-preliminary-report) to some real world as well as contrived modeling examples.
 
