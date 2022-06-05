@@ -11,3 +11,5 @@ We're going to start with an animation system example. In this example, the appl
 The Scene Application domain defines the kinds of things that can be animated, their properties, and their various structural relationships, filters affixed to a camera, for example. The Scene Application will take on the role of a client domain with respect to an Animation service domain.
 
 The Animation domain views the world as a big set of parameters, a timeline and a series of keyframes. It doesn't know the difference between a light, camera, and a shape. This domain just sees property values varying over time. Here we see the two domains and a client service relationship.
+
+[[images/bridge-subsystem/tn-1-10.png]]
