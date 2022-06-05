@@ -24,6 +24,14 @@ And here are a few classes in the Scene Application having one or more attribute
 
 Now let's see how a given use case would work across both of these domains.
 
-A user creates a new animation. It's going to be very simple. It will consist of a single instance of Light (in the application domain), a single instance of Camera and two instances of Shape. The identifiers of each are `H2-S3` for the Light instance, `CAM1-STG3` for the Camera instance and `S1` and `S2` for the two Shape instances. 
+A user creates a new animation. It's going to be very simple. It will consist of a single instance of Light (in the application domain), a single instance of Camera and two instances of Shape. The identifiers of each are `H2-S3` for the Light instance, `CAM1-STG3` for the Camera instance and `S1` and `S2` for the two Shape instances.
+
+We create these instances primarily in the Scene Application. You can imagine a user interface that let's us create instances putting them in various locations on a stage. Now we haven't shown x,y,z locations, stages, and so forth in our application excerpt since all we care about are a very small subset of animatable attributes and we're ignoring the structural rules that would be enforced in the Scene Application, like how many filters you can put on a Camera, etc.
+
+Now, I said 'primarily' since the Animation domain does get involved a bit.
+
+
+
+
 
 
