@@ -28,7 +28,11 @@ A user creates a new animation. It's going to be very simple. It will consist of
 
 We create these instances primarily in the Scene Application. You can imagine a user interface that let's us create instances putting them in various locations on a stage. Now we haven't shown x,y,z locations, stages, and so forth in our application excerpt since all we care about are a very small subset of animatable attributes and we're ignoring the structural rules that would be enforced in the Scene Application, like how many filters you can put on a Camera, etc.
 
-Now, I said 'primarily' since the Animation domain does get involved a bit.
+Now, I said 'primarily' since the Animation domain does get involved a bit. Let's take a look at things from the perspective of that service domain.
+
+A movie consists of some number of Actors each having one or more Parameters. The values of these Parameters change over the course of the movie. Consider just one Actor and one Parameter in a movie. Let's say the Actor corresponds to some instance of Light in the Scene Application. That Actor would be associated with two Parameters, Intensity and Color. Each of these Parameters corresponds to an attribute value of some instance of the Light class in the application.
+
+
 
 
 
