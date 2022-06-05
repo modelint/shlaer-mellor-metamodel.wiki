@@ -22,5 +22,8 @@ And here are a few classes in the Scene Application having one or more attribute
 
 [[images/bridge-subsystem/tn-1-30.png]]
 
+Now let's see how a given use case would work across both of these domains.
+
+A user creates a new animation. It's going to be very simple. It will consist of a single instance of Light (in the application domain), a single instance of Camera and two instances of Shape. The identifiers of each are `H2-S3` for the Light instance, `CAM1-STG3` for the Camera instance and `S1` and `S2` for the two Shape instances. 
 
 
