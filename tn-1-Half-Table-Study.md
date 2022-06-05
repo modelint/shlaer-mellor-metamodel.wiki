@@ -32,6 +32,8 @@ Now, I said 'primarily' since the Animation domain does get involved a bit. Let'
 
 A movie consists of some number of Actors each having one or more Parameters. The values of these Parameters change over the course of the movie. Consider just one Actor and one Parameter in a movie. Let's say the Actor corresponds to some instance of Light in the Scene Application. That Actor would be associated with two Parameters, Intensity and Color. Each of these Parameters corresponds to an attribute value of some instance of the Light class in the application.
 
+When a new instance of Actor is created, it creates an Event for each of its Parameters at time zero in the Movie. A default value is set for each based on its Parameter Type. Doing nothing else, the Actor will hold these same values for the duration of the movie. Let's assume our movie runs for 10 seconds.
+
 
 
 
