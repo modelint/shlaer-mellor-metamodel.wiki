@@ -6,4 +6,4 @@ The purpose of this note is to discover a minimal set of metamodel elements nece
 
 ---
 
-We're going to start with an example
+We're going to start with an animation system example. In this example, the application domain defines a stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed.
