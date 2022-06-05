@@ -22,6 +22,8 @@ Here are some links to documents that inform the metamodel development effort.
 
 ##### [OOA96] [The OOA96 Report, Sally Shlaer, Neil Lang](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/OOA96.pdf)
 
+##### [BB94] [Building Bridges: A Preliminary Report](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/bldbridg.pdf)
+
 ##### [LSSYNC] [Time and Synchronization in Executable UML](https://www.modelint.com/time-and-synchronization-in-executable-uml)
 
 ## Model Realization (Andrew Mangogna)
