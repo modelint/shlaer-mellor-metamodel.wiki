@@ -34,6 +34,9 @@ A movie consists of some number of Actors each having one or more Parameters. Th
 
 When a new instance of Actor is created, it creates an Event for each of its Parameters at time zero in the Movie. A default value is set for each based on its Parameter Type. Doing nothing else, the Actor will hold these same values for the duration of the movie. Let's assume our movie runs for 10 seconds.
 
+[[images/bridge-subsystem/tn-1-40.png]]
+
+
 
 
 
