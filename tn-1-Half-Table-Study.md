@@ -46,6 +46,10 @@ Now we move the time cursor back to 4 seconds and we see that the Actor's Intens
 
 [[images/bridge-subsystem/tn-1-60.png]]
 
+### Mapping the components across the bridge
+
+That's the example, now let's consider what sort of mappings are required to enable the bridge between our two domains.
+
 
 
 
