@@ -42,6 +42,12 @@ We move the time cursor forward to, let's say, 7 sec and increase the Intensity 
 
 [[images/bridge-subsystem/tn-1-50.png]]
 
+Now we move the time cursor back to 4 seconds and we see that the Actor's Intensity value has been interpolated to an intermediate value of `7.86`. Again, the values at the current time are reflected back into the application domain.
+
+[[images/bridge-subsystem/tn-1-60.png]]
+
+
+
 
 
 
