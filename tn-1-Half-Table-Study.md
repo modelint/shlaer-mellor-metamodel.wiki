@@ -38,7 +38,10 @@ When a new instance of Actor is created, it creates an Event for each of its Par
 
 The values associated with the Scene up at the top are driven from the animation. The time cursor is sitting at 0:00 where the default values have been set. So these values are reflected as the current values of the attributes of the single Light instance. If we move the time cursor forward, those values won't change since we haven't created any Events on the timeline. So let's do that now.
 
-We move the time cursor forward to, let's say, 7 sec and increase the Intensity value to 10. Intensity runs on a scale from 1 to 10 in this application. At the current time slice, we see that the intensity value of the Light instance is 7.
+We move the time cursor forward to, let's say, 7 sec and increase the Intensity value to 10. Intensity runs on a scale from 1 to 10 in this application. At the current time slice, we see that the intensity value of the Light instance is 10.
+
+[[images/bridge-subsystem/tn-1-50.png]]
+
 
 
 
