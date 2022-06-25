@@ -64,7 +64,9 @@ As we explore mappings we may discover that there are different types of Bridge 
 
 In our first example bridge, the Service Facing Bridge Element (SFBE) is Class. Right, forgot to mention that a Bridge Element is a generalization of several metamodel classes. In this case the BE subclass is [[Class]].
 
+We'll call the mapping from an SFBE to a CFBE a Join Point.
 
+When a Class is a BE we really have only one piece of information to draw and that's the Class.Name
 
 
 
