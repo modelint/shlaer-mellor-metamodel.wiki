@@ -50,6 +50,12 @@ Now we move the time cursor back to 4 seconds and we see that the Actor's Intens
 
 That's the example, now let's consider what sort of mappings are required to enable the bridge between our two domains.
 
+## Class to Identifier Attribute
+
+Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
+
+To do this, we designate the animatable classes and choose the `Actor Type.Name` identifier attribute.
+
 
 
 
