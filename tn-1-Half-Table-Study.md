@@ -58,6 +58,12 @@ To do this, we designate the animatable classes and choose the `Actor Type.Name`
 
 The name of each designated class in the client domain, the application, will become a value of a new instance in the Animation service domain.
 
+An implicit bridge is a mapping between a Service Facing Bridge Element in a Client Domain and a Client Facing Bridge Element in a Service Domain.
+
+As we explore mappings we may discover that there are different types of Bridge Elements based on the kinds of information they require. Supplying an identifier or not, for example.
+
+In our first example bridge, the Service Facing Bridge Element (SFBE) is Class. Right, forgot to mention that a Bridge Element is a generalization of several metamodel classes. In this case the BE subclass is [[Class]].
+
 
 
 
