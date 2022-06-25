@@ -56,6 +56,10 @@ Our first mapping is from those classes in the application domain that are to be
 
 To do this, we designate the animatable classes and choose the `Actor Type.Name` identifier attribute.
 
+The name of each designated class in the client domain, the application, will become a value of a new instance in the Animation service domain.
+
+
+
 
 
 
