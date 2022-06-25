@@ -66,7 +66,9 @@ In our first example bridge, the Service Facing Bridge Element (SFBE) is Class. 
 
 We'll call the mapping from an SFBE to a CFBE a Join Point.
 
-When a Class is a BE we really have only one piece of information to draw and that's the Class.Name
+When a Class is a BE we really have only one piece of information to draw and that's the Class.Name. Actually, we could also maybe use the Class.Cnum, but let's put that aside for now.
+
+In our example we have the class names `Light`, `Filter`, and `Camera`.
 
 
 
