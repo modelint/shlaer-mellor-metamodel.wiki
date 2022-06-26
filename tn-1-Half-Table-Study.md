@@ -64,11 +64,15 @@ This model says that a metamodel element that can possibly be mapped across a Br
 
 That mapping, by the way, is associated with some specific purpose indicated by a marking. In our example, we mark certain classes in the Scene Application client to be represented as instances of Actor Type in the Animation service domain. The purpose of this is to register known animatable entities, so we'll call it the animatable entity marking. We say "marking" since we can imagine marking a subset of classes in the Scene Application domain as animatable entities.
 
-
-
-## Class to Identifier Attribute
+## Class to Instance
 
 Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
+
+Specifically, we want each class name of a marked class (Animatable Entity marking) in the Scene Application domain (client) to be a value of Actor Type.Name attribute for some instance of the Actor Type class.
+
+Now there is no metamodel element for a class name, but we do have [[Class]], and that provides Class.Name, so that's the Bridge Element of interest on the client side.
+
+On the service side we are interested in Actor Type.Name which happens to be an identifier. This is no coincidence, it has to be an identifier, otherwise we don't guarantee a separate instance per class in the client. The most specific Bridge Element would actually be [[Identifier Attribute]]. Since we don't want to map the Class.Name to multiple Identifier Attributes, we won't use Identifier. It's one specific Identifier Attribute that we need to target, and it really needs to also be the whole Identifier, i.e. a single attribute identifier.
 
 To do this, we designate the animatable classes and choose the `Actor Type.Name` identifier attribute.
 
