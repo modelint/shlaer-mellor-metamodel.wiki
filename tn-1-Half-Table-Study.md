@@ -68,7 +68,11 @@ We'll call the mapping from an SFBE to a CFBE a Join Point.
 
 When a Class is a BE we really have only one piece of information to draw and that's the Class.Name. Actually, we could also maybe use the Class.Cnum, but let's put that aside for now.
 
-In our example we have the class names `Light`, `Filter`, and `Camera`.
+In our example we have the class names `Light`, `Shape`, and `Camera`.
+
+Now our CFBE in the Service Domain is an [[Identifier Attribute]]. This also leads us to a Class, Attribute, and Identifier in the Service domain. In our example, the Identifier Attribute is going to be `Actor Type.Name`. Since its corresponding Identifier has no other Attributes, we have a single identifier attribute Identifier which, is probably what we will always want.
+
+Each instance of Actor Type must take its Name value from some designated animatable Class's Name in the Client Domain.
 
 
 
