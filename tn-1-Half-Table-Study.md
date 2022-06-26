@@ -74,25 +74,10 @@ Now there is no metamodel element for a class name, but we do have [[Class]], an
 
 On the service side we are interested in Actor Type.Name which happens to be an identifier. This is no coincidence, it has to be an identifier, otherwise we don't guarantee a separate instance per class in the client. The most specific Bridge Element would actually be [[Identifier Attribute]]. Since we don't want to map the Class.Name to multiple Identifier Attributes, we won't use Identifier. It's one specific Identifier Attribute that we need to target, and it really needs to also be the whole Identifier, i.e. a single attribute identifier.
 
-To do this, we designate the animatable classes and choose the `Actor Type.Name` identifier attribute.
+Our tables then would look like this
 
-The name of each designated class in the client domain, the application, will become a value of a new instance in the Animation service domain.
 
-An implicit bridge is a mapping between a Service Facing Bridge Element in a Client Domain and a Client Facing Bridge Element in a Service Domain.
-
-As we explore mappings we may discover that there are different types of Bridge Elements based on the kinds of information they require. Supplying an identifier or not, for example.
-
-In our first example bridge, the Service Facing Bridge Element (SFBE) is Class. Right, forgot to mention that a Bridge Element is a generalization of several metamodel classes. In this case the BE subclass is [[Class]].
-
-We'll call the mapping from an SFBE to a CFBE a Join Point.
-
-When a Class is a BE we really have only one piece of information to draw and that's the Class.Name. Actually, we could also maybe use the Class.Cnum, but let's put that aside for now.
-
-In our example we have the class names `Light`, `Shape`, and `Camera`.
-
-Now our CFBE in the Service Domain is an [[Identifier Attribute]]. This also leads us to a Class, Attribute, and Identifier in the Service domain. In our example, the Identifier Attribute is going to be `Actor Type.Name`. Since its corresponding Identifier has no other Attributes, we have a single identifier attribute Identifier which, is probably what we will always want.
-
-Each instance of Actor Type must take its Name value from some designated animatable Class's Name in the Client Domain.
+[[images/bridge-subsystem/tn-1-80.png]]
 
 
 
