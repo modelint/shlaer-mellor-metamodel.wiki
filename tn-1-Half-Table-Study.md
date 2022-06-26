@@ -60,6 +60,12 @@ A Bridge Element is some metamodel element that participates in a Bridge for som
 
 [[images/bridge-subsystem/tn-1-70.png]]
 
+This model says that a metamodel element that can possibly be mapped across a Bridge is a Bridge Element. If that Bridge Element is actually mapped, it defines a Join Point on either the client or service side of the Bridge. A Client Facing Join Point (on the service side) represents one or more Service Facing Join Points (on the client side).
+
+That mapping, by the way, is associated with some specific purpose indicated by a marking. In our example, we mark certain classes in the Scene Application client to be represented as instances of Actor Type in the Animation service domain. The purpose of this is to register known animatable entities, so we'll call it the animatable entity marking. We say "marking" since we can imagine marking a subset of classes in the Scene Application domain as animatable entities.
+
+
+
 ## Class to Identifier Attribute
 
 Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
