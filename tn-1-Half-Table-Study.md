@@ -74,7 +74,7 @@ Now there is no metamodel element for a class name, but we do have [[Class]], an
 
 On the service side we are interested in Actor Type.Name which happens to be an identifier. This is no coincidence, it has to be an identifier, otherwise we don't guarantee a separate instance per class in the client. The most specific Bridge Element would actually be [[Identifier Attribute]]. Since we don't want to map the Class.Name to multiple Identifier Attributes, we won't use Identifier. It's one specific Identifier Attribute that we need to target, and it really needs to also be the whole Identifier, i.e. a single attribute identifier.
 
-Our tables then would look like this
+Our tables then would look like this:
 
 
 [[images/bridge-subsystem/tn-1-80.png]]
