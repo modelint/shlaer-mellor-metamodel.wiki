@@ -58,6 +58,8 @@ A Bridge is simply a dependence between one Domain playing the role of a Client 
 
 A Bridge Element is some metamodel element that participates in a Bridge for some mapping purpose. So a rough model sketch looks like this:
 
+[[images/bridge-subsystem/tn-1-70.png]]
+
 ## Class to Identifier Attribute
 
 Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
