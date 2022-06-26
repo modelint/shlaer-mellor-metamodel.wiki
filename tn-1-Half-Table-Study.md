@@ -50,6 +50,14 @@ Now we move the time cursor back to 4 seconds and we see that the Actor's Intens
 
 That's the example, now let's consider what sort of mappings are required to enable the bridge between our two domains.
 
+First let's define a few terms and start building our bridging model.
+
+Bridging essentially maps metamodel elements such as class, attribute, state, etc in one domain to corresponding elements in another domain across a Bridge.
+
+A Bridge is simply a dependence between one Domain playing the role of a Client Domain and the other a Service Domain.
+
+A Bridge Element is some metamodel element that participates in a Bridge for some mapping purpose. So a rough model sketch looks like this:
+
 ## Class to Identifier Attribute
 
 Our first mapping is from those classes in the application domain that are to be animated. We want to create an instance for each in the `Actor Type` class.
