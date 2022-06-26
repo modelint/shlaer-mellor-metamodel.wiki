@@ -79,6 +79,11 @@ Our tables then would look like this
 
 [[images/bridge-subsystem/tn-1-80.png]]
 
+The marking process prior to system assembly will populate the Join Point and, most importantly, the Service Facing Join Point class. This provides all information to generate these combined half tables (by performing joins on the Bridge Element subclasses.
+
+
+[[images/bridge-subsystem/tn-1-90.png]]
+
 
 
 
