@@ -79,11 +79,11 @@ Our tables then would look like this:
 
 [[images/bridge-subsystem/tn-1-80.png]]
 
-The marking process prior to system assembly will populate the Join Point and, most importantly, the Service Facing Join Point class. This provides all information to generate these combined half tables (by performing joins on the Bridge Element subclasses.
-
+The marking process prior to system assembly will populate the Join Point and, most importantly, the Service Facing Join Point class. This provides all information to generate these combined half tables, by performing joins on the Bridge Element subclasses using the BE ID's.
 
 [[images/bridge-subsystem/tn-1-90.png]]
 
+This is all the information the model compiler needs from the modeler to build the class to instance mapping. Specifically, the analyst names a marking, chooses the two Bridge Element subclass to map and instantiates the Join Point super and subclasses. In practice, the marking facility should be able to perform the population automatically. Just mark the Bridge Entities and ask Siri to make me an implicit bridge! How could that possibly go wrong?
 
 
 
