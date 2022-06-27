@@ -89,7 +89,7 @@ How is this information used? We need to think about whether something happens a
 
 Some feature triggered at assembly time must take the Service Facing Join Point population (or the joined half tables) as input and then create an initial instance population for the Actor Type class.
 
-But we also need to generate an initial population of the Parameter instances, each referencing an instance of Actor Type, so let's see what's required to get that done.
+But we also need to generate an initial population of the Parameter instances, each referencing an instance of Actor Type, so let's see what's required to get that accomplished.
 
 
 
