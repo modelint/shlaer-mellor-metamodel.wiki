@@ -97,8 +97,11 @@ Hmm, there's a lot of work to do, so let's simplify a bit and focus on a simplif
 
 ## Attribute to Instance
 
+To have an Attribute in the client represented as an instance in the service, we need to Attribute and Identifier Attribute Bridge Elements. Each animatable attribute in the client domain, is mapped to the Parameter.Name identifier attribute. That's all the information we need to figure out what name value to use for each instance of Parameter.
 
+Here are the populated tables:
 
+[[images/bridge-subsystem/tn-1-110.png]]
 
 
 
