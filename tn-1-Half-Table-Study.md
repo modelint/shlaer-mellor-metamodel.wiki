@@ -83,7 +83,13 @@ The marking process prior to system assembly will populate the Join Point and, m
 
 [[images/bridge-subsystem/tn-1-90.png]]
 
-This is all the information the model compiler needs from the modeler to build the class to instance mapping. Specifically, the analyst names a marking, chooses the two Bridge Element subclass to map and instantiates the Join Point super and subclasses. In practice, the marking facility should be able to perform the population automatically. Just mark the Bridge Entities and ask Siri to make me an implicit bridge! How could that possibly go wrong?
+This is all the information the model compiler needs from the modeler to build the class to instance mapping. Specifically, the analyst names a marking, chooses the two Bridge Element subclass to map and instantiates the Join Point super and subclasses. In practice, the marking facility should be able to perform the population of the Join Point classes automatically.
+
+How is this information used? We need to think about whether something happens at runtime or during system assembly. In the latter case, we need to generate an initial population in the service domain before that domain is compiled. And this is what we want to do with our example.
+
+Some feature triggered at assembly time must take the Service Facing Join Point population (or the joined half tables) as input and then create an initial instance population for the Actor Type class.
+
+But we also need to populate all of the Parameter instances, so let's see what it takes to do that.
 
 
 
