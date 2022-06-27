@@ -113,6 +113,7 @@ Here we are mapping a class name to an attribute name. Here are the mapping tabl
 
 [[images/bridge-subsystem/tn-1-130.png]]
 
+Next let's deal with the `Parameter.Value type` attribute. For each animatable attribute in the client domain we need to decide whether or not that type is represented by a numeric, interpolatable value in the Parameter domain. Color, for example, has the Color Temp data type. The base of this type is Rational which supports numeric interpolation. While we use a constrained type like Color Temp in the Scene Application domain because we need to be careful not to assign an illegal value, there is no such type defined in the Animation domain.
 
 
 
