@@ -107,6 +107,12 @@ And the result of joining on the Bridge Entity ID's give us:
 
 [[images/bridge-subsystem/tn-1-120.png]]
 
+The `Actor type` referential attribute matches the name of the class defining the animatable attribute.
+
+Here we are mapping a class name to an attribute name. Here are the mapping tables for that:
+
+[[images/bridge-subsystem/tn-1-130.png]]
+
 
 
 
