@@ -95,6 +95,10 @@ But we also need to generate an initial population of the Parameter instances, e
 
 Hmm, there's a lot of work to do, so let's simplify a bit and focus on a simplified Parameter instance with nothing more than the Name and `Actor type` attribute values set. Then we'll see what we can do about the rest.
 
+## Attribute to Instance
+
+
+
 
 
 
