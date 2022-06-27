@@ -103,6 +103,10 @@ Here are the populated tables:
 
 [[images/bridge-subsystem/tn-1-110.png]]
 
+And the result of joining on the Bridge Entity ID's give us:
+
+[[images/bridge-subsystem/tn-1-110.png]]
+
 
 
 
