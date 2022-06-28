@@ -115,7 +115,11 @@ Here we are mapping a class name to an attribute name. Here are the mapping tabl
 
 Next let's deal with the `Parameter.Value type` attribute. For each animatable attribute in the client domain we need to decide whether or not that type is represented by a numeric, interpolatable value in the Parameter domain. Color, for example, has the Color Temp data type. The base of this type is Rational which supports numeric interpolation. While we use a constrained type like Color Temp in the Scene Application domain because we need to be careful not to assign an illegal value, there is no such type defined in the Animation domain.
 
-In this case we are mapping an attribute in the client domain, one of our animatable attributes, to a value of an attribute in the service domain. Now there are only two values for `Value type`, `Rational`, `Integer`, and `String`.
+In this case we are mapping an attribute in the client domain, one of our animatable attributes, to a value of an attribute in the service domain. Now there are only two values for `Value type`, `Rational`, `Integer`, and `String`. There is no interpolation on the last one which means that in a timeline, all intermediate values between two keyframes will be preceding keyframe value. Integers are interpolated, but rounded to the nearest integer, with full interpolation available for Rationals.
+
+The modeler will be responsible for indicating which of the three choices apply to any given animatable property. There are clever ways to figure this out by examining the base type, but we'll leave that for a more advanced treatment. For now, let's put the relatively light burden on the modeler.
+
+
 
 
 
