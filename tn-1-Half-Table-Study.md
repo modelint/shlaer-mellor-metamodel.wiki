@@ -119,6 +119,15 @@ In this case we are mapping an attribute in the client domain, one of our animat
 
 The modeler will be responsible for indicating which of the three choices apply to any given animatable property. There are clever ways to figure this out by examining the base type, but we'll leave that for a more advanced treatment. For now, let's put the relatively light burden on the modeler.
 
+Unfortunately our model of bridging won't support this mapping. That's because our only Bridgeable Entities are metamodel elements, Class, Attribute, etc. We don't have an `Attribute Value` metamodel element! That's because the population varies for many uses of the same model.
+
+But we're talking about special values that are relevant only to a bridge usage in a specific system.
+
+And we also note that a value can only be associated when mapping an Attribute BE. (Possibly an Identifier Attribute BE as well, but not sure).
+
+So we can't just add `Attribute Value` as another type of BE. But here's what we can do...
+
+
 Here are the tables the modeler must supply:
 
 [[images/bridge-subsystem/tn-1-140.png]]
