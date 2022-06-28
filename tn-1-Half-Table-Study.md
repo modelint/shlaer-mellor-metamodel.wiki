@@ -119,6 +119,9 @@ In this case we are mapping an attribute in the client domain, one of our animat
 
 The modeler will be responsible for indicating which of the three choices apply to any given animatable property. There are clever ways to figure this out by examining the base type, but we'll leave that for a more advanced treatment. For now, let's put the relatively light burden on the modeler.
 
+Here are the tables the modeler must supply:
+
+[[images/bridge-subsystem/tn-1-140.png]]
 
 
 
