@@ -134,6 +134,13 @@ You may be starting to notice that the set of Bridge Element subclasses is expan
 
 Let's put a pin in that for now. But definitely worth revisiting.
 
+We have one more Parameter attribute value to supply and that's the Parameter.Default value. Fortunately, there's a selector for that! We're going to use Mapped Attribute Value again on the client side. Remember that we don't really specify a value, we specify a selector that selects a value as specified in the Type domain. Only instead of mapping a selector that provides some specific value, we provide the Type's default value selector.
+
+Here are the tables:
+
+[[images/bridge-subsystem/tn-1-160.png]]
+
+
 
 
 
