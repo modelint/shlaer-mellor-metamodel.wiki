@@ -123,7 +123,6 @@ As it stands, our model of bridging doesn't support this mapping. That's because
 
 We could add a subclass to Bridge Element called Mapped Attribute Value. The naming is important since we won't populate that class with every possible attribute value. We only populate it with those values that are mapped across one or more Bridges. In our service domain, then we could add instances of Mapped Attribute Value for the `rational`, `integer`, and `string` values. The updated bridge class diagram looks like this:
 
-
 [[images/bridge-subsystem/tn-1-140.png]]
 
 
@@ -131,6 +130,9 @@ Here are the tables the modeler must supply:
 
 [[images/bridge-subsystem/tn-1-150.png]]
 
+You may be starting to notice that the set of Bridge Element subclasses is expanding. Usually when you model a generalization with such a variety of subclasses it is a sign that you have a domain boundary. Is the bridge subsystem really its own domain? If so, we would mark Bridge Elements in the metamodel in a similar fashion to the animatable entities in our example. Use implicit bridging to populate the bridging domain itself?
+
+Let's put a pin in that for now. But definitely worth revisiting.
 
 
 
