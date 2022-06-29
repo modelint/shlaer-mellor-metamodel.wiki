@@ -140,6 +140,8 @@ Here are the tables:
 
 [[images/bridge-subsystem/tn-1-160.png]]
 
+To set the value of Parameter.Default value for some the Parameter instance named `Color`, let's say, the associated type, Color Temp invokes its default selector. In Scrall this would be `Color Temp[default]` which would return, say `1000`.
+
 
 
 
