@@ -142,7 +142,13 @@ Here are the tables:
 
 To set the value of Parameter.Default value for some the Parameter instance named `Color`, let's say, the associated type, Color Temp invokes its default selector. In Scrall this would be `Color Temp[default]` which would return, say `1000`.
 
+We are now in a position to use marking and implicit bridging to provide all informatio necessary to populate the Actor Type and related Parameter instances.
 
+This population must be performed prior to runtime.
+
+At runtime, whenever we create an instance of Light, Camera, or Shape, a corresponding Actor must be created. To create an Actor we need to build a Timeline with an initial Event for each Parameter specified by that Actor's Actor Type. How do we accomplish all this with our implicit bridging mechanism?
+
+## Run time mapping
 
 
 
