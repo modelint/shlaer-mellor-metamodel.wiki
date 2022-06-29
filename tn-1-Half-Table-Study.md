@@ -1,4 +1,4 @@
-_mint.sm-meta.system.tn.1 / Leon Starr / Version 0.1.0 / 22-6-5 in progress_
+_mint.sm-meta.system.tn.1 / Leon Starr / Version 0.2.0 / 22-6-28 in progress_
 
 This note explores the concepts first defined in [\[BB94\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#bb94-building-bridges-a-preliminary-report) to some real world as well as contrived modeling examples.
 
@@ -115,22 +115,21 @@ Here we are mapping a class name to an attribute name. Here are the mapping tabl
 
 Next let's deal with the `Parameter.Value type` attribute. For each animatable attribute in the client domain we need to decide whether or not that type is represented by a numeric, interpolatable value in the Parameter domain. Color, for example, has the Color Temp data type. The base of this type is Rational which supports numeric interpolation. While we use a constrained type like Color Temp in the Scene Application domain because we need to be careful not to assign an illegal value, there is no such type defined in the Animation domain.
 
-In this case we are mapping an attribute in the client domain, one of our animatable attributes, to a value of an attribute in the service domain. Now there are only two values for `Value type`, `Rational`, `Integer`, and `String`. There is no interpolation on the last one which means that in a timeline, all intermediate values between two keyframes will be preceding keyframe value. Integers are interpolated, but rounded to the nearest integer, with full interpolation available for Rationals.
+In this case we are mapping an attribute in the client domain, one of our animatable attributes, to a _value of an attribute_ in the service domain. Now there are only three values for `Value type`, `Rational`, `Integer`, and `String`. There is no interpolation on the last one which means that in a timeline, all intermediate values between two keyframes will be preceding keyframe value. Integers are interpolated, but rounded to the nearest integer, with full interpolation available for Rationals.
 
 The modeler will be responsible for indicating which of the three choices apply to any given animatable property. There are clever ways to figure this out by examining the base type, but we'll leave that for a more advanced treatment. For now, let's put the relatively light burden on the modeler.
 
-Unfortunately our model of bridging won't support this mapping. That's because our only Bridgeable Entities are metamodel elements, Class, Attribute, etc. We don't have an `Attribute Value` metamodel element! That's because the population varies for many uses of the same model.
+As it stands, our model of bridging doesn't support this mapping. That's because our only Bridgeable Entities are metamodel elements, Class, Attribute, etc. We don't have an `Attribute Value` metamodel element! That's because the population varies for many uses of the same model.
 
-But we're talking about special values that are relevant only to a bridge usage in a specific system.
+We could add a subclass to Bridge Element called Mapped Attribute Value. The naming is important since we won't populate that class with every possible attribute value. We only populate it with those values that are mapped across one or more Bridges. In our service domain, then we could add instances of Mapped Attribute Value for the `rational`, `integer`, and `string` values. The updated bridge class diagram looks like this:
 
-And we also note that a value can only be associated when mapping an Attribute BE. (Possibly an Identifier Attribute BE as well, but not sure).
 
-So we can't just add `Attribute Value` as another type of BE. But here's what we can do...
+[[images/bridge-subsystem/tn-1-140.png]]
 
 
 Here are the tables the modeler must supply:
 
-[[images/bridge-subsystem/tn-1-140.png]]
+[[images/bridge-subsystem/tn-1-150.png]]
 
 
 
