@@ -158,7 +158,10 @@ So it should be enough for the modeler to simply declare a class to class mappin
 
 The implementation will be responsible for maintaining an unconditional correspondence among instance identifiers as required in a counterpart class mapping. This also means automatically creating and deleting instances. So the implementation will be responsible for binding the create and delete actions across the bridge.
 
-But this may put a further burden on the modeler since you can't just bind the primitive create and delete accessors. When an instance of Light is created in the client, that is probably performed by an [[Activity]] that does a bit of client specific housekeeping.
+We'll need to define an External Entity in the service domain that supplies the implicitly invoked create and delete actions. It will look like this:
+
+[[images/bridge-subsystem/tn-1-180.png]]
+
 
 
 
