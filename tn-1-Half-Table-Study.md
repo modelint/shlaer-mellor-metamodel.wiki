@@ -150,6 +150,12 @@ At runtime, whenever we create an instance of Light, Camera, or Shape, a corresp
 
 ## Run time mapping
 
+Here we have a classic counterpart class situation. In fact, multiple classes in the client domain map to the same class in the service domain. At runtime, the mapping will actually be among instances. How do we map instances? We correlate their identifier values. Which identifiers? That actually could be left to the implementation in the case where some class has more than one identifier since all identifiers must be equally valid from a modeling perspective. In general, the number one identifier will most likely be chosen.
+
+So it should be enough for the modeler to simply declare a class to class mapping using the following tables:
+
+[[images/bridge-subsystem/tn-1-170.png]]
+
 
 
 
