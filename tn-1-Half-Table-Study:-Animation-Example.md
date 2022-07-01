@@ -1,6 +1,6 @@
 _mint.sm-meta.system.tn.1 / Leon Starr / Version 0.3.0 / 22-6-30_
 
-This note explores the concepts first defined in [\[BB94\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#bb94-building-bridges-a-preliminary-report) to some real world as well as contrived modeling examples.
+This note explores the concepts first defined in Sally Shlaer's [\[BB94\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#bb94-building-bridges-a-preliminary-report) to some real world as well as contrived modeling examples.
 
 The purpose of this note is to discover a minimal set of metamodel elements necessary to support those concepts. We would like to boil down the minimal set of data necessary to specify both implicit and explicit bridging systematically.
 
