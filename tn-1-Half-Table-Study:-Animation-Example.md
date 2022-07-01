@@ -12,7 +12,7 @@ The purpose of this and subsequent studies exploring different examples is to fi
 
 ---
 
-We'll address the elevator application in a future study.
+We'll address the elevator application and other examples in a subsequent tech notes.
 
 In this note we begin with an animation system example. In this example, the application domain defines a stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed. A camera class might have a focus and zoom setting. Numerous other attributes exist, but this should be enough for our exercise.
 
