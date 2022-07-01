@@ -17,4 +17,4 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
-| 1   | [Half Table Study: Animation Example]() | Leon Starr | 2022-6-4 | 2022-6-30 | 0.3.0 | Wiki|
+| 1   | [Half Table Study: Animation Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example) | Leon Starr | 2022-6-4 | 2022-6-30 | 0.3.0 | Wiki|
