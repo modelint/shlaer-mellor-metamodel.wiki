@@ -16,9 +16,9 @@ We'll address the elevator application and other examples in subsequent tech not
 
 In this note we begin with an animation system example. In this example, the application domain defines a virtual theatre stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed. A camera class might have a focus and zoom setting. Numerous other attributes exist, but this should be enough for our exercise.
 
-The Scene Application domain defines the kinds of things that can be animated, their properties, and their various structural relationships, filters affixed to a camera, for example. The Scene Application will take on the role of a client domain with respect to an Animation service domain.
+The Scene Application domain defines the kinds of things that can be placed on the stage, their properties, and their various structural relationships, filters affixed to a camera, for example. The Scene Application will take on the role of a client domain with respect to an Animation domain playing the service role.
 
-The Animation domain views the world as a big set of parameters, a timeline and a series of keyframes. It doesn't know the difference between a light, camera, and a shape. This domain just sees property values varying over time. Here we see the two domains and a client service relationship.
+The Animation domain views the world as a big set of parameters, a timeline and a series of events in time where values are specified (not to be confused with model events). This domain doesn't know anything about the purpose or structural relationships between a light, camera, and a shape. This domain just sees independent property values varying over time. For all it cares, those properties could represent parameters in medical instrumentation. Here we see the two domains and a client service relationship.
 
 [[images/bridge-subsystem/tn-1-10.png]]
 
