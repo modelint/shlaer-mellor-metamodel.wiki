@@ -6,13 +6,15 @@ The goal is to discover the _minimum_ amount of information that the analyst/mod
 
 Consider an instance of elevator cabin in the elevator management domain (client) entering the state `MOVING` and a corresponding icon instance in the user interface domain (service) simultaneously changing its color to orange. We prefer not to require that the model provide actions to explicitly look up the icon identifier and trigger the color change. Instead, the cabin simply enters its state and goes about its business with no explicit announcement.
 
-The modeler does, however, need to specify that the cabin and icon are classes are counterparts and that certain states are mapped to certain color values. The MX (model execution) architecture is then free to supply whatever mechanisms are necessary to enable these mappings in an implementation. We don't want the modeler specifying implementation and at the same time we don't want the modeler to leave out key information about the application.
+The modeler does, however, need to specify that the cabin and icon are classes are counterparts and that certain states are mapped to certain color values. The MX (model execution) architecture is then free to supply whatever mechanisms are necessary to enable these mappings in an implementation. We don't want the modeler specifying implementation, but we also don't want the modeler to leave out key information about the application.
 
-The purpose of this and subsequent studies exploring different examples is to figure out how to do that systematically. We don't want the modeler to rig up an ad hoc specification for each desired mapping. Instead, we want to get ahead of the problem and define a wide variety, if not complete, set of implicit bridge options so that the modeler simply chooses from that set.
+The purpose of this and subsequent studies exploring different examples is to figure out how to thread that needle systematically. We don't want the modeler to rig up an ad hoc specification for each desired mapping. Instead, we want to get ahead of the problem and define a wide variety, if not complete, set of implicit bridge options so that the modeler simply chooses from a set of options and fills in some systematically composed tables. Future tooling could then automate the process to make it even easier by supplying a visual marking and mapping facility.
 
 ---
 
-We're going to start with an animation system example. In this example, the application domain defines a stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed. A camera class might have a focus and zoom setting. Numerous other attributes exist, but this should be enough for our exercise.
+We'll address the elevator application in a future study.
+
+In this note we begin with an animation system example. In this example, the application domain defines a stage where various objects with animatable properties can be positioned. A light source class, for example, might have attributes such as color temperature and intensity. A shape class could have its size and texture changed. A camera class might have a focus and zoom setting. Numerous other attributes exist, but this should be enough for our exercise.
 
 The Scene Application domain defines the kinds of things that can be animated, their properties, and their various structural relationships, filters affixed to a camera, for example. The Scene Application will take on the role of a client domain with respect to an Animation service domain.
 
