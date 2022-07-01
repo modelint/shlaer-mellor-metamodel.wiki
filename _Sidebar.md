@@ -11,7 +11,7 @@
 
 ### Technical Notes
 
-#### [1 Half Table Animation Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study)
+#### [1 Half Table Animation Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Animation-Example)
 
 ---
 
