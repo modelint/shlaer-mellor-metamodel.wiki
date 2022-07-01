@@ -2,7 +2,13 @@ _mint.sm-meta.system.tn.1 / Leon Starr / Version 0.3.0 / 22-6-30_
 
 This note explores the concepts first defined in Sally Shlaer's [\[BB94\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#bb94-building-bridges-a-preliminary-report) to some real world as well as contrived modeling examples.
 
-The purpose of this note is to discover a minimal set of metamodel elements necessary to support those concepts. We would like to boil down the minimal set of data necessary to specify both implicit and explicit bridging systematically.
+The goal is to discover the _minimum_ amount of information that the analyst/modeler must supply to define the required mappings from model elements of a client domain to corresponding model elements of a service domain. Implicit (declarative) mappings are preferred over explicit (procedural) mappings.
+
+Consider an instance of elevator cabin in the elevator management domain (client) entering the state `MOVING` and a corresponding icon instance in the user interface domain (service) simultaneously changing its color to orange. We prefer not to require that the model provide actions to explicitly look up the icon identifier and trigger the color change. Instead, the cabin simply enters its state and goes about its business with no explicit announcement.
+
+The modeler does, however, need to specify that the cabin and icon are classes are counterparts and that certain states are mapped to certain color values. The MX (model execution) architecture is then free to supply whatever mechanisms are necessary to enable these mappings in an implementation. We don't want the modeler specifying implementation and at the same time we don't want the modeler to leave out key information about the application.
+
+The purpose of this and subsequent studies exploring different examples is to figure out how to do that systematically. We don't want the modeler to rig up an ad hoc specification for each desired mapping. Instead, we want to get ahead of the problem and define a wide variety, if not complete, set of implicit bridge options so that the modeler simply chooses from that set.
 
 ---
 
