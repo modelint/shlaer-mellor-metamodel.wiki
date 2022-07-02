@@ -12,3 +12,4 @@ When the Transfer Assigner enters the state `Check for active floor service` it 
 
     UI.Cabin arrived( Shaft, direction: /R53/Cabin.Travel direction )
 
+To do this implicitly, we must map the state entry to, what exactly? For the physical interface, the UI might trigger an audible tone and illuminate an arrow pointing in the announced direction. It might do other things. Since we don't really know, the safest thing is to map state entry to the invocation of a client facing external entity operation.
