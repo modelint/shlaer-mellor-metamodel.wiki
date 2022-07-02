@@ -8,3 +8,7 @@ Here is a summary of the existing explicit bridging between our two domains:
 
 [[images/bridge-subsystem/tn-2-10.png]]
 
+When the Transfer Assigner enters the state `Check for active floor service` it invokes the following external entity operation:
+
+    UI.Cabin arrived( Shaft, direction: /R53/Cabin.Travel direction )
+
