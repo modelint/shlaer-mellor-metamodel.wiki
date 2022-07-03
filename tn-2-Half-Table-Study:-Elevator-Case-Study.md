@@ -76,3 +76,6 @@ Relationship R43 in the ELEV domain represents the current position of the Cabin
 
 Now R43 is formalized with a single referential attribute in the Cabin class.  Note `Cabin.Current floor {R43}` on the class diagram excerpted here:
 
+[[images/bridge-subsystem/tn-2-50.png]]
+
+
