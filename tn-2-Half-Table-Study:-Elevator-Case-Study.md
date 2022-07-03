@@ -70,5 +70,9 @@ But this one is crying out for an implicit bridging solution:
 
     ui-update-cabin-position
 
-First some explanation
+First some explanation.
+
+Relationship R43 in the ELEV domain represents the current position of the Cabin in terms of Floors. So the current position of a Cabin is either the Floor where it is waiting, or the most recently passed Floor threshold while it is moving. Each time a Floor is encountered, R43 is updated.
+
+Now R43 is formalized with a single referential attribute in the Cabin class.  Note `Cabin.Current floor {R43}` on the class diagram excerpted here:
 
