@@ -30,6 +30,9 @@ Now let's recast the UI operation invocation at the top to this:
 
     XFER.Cabin arrived( Floor: Destination floor, Service direction : /R53/Cabin.Travel direction )
 
+Not only did we replace `UI` with our new service facing entity `XFER`, but we also changed the parameters a bit. We're going to assume that the source ID is available to the EE via its proxy relationship with the Xfer class, so we dropped `Shaft`. And we supply the destination floor since that was an oversight in the original model.
+
+Now we need to think about how the modeler can specify the wiring between the two external entity operations.
 
 
 
