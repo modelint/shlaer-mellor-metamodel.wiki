@@ -16,4 +16,6 @@ When the Transfer Assigner enters the state `Check for active floor service` it 
 
 To do this implicitly, we must map the state entry to, what exactly? For the physical interface, the UI might trigger an audible tone and illuminate an arrow pointing in the announced direction. It might do other things. Unlike the Animation example in tn1, we don't have visibility into the components of the UI domain. It hasn't been modeled and it might never be. Though it certainly can be!
 
+The only thing we know for sure is that we should remove an mention of the UI from our application.
+
 For the moment though, we need to take a look at what we can map to on the service side. Here is a proposed client facing external entity:
