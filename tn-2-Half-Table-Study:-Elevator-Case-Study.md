@@ -2,7 +2,7 @@ _mint.sm-meta.system.tn.2 / Leon Starr / Version 0.1.0 / 22-7-1 in progress_
 
 Now let's take a look at some of the bridging requirements in the [Elevator Case Study](https://github.com/modelint/elevator/wiki).
 
-We will focus our attention on the bridge between the Elevator Management Application domain and the UI domain since it appears to be a target rich environment for implicit bridging.
+We will focus our attention on the bridge between the Elevator Management Application domain (ELEV) and the UI domain since it appears to be a target rich environment for implicit bridging.
 
 Here is a summary of the existing explicit bridging between our two domains:
 
@@ -10,19 +10,21 @@ Here is a summary of the existing explicit bridging between our two domains:
 
 We're going to take them one at a time and decide whether or not to use implicit bridging and to what extent. Then we will look at the information that the modeler must supply to provide a complete mapping.
 
+### Cabin arrived
+
 When the Transfer Assigner enters the state `Check for active floor service` it invokes the following external entity operation:
 
     UI.Cabin arrived( Shaft, direction: /R53/Cabin.Travel direction )
 
 To do this implicitly, we must map the state entry to, what exactly? For the physical interface, the UI might trigger an audible tone and illuminate an arrow pointing in the announced direction. It might do other things. Unlike the Animation example in tn1, we don't have visibility into the components of the UI domain. It hasn't been modeled and it might never be. Though it certainly can be!
 
-The only thing we know for sure is that we should remove an mention of the UI from our application.
+The only thing we know for sure is that we should remove an mention of the UI from our ELEV domain.
 
 For the moment though, we need to take a look at what we can map to on the service side. Here is a proposed client facing external entity:
 
 [[images/bridge-subsystem/tn-2-20.png]]
 
-Now let's recast the external entity in the Elevator Application along the lines of Andrew's scheme explained in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
+Now let's recast the external entity in the ELEV domain along the lines of the scheme detailed in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
 
 [[images/bridge-subsystem/tn-2-30.png]]
 
@@ -59,4 +61,14 @@ The XFER EE is a proxy for the Transfer class, so it has access to the invoking 
 This is the tricky bit since we need to set up a value mapping similar to the Mapped Attribute Value solution in tn1. We could add a new Bridgeable Entity subclass and call it Mapped Parameter Value. The modeler would have to fill in a table as shown:
 
 [[images/bridge-subsystem/tn-2-40.png]]
+
+Most of the other service facing announcements from the ELEV domain are simpler cases of what we just described.
+
+### Update cabin position
+
+But this one is crying out for an implicit bridging solution:
+
+    ui-update-cabin-position
+
+First some explanation
 
