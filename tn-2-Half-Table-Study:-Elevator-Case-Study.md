@@ -46,9 +46,17 @@ Now we need to fill in the following values in the wired service facing operatio
 * Source
 * Event data
 
-#### EE identity
+#### What happened
+
+Here we just use the name of the service facing ee operation, `Cabin arrived`. Let's say that this is available as `<opname>`.
+
+#### Source
 
 The XFER EE is a proxy for the Transfer class, so it has access to the invoking instance's identifier value, let's say as `<id>`.  (We'll need to show this proxy relationship in the bridge subsystem class model).
+
+#### Event data
+
+This is the tricky bit since we need to set up a value mapping similar to the Mapped Attribute Value solution in tn1. We could add a new Bridgeable Entity subclass and call it Mapped Parameter Value. The modeler would have to fill in a table as shown:
 
 
 
