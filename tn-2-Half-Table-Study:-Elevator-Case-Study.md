@@ -8,8 +8,12 @@ Here is a summary of the existing explicit bridging between our two domains:
 
 [[images/bridge-subsystem/tn-2-10.png]]
 
+We're going to take them one at a time and decide whether or not to use implicit bridging and to what extent. Then we will look at the information that the modeler must supply to provide a complete mapping.
+
 When the Transfer Assigner enters the state `Check for active floor service` it invokes the following external entity operation:
 
     UI.Cabin arrived( Shaft, direction: /R53/Cabin.Travel direction )
 
-To do this implicitly, we must map the state entry to, what exactly? For the physical interface, the UI might trigger an audible tone and illuminate an arrow pointing in the announced direction. It might do other things. Since we don't really know, the safest thing is to map state entry to the invocation of a client facing external entity operation.
+To do this implicitly, we must map the state entry to, what exactly? For the physical interface, the UI might trigger an audible tone and illuminate an arrow pointing in the announced direction. It might do other things. Unlike the Animation example in tn1, we don't have visibility into the components of the UI domain. It hasn't been modeled and it might never be. Though it certainly can be!
+
+For the moment though, we need to take a look at what we can map to on the service side. Here is a proposed client facing external entity:
