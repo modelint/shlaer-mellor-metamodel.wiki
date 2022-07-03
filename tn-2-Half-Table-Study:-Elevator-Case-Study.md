@@ -34,5 +34,15 @@ Not only did we replace `UI` with our new service facing entity `XFER`, but we a
 
 Now we need to think about how the modeler can specify the wiring between the two external entity operations.
 
+The identifier of Transfer is its Shaft ID and let's say that transfer `S1` invokes the service facing operation of its proxy EE (external entity) with the following values:
+
+    Cabin arrived( Floor: 4, Service direction: up )
+
+Note that the above is not Scrall since literal values are not legal. But we do need to examine the actual values `4` and `up` for this study.
+
+#### EE identity
+
+The XFER EE is a proxy for the Transfer class, so it has access to the invoking instance's identifier value, let's say as `<id>`.  (We'll need to show this proxy relationship in the bridge subsystem class model).
+
 
 
