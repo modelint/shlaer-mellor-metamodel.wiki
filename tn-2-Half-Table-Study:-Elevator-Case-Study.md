@@ -74,8 +74,13 @@ First some explanation.
 
 Relationship R43 in the ELEV domain represents the current position of the Cabin in terms of Floors. So the current position of a Cabin is either the Floor where it is waiting, or the most recently passed Floor threshold while it is moving. Each time a Floor is encountered, R43 is updated.
 
-Now R43 is formalized with a single referential attribute in the Cabin class.  Note `Cabin.Current floor {R43}` on the class diagram excerpted here:
+Now R43 is formalized with a single referential attribute in the Cabin class. Note `Cabin.Current floor {R43}` on the class diagram excerpted here:
 
 [[images/bridge-subsystem/tn-2-50.png]]
+
+When the Transport (TRANS) domain determines that a floor has been encountered, `Stop` in TRANS terminology, the `Update location` domain operation is invoked in the ELEV domain.
+This, in turn calls the `Cabin.Update location` method which updates R43. This same method invoke the `UI.Update cabin position` EE operation.
+
+So that's quite the thread of invocations with no purpose other than to update the cabin location. And we haven't even considered the mapping from the SIO domain to the TRANS domain since, surely, the SIO domain is really the first to detect the floor crossing. But let's ignore SIO for the moment and just focus on the TRANS-ELEV-UI thread.
 
 
