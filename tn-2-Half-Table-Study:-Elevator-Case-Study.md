@@ -85,5 +85,7 @@ So that's quite the thread of invocations with no purpose other than to update t
 
 Let's get started with the part of the thread from the TRANS to the EV domain.
 
+Let's define an EE for our Cabin named CABIN and give it an ingress operation.
+
 
 
