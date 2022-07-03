@@ -58,5 +58,5 @@ The XFER EE is a proxy for the Transfer class, so it has access to the invoking 
 
 This is the tricky bit since we need to set up a value mapping similar to the Mapped Attribute Value solution in tn1. We could add a new Bridgeable Entity subclass and call it Mapped Parameter Value. The modeler would have to fill in a table as shown:
 
-
+[[images/bridge-subsystem/tn-2-40.png]]
 
