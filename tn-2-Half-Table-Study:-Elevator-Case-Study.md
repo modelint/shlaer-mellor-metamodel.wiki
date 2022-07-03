@@ -40,6 +40,12 @@ The identifier of Transfer is its Shaft ID and let's say that transfer `S1` invo
 
 Note that the above is not Scrall since literal values are not legal. But we do need to examine the actual values `4` and `up` for this study.
 
+Now we need to fill in the following values in the wired service facing operation:
+
+* What happened
+* Source
+* Event data
+
 #### EE identity
 
 The XFER EE is a proxy for the Transfer class, so it has access to the invoking instance's identifier value, let's say as `<id>`.  (We'll need to show this proxy relationship in the bridge subsystem class model).
