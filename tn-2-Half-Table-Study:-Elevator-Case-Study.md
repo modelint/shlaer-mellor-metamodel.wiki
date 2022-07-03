@@ -26,5 +26,10 @@ Now let's recast the external entity in the Elevator Application along the lines
 
 [[images/bridge-subsystem/tn-2-30.png]]
 
+Now let's recast the UI operation invocation at the top to this:
+
+    XFER.Cabin arrived( Floor: Destination floor, Service direction : /R53/Cabin.Travel direction )
+
+
 
 
