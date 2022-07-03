@@ -83,4 +83,7 @@ This, in turn calls the `Cabin.Update location` method which updates R43. This s
 
 So that's quite the thread of invocations with no purpose other than to update the cabin location. And we haven't even considered the mapping from the SIO domain to the TRANS domain since, surely, the SIO domain is really the first to detect the floor crossing. But let's ignore SIO for the moment and just focus on the TRANS-ELEV-UI thread.
 
+Let's get started with the part of the thread from the TRANS to the EV domain.
+
+
 
