@@ -24,4 +24,7 @@ For the moment though, we need to take a look at what we can map to on the servi
 
 Now let's recast the external entity in the Elevator Application along the lines of Andrew's scheme explained in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
 
+[[images/bridge-subsystem/tn-2-30.png]]
+
+
 
