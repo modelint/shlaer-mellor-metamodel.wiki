@@ -91,5 +91,7 @@ We start by defining two external entity operations that need to be wired togeth
 
 In the TRANS domain a Load moves along an Axis and passes a numbered Stop. Each Shaft Level (Floor/Shaft intersection) in the ELEV domain corresponds to a Stop. And each Cabin in the ELEV domain corresponds to some Load in the TRANS domain.
 
+We'll assume that we have modeled the ability to wire a client facing ee operation to a service facing ee operation in separate domains. The problem is in mapping the parameter values.
+
 
 
