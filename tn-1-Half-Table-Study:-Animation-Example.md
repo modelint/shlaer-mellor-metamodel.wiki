@@ -168,7 +168,7 @@ The implementation will be responsible for maintaining an unconditional correspo
 
 We'll need to define an External Entity in the service domain that supplies the implicitly invoked create and delete actions. It will look like this:
 
-[[images/bridge-subsystem/tn-1-80.png]]
+[[images/bridge-subsystem/tn-1-180.png]]
 
 
 
