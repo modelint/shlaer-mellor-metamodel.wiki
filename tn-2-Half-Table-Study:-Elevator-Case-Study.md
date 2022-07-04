@@ -95,6 +95,6 @@ We'll assume that we have modeled the ability to wire a client facing ee operati
 
 We'll also assume that we've modeled the proxy relationships from EE to class in each domain so that we don't need to explicitly supply the Load ID or the Cabin (Shaft ID) as parameter values. This means that when a `Passed stop` ee operation is invoked, we have an associated Load instance reference, and therefore Load.ID value, available.
 
-We can use the Load ID to look up the associated Cabin if we do the following as explained in tn1.
+We can use the Load ID to look up the associated Cabin if we do the following as explained in [tn 1](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example).
 
 
