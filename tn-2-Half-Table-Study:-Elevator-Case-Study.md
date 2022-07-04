@@ -89,6 +89,7 @@ We start by defining two external entity operations that need to be wired togeth
 
 [[images/bridge-subsystem/tn-2-60.png]]
 
+In the TRANS domain a Load moves along an Axis and passes a numbered Stop. Each Shaft Level (Floor/Shaft intersection) in the ELEV domain corresponds to a Stop. And each Cabin in the ELEV domain corresponds to some Load in the TRANS domain.
 
 
 
