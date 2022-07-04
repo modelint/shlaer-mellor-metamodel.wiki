@@ -107,4 +107,6 @@ For these tables to be generated, the modeler must specify the class counterpart
 
 [[images/bridge-subsystem/tn-2-80.png]]
 
+Now we just need some way to know that the Stop parameter 
+
 
