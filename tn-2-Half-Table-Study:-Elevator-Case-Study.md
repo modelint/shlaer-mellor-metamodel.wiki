@@ -103,4 +103,8 @@ Cabins and Loads are not created dynamically in the Elevator Case Study. All Loa
 
 [[images/bridge-subsystem/tn-2-70.png]]
 
+To cause this table to be generated, the modeler must specify a join point as follows:
+
+[[images/bridge-subsystem/tn-2-80.png]]
+
 
