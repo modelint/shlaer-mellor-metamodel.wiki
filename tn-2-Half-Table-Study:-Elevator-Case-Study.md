@@ -101,3 +101,6 @@ In case this wasn't covered adequately in tn1 (and it most likely wasn't), where
 
 Cabins and Loads are not created dynamically in the Elevator Case Study. All Load and Cabin instances, as well as all physical instances are supplied during initialization. This means that the correspondences must also be supplied. The modeler will need to fill in a table, then, like the following:
 
+[[images/bridge-subsystem/tn-2-70.png]]
+
+
