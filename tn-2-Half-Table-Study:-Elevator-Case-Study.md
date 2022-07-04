@@ -93,5 +93,6 @@ In the TRANS domain a Load moves along an Axis and passes a numbered Stop. Each 
 
 We'll assume that we have modeled the ability to wire a client facing ee operation to a service facing ee operation in separate domains. The problem is in mapping the parameter values.
 
+We'll also assume that we've modeled the proxy relationships from EE to class in each domain so that we don't need to explicitly supply the Load ID or the Cabin (Shaft ID) as parameter values.
 
 
