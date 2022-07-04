@@ -97,4 +97,7 @@ We'll also assume that we've modeled the proxy relationships from EE to class in
 
 We can use the Load ID to look up the associated Cabin if we do the following as explained in [tn 1](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example).
 
+In case this wasn't covered adequately in tn1 (and it most likely wasn't), where do we get these instance correspondence tables?
+
+Cabins and Loads are not created dynamically in the Elevator Case Study. All Load and Cabin instances, as well as all physical instances are supplied during initialization. This means that the correspondences must also be supplied. The modeler will need to fill in a table, then, like the following:
 
