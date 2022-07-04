@@ -107,6 +107,6 @@ For these tables to be generated, the modeler must specify the class counterpart
 
 [[images/bridge-subsystem/tn-2-80.png]]
 
-Now we just need some way to know that the Stop parameter 
+Now we just need some way to know that the parameter in the `Passed stop` operation is implicitly mapped. If we know this is the case, then we know that we need to do an implicit table lookup to get the value for a wired parameter in the ingress operation.
 
 
