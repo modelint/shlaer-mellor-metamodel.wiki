@@ -14,10 +14,10 @@ One domain will initiate creation and usually deletion as well. The other domain
 
 From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
 
-An EE named LIGHT is defined as a proxy for the Light class. An operation named Create( Housing: Housing ID, Source: Source ID, Intensity: Intensity Level, Color: Color Temp ) and another just named Create() which uses default values is declared on that EE. Action language required to create the Light instance is written. In the simplest case it would just be:
+An EE named LIGHT is defined as a proxy for the Light class with the following egress operation defined:
 
-    *Light( in.Intensity, in.Color ) &R1 Housing( ID:in.Housing ) &R2 Source( ID:in.Source ) // Create with supplied values
-    *Light() // use default values specified on model or type defaults
+    Create( Housing: Housing ID, Source: Source ID, Intensity: Intensity Level, Color: Color Temp )
+        *Light( in.Intensity, in.Color ) &R1 Housing( ID:in.Housing ) &R2 Source( ID:in.Source ) // Create with supplied values
 
 In fact, whether or not an EE is defined or not does not matter. But when the create action is performed, the resulting Light instance reference is made
 
