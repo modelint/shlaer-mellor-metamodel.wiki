@@ -14,7 +14,7 @@ One domain will initiate creation and usually deletion as well. The other domain
 
 From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
 
-An EE named LIGHT is defined as a proxy for the Light class with the following egress operation defined:
+An EE named LIGHT is defined as a proxy for the Light class with the following ingress operation defined:
 
     Create( Housing: Housing ID, Source: Source ID, Intensity: Intensity Level, Color: Color Temp )
         *Light( in.Intensity, in.Color ) &R1 Housing( ID:in.Housing ) &R2 Source( ID:in.Source ) // Create with supplied values
