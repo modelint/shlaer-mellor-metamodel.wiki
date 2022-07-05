@@ -14,8 +14,12 @@ The modeler must define join points to map the create and delete activities as E
 
 An EE named LIGHT is defined as a proxy for the Light class. An operation named Create( Intensity: Intensity Level, Color: Color Temp ) and another just named Create() which uses default values is declared on that EE. Action language required to create the Light instance is written. In the simplest case it would just be:
 
-    * Light( in.Intensity, in.Color ) // Create with supplied values
-    * Light() // use default values specified on model or type defaults
+    *Light( in.Intensity, in.Color ) // Create with supplied values
+    *Light() // use default values specified on model or type defaults
+
+No explicit invocations of the service create actions in the action language are necessary as they are implied. But the modeler must specify two join points, one for each create action.
+
+The modeler must also specify a proxy EE for the Actor class, most likely named ACTOR. On this EE there must also be a Create operation and, ideally only one. It would simply be named Create().
 
 
  The MX domain must ensure that create and delete actions are mapped such that if an instance of one of the mapped classes is created in one domain, its corresponding instance is created in the other domain. Delete works similarly.
