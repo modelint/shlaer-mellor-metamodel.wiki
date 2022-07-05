@@ -115,6 +115,8 @@ We can see that we are in fact announcing an instance of Stop, identified by its
 
 [[images/bridge-subsystem/tn-2-100.png]]
 
+We do need to ensure that the bridge subsystem class diagram is updated to show how EE's and EE params are wired together. Note that these are not join points themselves. We only join metamodel elements and we don't consider an EE parameter to be a metamodel element. It is part of are bridge wiring scheme.
+
 Now it is a matter of mapping the EE operation invocation source and target and then mapping the two instance references.
 
 We have an join point established for the Cabin—Load class counterparts. This means we have a generated instance correlation table filled in during initialization (for this system). This table is consulted to map the invoking Load instances to the target Cabin instance.
