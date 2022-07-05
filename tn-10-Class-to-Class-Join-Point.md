@@ -21,6 +21,8 @@ No explicit invocations of the service create actions in the action language are
 
 The modeler must also specify a proxy EE for the Actor class, most likely named ACTOR. On this EE there must also be a Create operation and, ideally only one. It would simply be named Create().
 
+When a create action (not operation) is invoked on a counterpart class in a service domain, the correspondence table is updated.
+
 
  The MX domain must ensure that create and delete actions are mapped such that if an instance of one of the mapped classes is created in one domain, its corresponding instance is created in the other domain. Delete works similarly.
 
