@@ -119,5 +119,9 @@ We have an join point established for the Cabin—Load class counterparts. This 
 
 Similarly we have a join point established for the Shaft Level-Stop class counterparts. The associated instance correlation table, also filled in at initialization, is consulted to map the parameter values.
 
-Now all that's left is to write the action performed by the ingress operation on the client side.
+Now all that's left is to write the action performed by the ingress operation on the client side. It could be something like this:
+
+    &R43 in.Shaft level
+
+We haven't continued the thread into the UI domain yet.
 
