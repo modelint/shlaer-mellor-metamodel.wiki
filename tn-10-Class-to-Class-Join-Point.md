@@ -12,6 +12,11 @@ If instances of the mapped classes are created and deleted during runtime, the t
 
 The modeler must define join points to map the create and delete activities as EE operations. From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
 
+An EE named LIGHT is defined as a proxy for the Light class. An operation named Create( Intensity: Intensity Level, Color: Color Temp ) and another just named Create() which uses default values is declared on that EE. Action language required to create the Light instance is written. In the simplest case it would just be:
+
+    * Light( in.Intensity, in.Color ) // Create with supplied values
+    * Light() // use default values specified on model or type defaults
+
 
  The MX domain must ensure that create and delete actions are mapped such that if an instance of one of the mapped classes is created in one domain, its corresponding instance is created in the other domain. Delete works similarly.
 
