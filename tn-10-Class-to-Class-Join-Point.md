@@ -10,12 +10,16 @@ If a system is initialized with a static population, that table is filled in dur
 
 If instances of the mapped classes are created and deleted during runtime, the table is typically empty initially.
 
-The modeler must define join points to map the create and delete activities as EE operations. From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
+One domain will initiate creation and usually deletion as well. The other domain must supply an EE operation to be invoked whenever creation or deletion is initiated in the other domain. The MX domain is responsible for ensuring that an initiated create or delete triggers the associated EE operation.
 
-An EE named LIGHT is defined as a proxy for the Light class. An operation named Create( Intensity: Intensity Level, Color: Color Temp ) and another just named Create() which uses default values is declared on that EE. Action language required to create the Light instance is written. In the simplest case it would just be:
+From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
 
-    *Light( in.Intensity, in.Color ) // Create with supplied values
+An EE named LIGHT is defined as a proxy for the Light class. An operation named Create( Housing: Housing ID, Source: Source ID, Intensity: Intensity Level, Color: Color Temp ) and another just named Create() which uses default values is declared on that EE. Action language required to create the Light instance is written. In the simplest case it would just be:
+
+    *Light( in.Intensity, in.Color ) &R1 Housing( ID:in.Housing ) &R2 Source( ID:in.Source ) // Create with supplied values
     *Light() // use default values specified on model or type defaults
+
+In fact, whether or not an EE is defined or not does not matter. But when the create action is performed, the resulting Light instance reference is made
 
 No explicit invocations of the service create actions in the action language are necessary as they are implied. But the modeler must specify two join points, one for each create action.
 
