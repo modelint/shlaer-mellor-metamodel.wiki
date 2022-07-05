@@ -111,4 +111,6 @@ Now we just need some way to know that the parameter in the `Passed stop` operat
 
 [[images/bridge-subsystem/tn-2-90.png]]
 
+We can see that we are in fact announcing an instance of Stop, identified by its instance reference `Stop[(ID:5), (Load:L9)]' which must be translated to an instance of Shaft Level. Rather than 
+
 
