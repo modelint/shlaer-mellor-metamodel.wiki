@@ -19,3 +19,4 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
 | 1   | [Half Table Study: Animation Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example) | Leon Starr | 2022-6-4 | 2022-7-1 | 0.3.1 | Wiki|
 | 2   | [Half Table Study: Elevator Case Study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-2-Half-Table-Study:-Elevator-Case-Study) | Leon Starr | 2022-7-1 | 2022-7-5 | 0.2.0 | Wiki|
+| 3   | [Half Table Study: Signal IO MTC Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example) | Leon Starr | 2022-7-1 | 2022-7-5 | 0.1.0 in progress | Wiki| 
