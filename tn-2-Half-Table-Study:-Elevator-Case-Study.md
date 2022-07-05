@@ -123,5 +123,7 @@ Now all that's left is to write the action performed by the ingress operation on
 
     &R43 in.Shaft level
 
+Since the incoming parameter is a Shaft Level instance reference and since we presumably supplied a complete instance population, we don't need to do any selection and verification before performing the link. `in.Shaft level` refers to an existing Shaft Level instance, so the one action is all we need.
+
 We haven't continued the thread into the UI domain yet.
 
