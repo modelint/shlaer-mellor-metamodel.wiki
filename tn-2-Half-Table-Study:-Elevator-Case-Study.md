@@ -115,4 +115,9 @@ We can see that we are in fact announcing an instance of Stop, identified by its
 
 Now it is a matter of mapping the EE operation invocation source and target and then mapping the two instance references.
 
+We have an join point established for the Cabin—Load class counterparts. This means we have a generated instance correlation table filled in during initialization (for this system). This table is consulted to map the invoking Load instances to the target Cabin instance.
+
+Similarly we have a join point established for the Shaft Level-Stop class counterparts. The associated instance correlation table, also filled in at initialization, is consulted to map the parameter values.
+
+Now all that's left is to write the action performed by the ingress operation on the client side.
 
