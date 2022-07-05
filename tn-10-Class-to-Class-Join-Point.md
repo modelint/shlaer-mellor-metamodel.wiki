@@ -19,7 +19,7 @@ An EE named LIGHT is defined as a proxy for the Light class with the following i
     Create( Housing: Housing ID, Source: Source ID, Intensity: Intensity Level, Color: Color Temp )
         *Light( in.Intensity, in.Color ) &R1 Housing( ID:in.Housing ) &R2 Source( ID:in.Source ) // Create with supplied values
 
-In fact, whether or not an EE is defined or not does not matter. But when the create action, `*Light...` is performed, the resulting Light instance reference is made
+In fact, whether or not an EE is defined or not does not matter. But when the create action, `*Light...` is performed, the resulting Light instance reference is made available to a linked EE ingress operation in the other domain.
 
 No explicit invocations of the service create actions in the action language are necessary as they are implied. But the modeler must specify two join points, one for each create action.
 
