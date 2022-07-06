@@ -2,7 +2,7 @@ _mint.sm-meta.system.tn.10 / Leon Starr / Version 0.1.0 in progress / 22-7-5_
 
 ### Concept
 
-Our focus here is on the Class to Class implicit bridge. One or more classes in a client domain are mapped to a single class in a service domain.
+Our focus here is on the Class to Class implicit bridge. One or more classes in a client domain are mapped to a single class in a service domain. We would like to know the minimum information supplied by the modeler as well as the responsibilities imposed on the MX (model execution) domain.
 
 ### 
 
