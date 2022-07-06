@@ -22,20 +22,18 @@ If a system is initialized with a static population, that table is filled in dur
 
 If instances of the mapped classes are created and deleted during runtime, the instance correspondence table is typically empty initially.
 
-One domain will initiate creation and usually deletion as well. The other domain must supply an EE operation to be invoked whenever creation or deletion is initiated in the other domain. The MX domain is responsible for ensuring that an initiated create or delete triggers the associated EE operation.
+One domain will initiate creation and usually deletion as well. The other domain must supply an EE operation to be invoked whenever a creation or deletion action (regardless of context) is initiated in the other domain. The MX domain is responsible for ensuring that an initiated create or delete triggers the associated EE operation.
 
 From the Animation example consider the creation of a Light instance in the Scene Application client domain and its corresponding Actor in the Animation service domain.
 
-An EE named LIGHT is defined as a proxy for the Light class with the following ingress operation defined:
+An EE named LIGHT is defined as a proxy for the Light class with the following ingress operation (via the user interface domain) defined:
 
     Create( Housing: Housing ID, Source: Source ID, Intensity: Intensity Level, Color: Color Temp )
         *Light( in.Intensity, in.Color ) &R1 Housing( ID:in.Housing ) &R2 Source( ID:in.Source ) // Create with supplied values
 
-In fact, whether or not an EE is defined or not does not matter. But when the create action, `*Light...` is performed, the resulting Light instance reference is made available to a linked EE ingress operation in the other domain.
+In fact, whether or not an EE is defined or not does not matter. But when the create action, `*Light...` is performed, the resulting Light instance reference is made available to a linked EE ingress operation in the Animation service domain.
 
-No explicit invocations of the service create actions in the action language are necessary as they are implied. But the modeler must specify two join points, one for each create action.
-
-The modeler must also specify a proxy EE for the Actor class, most likely named ACTOR. On this EE there must also be a Create operation and, ideally only one. It would simply be named Create().
+No explicit invocations of the service create EE ingress operations are necessary. These operations will be implicitly invoked whenever as a consequence of the create action in the client domain. But the modeler must also specify a proxy EE for the Actor class, most likely named ACTOR. On this EE there must also be a Create operation and, ideally only one. Most importantly, this EE operation must be designated as the implicitly invoked create operation associated with the class-class mapping.
 
 When a create action (not operation) is invoked on a counterpart class in a service domain, the correspondence table is updated.
 
