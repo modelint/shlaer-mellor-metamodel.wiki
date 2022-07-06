@@ -6,7 +6,7 @@ Our focus here is on the Class to Class implicit bridge. One or more classes in 
 
 ### Example 1: Animation case study
 
-This case study is described in tn1.
+This case study is described in [tn1](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example), but here's an excerpt showing two classes from the Scene domain (client) that map to one class in the Animation (service) domain.
 
 The modeler specifies a join point that maps the classes.
 
