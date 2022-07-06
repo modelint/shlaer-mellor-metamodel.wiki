@@ -35,9 +35,4 @@ In fact, whether or not an EE is defined or not does not matter. But when the cr
 
 No explicit invocations of the service create EE ingress operations are necessary. These operations will be implicitly invoked whenever as a consequence of the create action in the client domain. But the modeler must also specify a proxy EE for the Actor class, most likely named ACTOR. On this EE there must also be a Create operation and, ideally only one. Most importantly, this EE operation must be designated as the implicitly invoked create operation associated with the class-class mapping.
 
-When a create action (not operation) is invoked on a counterpart class in a service domain, the correspondence table is updated.
-
-
- The MX domain must ensure that create and delete actions are mapped such that if an instance of one of the mapped classes is created in one domain, its corresponding instance is created in the other domain. Delete works similarly.
-
-The modeler is responsible for providing create and delete activities in each domain and then correlating them.
+When the designated EE operation is invoked, the MX maintained instance to instance correspondence table is updated.
