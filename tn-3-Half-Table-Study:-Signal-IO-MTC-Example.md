@@ -18,5 +18,7 @@ Next we introduce two additional subclasses of Bridgeable Entity (BE) so that we
 
 As usual, the modeler is responsible for selecting the Join Points and mapping them. Mapped Parameter Value is similar to Mapped Attribute Value introduced in tn1. Once again, the values are really just type selector operations which, in this case, are defined on the Boolean type.
 
+### Start and Stop Monitoring
 
+We are going to recast this example similarly. In [MTC] A `Start monitoring` a signal to an EE in the client is mapped to an event specification in the service and instances of Injector in the client are mapped to instances of `Conversion Group` in the service.
 
