@@ -8,3 +8,13 @@ In our Lubrication client domain we have an Injector class and we need to comman
 
 Instead of defining an SIO external entity in the client domain, we will use the class proxy approach defined in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging) and define an INJECTOR EE instead. The start and stop operations will be considered EE egress operations. We must then map them to some element in the SIO domain.
 
+Here are the redefined external entities and their operations on each side of the bridge.
+
+[[images/bridge-subsystem/tn-3-10.png]]
+
+Next we introduce two additional subclasses of Bridgeable Entity (BE) so that we can define our Join Points.
+
+[[images/bridge-subsystem/tn-3-20.png]]
+
+
+
