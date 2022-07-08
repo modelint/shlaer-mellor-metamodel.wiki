@@ -22,3 +22,5 @@ As usual, the modeler is responsible for selecting the Join Points and mapping t
 
 We are going to recast this example similarly. In [MTC] A `Start monitoring` a signal to an EE in the client is mapped to an event specification in the service and instances of Injector in the client are mapped to instances of `Conversion Group` in the service.
 
+We'll start by defining the instance mapping and then move on to the signaling.
+
