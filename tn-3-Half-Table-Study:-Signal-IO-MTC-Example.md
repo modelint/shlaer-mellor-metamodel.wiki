@@ -51,4 +51,6 @@ We also need to map the Injector and Continuous Input Point classes and instance
 
 [[images/bridge-subsystem/tn-3-70.png]]
 
+We now need to think about the actions. When a read action is invoked on the Injector.Pressure attribute, anywhere in the Lubrication domain, we need to have it obtain its value from a corresponding Continuous Input Point.Value value.
+
 
