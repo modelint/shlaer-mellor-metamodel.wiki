@@ -31,4 +31,9 @@ We add an EE for the SIO Conversion Group class named CGROUP. And then, instead 
 
 [[images/bridge-subsystem/tn-3-40.png]]
 
+The next step is to define the ee operations on the service side.
+
+[[images/bridge-subsystem/tn-3-50.png]]
+
+
 
