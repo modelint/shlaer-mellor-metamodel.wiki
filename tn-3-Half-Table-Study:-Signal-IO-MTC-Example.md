@@ -45,5 +45,5 @@ We want to ensure that when the client reads Inject.Pressure it gets the current
 
 Here we need to map a one or more client attributes to the same attribute in the service domain. We did something similar in tn1 with the Animation example. Here are the attribute to attribute join points:
 
-
+[[images/bridge-subsystem/tn-3-60.png]]
 
