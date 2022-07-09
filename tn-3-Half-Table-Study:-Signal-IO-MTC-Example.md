@@ -1,4 +1,4 @@
-_mint.sm-meta.system.tn.3 / Leon Starr / Version 0.1.0 in progress / 22-7-7_
+_mint.sm-meta.system.tn.3 / Leon Starr / Version 0.1.0 in progress / 22-7-8_
 
 Chapter eight of [\[MTC\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mtc-models-to-code-leon-starr-andrew-mangogna-stephen-mellor) examines bridging necessary to suppor the auto lubrication example. In this note we will re-examine some of that bridging in the context of our bridge subsystem work.
 
@@ -27,8 +27,13 @@ But we're not done yet since an invocation of either of the client's EE operatio
 
 We are going to recast this example similarly. In [MTC] A `Start monitoring` a signal to an EE in the client is mapped to an event specification in the service and instances of Injector in the client are mapped to instances of `Conversion Group` in the service.
 
-We'll start by defining the instance mapping and then move on to the signaling.
+We add an EE for the SIO Conversion Group class named CGROUP. And then, instead of mapping signals to event specifications as we did in [MTC], we simply map EE operations together on both sides.
 
 [[images/bridge-subsystem/tn-3-40.png]]
+
+The next step is to define the ee operations on the service side.
+
+[[images/bridge-subsystem/tn-3-50.png]]
+
 
 
