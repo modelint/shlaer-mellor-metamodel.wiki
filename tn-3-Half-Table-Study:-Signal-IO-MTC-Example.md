@@ -47,3 +47,8 @@ Here we need to map a one or more client attributes to the same attribute in the
 
 [[images/bridge-subsystem/tn-3-60.png]]
 
+We also need to map the Injector and Continuous Input Point classes and instances. Nothing new here, but here are the tables:
+
+[[images/bridge-subsystem/tn-3-70.png]]
+
+
