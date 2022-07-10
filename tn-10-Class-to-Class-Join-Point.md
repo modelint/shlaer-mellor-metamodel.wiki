@@ -1,4 +1,4 @@
-_mint.sm-meta.system.tn.10 / Leon Starr / Version 0.1.0 in progress / 22-7-6_
+_mint.sm-meta.system.tn.10 / Leon Starr / Version 0.2.0 / 22-7-10_
 
 ### Concept
 
@@ -36,3 +36,7 @@ In fact, whether or not an EE is defined or not does not matter. But when the cr
 No explicit invocations of the service create EE ingress operations are necessary. These operations will be implicitly invoked whenever as a consequence of the create action in the client domain. But the modeler must also specify a proxy EE for the Actor class, most likely named ACTOR. On this EE there must also be a Create operation and, ideally only one. Most importantly, this EE operation must be designated as the implicitly invoked create operation associated with the class-class mapping.
 
 When the designated EE operation is invoked, the MX maintained instance to instance correspondence table is updated.
+
+### Actions and Join Points
+
+We note that a class BE has two actions associated with it, create and delete. As a Join Point, a decision must be made for each of these actions as to whether it is explicitly or implicitly defined.
