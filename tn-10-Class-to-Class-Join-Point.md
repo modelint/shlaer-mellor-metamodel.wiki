@@ -41,4 +41,6 @@ When the designated EE operation is invoked, the MX maintained instance to insta
 
 We note that a class BE has two bridgeable actions associated with it, create and delete. As a Join Point, a decision must be made for each of these actions as to whether it is mapped implicitly or explicitly.
 
-In our example, both create and delete actions are each mapped implicitly on the client side. This means that we don't need to invoke an EE operation in our action language on the client side for these two actions when they are applied to the Join Point BE.
+In our example, both create and delete actions are each mapped implicitly on the client side. This means that we don't need to invoke an EE operation in our action language on the client side for these two actions when they are applied to the Join Point BE. But we do need to register each action as being implicitly mapped. An action that is implicitly mapped is used in any Activity of its Domain as normal without any special adornment.
+
+If an action is explicitly mapped, it is replaced with an EE operation. Rather than call the action directly, an EE operation is invoked which is itself mapped.
