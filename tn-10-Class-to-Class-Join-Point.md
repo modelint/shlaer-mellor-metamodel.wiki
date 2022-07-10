@@ -39,4 +39,6 @@ When the designated EE operation is invoked, the MX maintained instance to insta
 
 ### Actions and Join Points
 
-We note that a class BE has two actions associated with it, create and delete. As a Join Point, a decision must be made for each of these actions as to whether it is explicitly or implicitly defined.
+We note that a class BE has two bridgeable actions associated with it, create and delete. As a Join Point, a decision must be made for each of these actions as to whether it is mapped implicitly or explicitly.
+
+In our example, both create and delete actions are each mapped implicitly on the client side. This means that we don't need to invoke an EE operation in our action language on the client side for these two actions when they are applied to the Join Point BE.
