@@ -16,10 +16,6 @@
 #### [2 Half Table Study: Elevator Case Study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-2-Half-Table-Study:-Elevator-Case-Study)
 
 #### [3 Half Table Study: Signal IO MTC Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example)
-
-#### [10 Class to Class Join Point](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-10-Class-to-Class-Join-Point)
-
-
 ---
 
 
