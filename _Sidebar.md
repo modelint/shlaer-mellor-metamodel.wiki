@@ -1,22 +1,6 @@
 ### [[Content Overview]]
 ---
-### System Metamodel
 
-[[System Document Register]]
-
-
-#### [[Domain Subsystem]]
-
-#### [[Bridge Subsystem]]
-
-### Technical Notes
-
-#### [1 Half Table Study: Animation Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Half-Table-Study:-Animation-Example)
-
-#### [2 Half Table Study: Elevator Case Study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-2-Half-Table-Study:-Elevator-Case-Study)
-
-#### [3 Half Table Study: Signal IO MTC Example](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-3-Half-Table-Study:-Signal-IO-MTC-Example)
----
 
 
 ### Class Metamodel
