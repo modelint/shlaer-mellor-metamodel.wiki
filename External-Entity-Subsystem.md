@@ -1,6 +1,6 @@
 _mint.sm-meta.class.ee.td.7 / Leon Starr / Version 1.0.0 / 22-8-5_
 
-Here we model External Entities and their usage as class proxies as originally proposed in [\[EE\]]().
+Here we model External Entities and their usage as class proxies as originally proposed in [\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging).
 
 This is a significant departure from the way EE's are used as defined in [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 
