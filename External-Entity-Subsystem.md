@@ -9,18 +9,11 @@ Subsystem range:
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/add-ee/class-metamodel/ee-subsystem/ee-cd.pdf)
 
 ##### Class descriptions
-+ [[Bridge]]
-+ [[Client Domain]]
-+ [[Client Facing Entity]]
-+ [[Domain Role]]
-+ [[EE Counterpart Relationship]]
-+ [[Egress Operation]]
 + [[External Entity]]
-+ [[External Entity Operation]]
++ [[Operation]]
 + [[Ingress Operation]]
-+ [[Service Domain]]
-+ [[Service Facing Entity]]
-+ [[Wire]]
++ [[Egress Operation]]
++ [[Operation Parameter]]
 
 ##### Relationship descriptions
 + [[R50]]
@@ -28,12 +21,4 @@ Subsystem range:
 + [[R52]]
 + [[R53]]
 + [[R54]]
-+ [[R55]]
-+ [[R56]]
-+ [[R57]]
-+ [[R58]]
-+ [[R59]]
-+ [[R60]]
-+ [[R61]]
-+ [[R62]]
 
