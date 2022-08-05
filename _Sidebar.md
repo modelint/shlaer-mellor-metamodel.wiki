@@ -14,6 +14,9 @@
 #### [[Relationship Subsystem]]
 
 #### [[Formalization Subsystem]]
+
+#### [[External Entity Subsystem]]
+
 ---
 ### State Metamodel
 #### [[State Subsystem]]
