@@ -9,11 +9,14 @@ Subsystem range:
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/add-ee/class-metamodel/ee-subsystem/ee-cd.pdf)
 
 ##### Class descriptions
-+ [[External Entity]]
-+ [[Operation]]
-+ [[Ingress Operation]]
++ [[Asynchronous Operation]]
 + [[Egress Operation]]
++ [[Egress Output]]
++ [[External Entity]]
++ [[Ingress Operation]]
++ [[Operation]]
 + [[Operation Parameter]]
++ [[Synchronous Operation]]
 
 ##### Relationship descriptions
 + [[R50]]
@@ -21,4 +24,6 @@ Subsystem range:
 + [[R52]]
 + [[R53]]
 + [[R54]]
++ [[R55]]
++ [[R56]]
 

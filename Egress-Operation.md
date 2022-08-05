@@ -5,5 +5,8 @@ A Domain invokes an _egress operation_ to transfer data and control externally.
 
 
 ### Attributes
+#### Synchronous
 
-No non-referential attributes
+Outgoing Operations may be invoked synchronously, in which case a value may
+
+**Type:** Boolean
