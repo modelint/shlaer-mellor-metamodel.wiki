@@ -1,10 +1,7 @@
 Operations can be defined on an External Entity for the purposes of interacting with another Domain.
 
-These can be either Egress or Ingress Operations.
-
-An Egress Operation is invoked within some Domain and executed in the called Domain, whereas an Ingress Operation is invoked from an external Domain and then executed internally.
-
-An External Entity Operation takes a set of parameters defined by the modeler.
+When an Operation is invoked, it corresponds with an external Domain implicitly or explicitly depending on its 
+[bridge specification](https://github.com/modelint/bridge/wiki) which is outside the scope of the metamodel domain.
 
 ### Identifier
 
