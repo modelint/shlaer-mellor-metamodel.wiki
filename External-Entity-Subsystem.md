@@ -1,8 +1,8 @@
-_mint.sm-meta.class.bridge.td.7 / Leon Starr / Version 0.4.0 / 22-6-4 in progress on branch add-ee_
+_mint.sm-meta.class.ee.td.7 / Leon Starr / Version 1.0.0 / 22-8-5_
 
-This was formerly the External Entity Subsystem, but the scope has expanded to model both explicit and implicit bridging.
+Here we model External Entities and their usage as class proxies as originally proposed in [EE]().
 
-So now this is the Bridge Subsystem which will include external entities as a component, primarily relevant to explicit bridging.
+This is a significant departure from the way EE's are used as defined in [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 
 Subsystem range: 
 
