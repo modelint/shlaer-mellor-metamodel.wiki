@@ -1,4 +1,4 @@
-A Sychronous Operation corresponds to the bridge operation defined in
+A Synchronous Operation corresponds to the bridge operation defined in
 [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 .
 
