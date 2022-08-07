@@ -16,8 +16,7 @@ Here are all the Class and State and Domain subsystems:
 | 4   | [State Model Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/State-Subsystem) | Leon Starr | 2006-8-20 | 2022-4-24 | 3.4.3 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/state-metamodel/state-subsystem) | 500-524
 | 5   | [Event Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/state-metamodel/event-subsystem) | Leon Starr | 2006-8-20 | 2022-3-23 | 3.8.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/event-specification-conversion/state-metamodel/event-subsystem) | 550-599
 | 6   | [Formalization Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Formalization-Subsystem) | Leon Starr | 2010-9-9 | 2022-3-13 | 2.6.4 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/class-metamodel/formalization-subsystem) | 150-199
-| 7   | [External Entity Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/External-Entity-Subsystem) | Leon Starr | 2022-5-22 | 2022-8-7 | 0.6.2 | Flatland | 50-74
-
+| 7   | [External Entity Subsystem Class Model](https://github.com/modelint/shlaer-mellor-metamodel/wiki/External-Entity-Subsystem) | Leon Starr | 2022-5-22 | 2022-8-7 | 0.6.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/ee-subsystem/ee-cd.pdf) | 50-74
 ## Technical Notes
 
 Informal notes, anything from a photo of a napkin or whiteboard sketch to a neatly formatted pdf is included here. These notes describe key concepts, challenges, issues and anything else contributing to the construction of the more formal Technical Documents.
