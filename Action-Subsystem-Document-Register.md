@@ -25,7 +25,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | 7   | [Signal Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-Tech-Note) | Leon Starr | 2022-2-7 | 2022-2-10 | 1.0.0 | Wiki |
 | 8   | [Signal Action to and from Metamodel Exploration](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-to-and-from-Metamodel-Exploration-Tech-Note) | Leon Starr | 2022-2-10 | 2022-2-10 | 0.1.0 | Wiki |
 | 9   | [Select Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Select-Action-Tech-Note) | Leon Starr | 2022-4-14 | 2022-4-14 | 0.2.0 | Wiki |
-| 10   | [Loose Ends Inventory](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-action-10-Loose-Ends-Inventory-Tech-Note) | Leon Starr | 2022-8-7 | 2022-7-7 | 0.1.0 | Wiki |
+| 10   | [Loose Ends Inventory](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-action-10-Loose-Ends-Inventory-Tech-Note) | Leon Starr | 2022-8-7 | 2022-8-7 | 0.1.0 in progress | Wiki |
 
 
 
