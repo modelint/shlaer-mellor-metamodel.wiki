@@ -4,8 +4,8 @@ a signal may be sent to an External Entity. The purpose of this capability is to
 interaction in some external domain.
 
 In 
-[\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging)
-, _An asynchronous interaction implies the invoking activity continues to execute. If a response is necessary, it
+[\[EE\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#ee-notes-on-external-entities-in-xuml-organizing-and-understanding-bridging),
+_An asynchronous interaction implies the invoking activity continues to execute. If a response is necessary, it
 happens at some later time._
 
 A common example is an announcement, which is always asynchronous. But it can also be a request-response interaction 
