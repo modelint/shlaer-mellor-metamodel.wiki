@@ -37,7 +37,7 @@
 #### [7 Signal Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-Tech-Note)
 #### [8 Signal Action to and from Metamodel Exploration](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Signal-Action-to-and-from-Metamodel-Exploration-Tech-Note)
 #### [9 Select Action](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Select-Action-Tech-Note)
-#### [10 Loose Ends Inventory](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Loose-Ends-Inventory-Tech-Note)
+#### [10 Loose Ends Inventory](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-action-10-Loose-Ends-Inventory-Tech-Note)
 
 ### Models
 
