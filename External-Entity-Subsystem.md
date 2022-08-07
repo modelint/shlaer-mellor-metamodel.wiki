@@ -6,7 +6,7 @@ This is a significant departure from the way EE's are used as defined in [\[MB\]
 
 Subsystem range: 
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/add-ee/class-metamodel/ee-subsystem/ee-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/ee-subsystem/ee-cd.pdf)
 
 ##### Class descriptions
 + [[Asynchronous Operation]]
