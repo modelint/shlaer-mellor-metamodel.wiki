@@ -46,6 +46,7 @@ R826 and R835 tuple flow?
 * R880 Instance flow?
 * R879 Instance flow?
 * R875 subclassing?
+* Properties as Attributes and Methods (can be compared or ordered or boolean)
 
 ### Signal action
 * R859 Tuple flow?
