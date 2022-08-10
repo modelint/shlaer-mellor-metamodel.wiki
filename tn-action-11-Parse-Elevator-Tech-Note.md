@@ -11,6 +11,7 @@ This is a method on the Cabin class. Starting with the first line...
 
     calling fname, calling height = Floor( Name: in.calling floor ).(Name, Height)
 
+#### Selection criteria
 We break this into a few pieces. Let's start with the incoming parameter value:
 
     in.calling floor
@@ -21,14 +22,27 @@ It is matched against an attribute so we have:
 
     <attr> <relop> <scalar flow>
 
-A tuple flows out of a single 
-Two scalar flows are output from a selection action.
+It is apparent that we have two kinds of criteria, ranking and comparison. The criteria above is a comparison.
 
-The selection action component is:
+The other type is ranking:
 
-    Floor( Name: in.calling floor )
+    <ascend><attr>
 
-So we are selecting based on the `Floor.Name` attribute with an input Scalar Flow which happens to be an input 
-parameter `in.calling floor`.
+Here we specify ascending or descending ranking associated with an attribute to select the highest or lowest values.
 
+The selection subsystem needs to be updated accordingly.
 
+#### Projection
+
+Now we look at the entire selection action:
+
+    Floor( Name: in.calling floor ).(Name, Height)
+
+Here we see that two attributes are projected. It does not appear that the attribute projection is modeled. It 
+should be part of the selection subsystem.
+
+#### Output
+
+The selection action yields a tuple. We know this becaue it matches an identifier of the class.
+
+Two scalar flows are extracted from the tuple, one per attribute.
