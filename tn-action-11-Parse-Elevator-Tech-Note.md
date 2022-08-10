@@ -45,4 +45,7 @@ should be part of the selection subsystem.
 
 The selection action yields a tuple. We know this becaue it matches an identifier of the class.
 
+We also know because the assignment operator assigns scalar flows and those must originate from a tuple, not a table 
+value.
+
 Two scalar flows are extracted from the tuple, one per attribute.
