@@ -49,3 +49,12 @@ We also know because the assignment operator assigns scalar flows and those must
 value.
 
 Two scalar flows are extracted from the tuple, one per attribute.
+
+#### Setting boolean guard
+
+    calling up!calling down = (in.service dir == .up)
+
+This bit of Scrall performs a comparison which outputs a boolean result. Two scalar flows are output, one matching 
+the condition of the expression and the other is the opposite (true false or false true)
+
+
