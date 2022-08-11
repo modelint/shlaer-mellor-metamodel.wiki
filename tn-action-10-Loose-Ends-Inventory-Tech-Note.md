@@ -52,3 +52,7 @@ R826 and R835 tuple flow?
 
 ### Signal action
 * R859 Tuple flow?
+
+### Other
+Computations - use another domain to build expressions, but we need to show which flows are inputs and which flow 
+is output

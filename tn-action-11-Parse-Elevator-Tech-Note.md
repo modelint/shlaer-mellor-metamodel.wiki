@@ -57,4 +57,19 @@ Two scalar flows are extracted from the tuple, one per attribute.
 This bit of Scrall performs a comparison which outputs a boolean result. Two scalar flows are output, one matching 
 the condition of the expression and the other is the opposite (true false or false true)
 
+#### Computation
 
+    cabin high = (cabin height > calling height)
+    behind the call arrow = ( cabin low and calling up ) or ( cabin high and calling down )
+
+In both statements above we flow a scalar out of a computation
+
+We need a place in the action semantics where computations can be expressed.
+
+    countable aslevs ..= aslevs by height(Height: cabin fheight<>calling fheight)
+
+This needs to be expanded by Scrall into:
+
+    (Height > calling fheight and Height < cabin fheight)
+
+Before parsing into the action semantics
