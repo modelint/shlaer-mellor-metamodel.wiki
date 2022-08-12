@@ -8,12 +8,12 @@ Relationship numbering range: R875-R899
 
 ##### Class descriptions
 + [[Comparison Criterion]]
-+ [[Restriction Criterion]]
 + [[Identifier Select]]
 + [[Many Select]]
 + [[Projected Attribute]]
 + [[Ranking Criterion]]
 + [[Restriction]]
++ [[Restriction Criterion]]
 + [[Select Action]]
 + [[Single Select]]
 + [[Zero One Cardinality Select]]
