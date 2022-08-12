@@ -7,6 +7,6 @@ Each instance is ordered by the Attribute value and only the highest (ascending)
 ### Attributes
 #### Ascending
 
-If true, highest values are chosen, otherwise interpret as descending with lowest values chosen.
+If ascending, highest values are chosen, otherwise descending with lowest values chosen.
 
-**Type:** Boolean
+**Type:** Ascending Descending `:: [ ascending | descending ]`
