@@ -3,8 +3,16 @@ false result as input to the overall Restriction. Whether a given instance is se
 depends on the aggregate critiera, not just an individual result.
 
 ### Identifiers
-1. Select action + Activity + Domain
+1. ID + Select action + Activity + Attribute + Class + Domain
 
 ### Attributes
 
-No non-referential attributes
+#### ID
+
+A local identification value in the format: RC1, RC2, ...
+
+As shown in [[R881]], there can be multiple Restriction criteria comparing the same Attribute in the same Restriction. 
+
+To distinguis all Restriction criteria, we need to add this component to our identifier.
+
+**Type:** Criterion ID, based on Nominal
