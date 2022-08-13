@@ -2,7 +2,7 @@ Each instance is ordered by the Attribute value and only the highest (ascending)
 
 
 ### Identifiers
-1. Select action + Activity + Domain
+1. ID + Select action + Activity + Class + Domain
 
 ### Attributes
 #### Ascending
