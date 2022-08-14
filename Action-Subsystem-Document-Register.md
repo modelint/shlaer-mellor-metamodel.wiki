@@ -49,7 +49,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | 9   | Create Delete Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2022-5-11 | 2.1.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/create-delete-subsystem) | 975-999 |
 | 10   | Conditional Logic Subsystem <br /> Class Model | Leon Starr | 2022-5-12 | 2022-5-15 | 0.6.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/conditional-logic-subsystem) | 1050-1099 |
 | 11   | Iteration Subsystem <br /> Class Model | Leon Starr | 2022-5-20 | 2022-5-22 | 0.7.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/iteration-action-subsystem) | 1025-1049 |
-| 12   | Activity Subsystem <br /> Class Model | Leon Starr | 2022-8-14 | 2022-8-14 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/activity-subsystem) | 1025-1049 |
+| 12   | Activity Subsystem <br /> Class Model | Leon Starr | 2022-8-14 | 2022-8-14 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/activity-subsystem) | 825-849 |
 
 
 
