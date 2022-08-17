@@ -7,7 +7,7 @@ Most of the hard work here is outside the scope of the metamodel in the type def
 
 Relationship numbering range: R1100-R1124
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/computation-subsystem/computation-subsystem-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/computation-subsystem/computation-cd.pdf)
 
 ##### Class descriptions
 + [[Computation Action]]
