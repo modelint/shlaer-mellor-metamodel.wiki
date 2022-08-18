@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.2 / Leon Starr / Version 1.2.0_
+_mint.sm-meta.action.td.2 / Leon Starr / Version 1.3.0_
 
 Here we model data and control flows.
 
@@ -11,6 +11,7 @@ Relationship numbering range: R800-R824
 + [[Data Flow]]
 + [[Flow]]
 + [[Instance Flow]]
++ [[Label]]
 + [[Multiple Instance Flow]]
 + [[Non Scalar Flow]]
 + [[Scalar Flow]]
@@ -29,3 +30,4 @@ Relationship numbering range: R800-R824
 + [[R805]]
 + [[R806]]
 + [[R807]]
++ [[R808]]
