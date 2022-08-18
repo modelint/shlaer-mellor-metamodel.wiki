@@ -1,4 +1,4 @@
-AAny data entering an Activity or exchanged between Actions is represented as a Flow. A Flow represents a data or 
+Any data entering an Activity or exchanged between Actions is represented as a Flow. A Flow represents a data or 
 control dependency on or between Actions in a single Activity.
 
 From a run-time perspective, an Action may execute only when each of its input Flows is active. In the case of a Data
@@ -15,4 +15,4 @@ That said, this metamodel does not assume any particular visualization syntax, w
 #### ID
 A unique value such as `F1`, `F2`, ...
 
-**Type:** Flow ID, based on the Nominal type
+**Type:** Flow Flow.mdID, based on the Nominal type
