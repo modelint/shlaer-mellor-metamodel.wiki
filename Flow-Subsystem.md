@@ -1,5 +1,7 @@
 _mint.sm-meta.action.td.2 / Leon Starr / Version 1.3.0_
 
+NOTE: Relationship descriptions in progress!
+
 Here we model data and control flows.
 
 Relationship numbering range: R800-R824
