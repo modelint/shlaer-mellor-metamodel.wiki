@@ -1,4 +1,5 @@
-An Activity is a set of Actions and Flows, which define some sort of computation. An Activity may be associated with a State, Method, Domain Operation or External Entity Operation.
+An Activity is a set of Actions and Flows, which define some sort of computation. An Activity may be associated with a
+State, Method, or External Entity Operation.
 
 ### Identifiers
 
@@ -7,6 +8,6 @@ An Activity is a set of Actions and Flows, which define some sort of computation
 ### Attributes
 
 #### ID
-A unique value
+A unique value such as AV1, AV2, etd.
 
 **Type:** Activity ID, based on the Nominal type
