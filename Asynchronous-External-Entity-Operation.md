@@ -12,7 +12,7 @@ happens at some later time._
 A common example is an announcement, which is always asynchronous. But it can also be a request-response interaction 
 where the response arrives at some later time in the form of a separate, externally initiated interaction.
 
-An asynchronous interaction is characterized as an Asynchronous Operation rather than an event, though the intended 
+An asynchronous interaction is characterized as an asynchronous operation rather than an event, though the intended 
 result is the same. Our reasoning is that a signal to an External Entity does not apply the same event dispatching
 and response mechanics as it does in the other two cases, so, from a metamodel perspective, it makes more sense to
 cast this feature in terms of an Asynchronous Operation invocation.
@@ -35,7 +35,8 @@ other bridged effect.
 
 ### Identifier
 
-1. Name + External Entity + Domain
+1. ID + Domain
+2. Name + External Entity + Domain
 
 ### Attributes
 
