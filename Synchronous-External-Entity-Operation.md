@@ -1,4 +1,4 @@
-A Synchronous Operation corresponds to the bridge operation defined in
+A _synchronous external entity operation_ corresponds to the bridge operation defined in
 [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 .
 
@@ -24,7 +24,8 @@ implementation mechanisms as long as the expected perception by the invoking dom
 
 ### Identifier
 
-1. Name + External Entity + Domain
+1. ID + Domain
+2. Name + External Entity + Domain
 
 ### Attributes
 
