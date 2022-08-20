@@ -8,9 +8,10 @@ Relationship numbering range: R824-R849
 
 ##### Class descriptions
 + [[Activity]]
-+ [[Input Parameter]]
 + [[Asynchronous Activity]]
 + [[Asynchronous External Entity Operation]]
++ [[External Entity Operation]]
++ [[Input Parameter]]
 + [[Method]]
 + [[State Activity]]
 + [[Synchronous Activity]]
