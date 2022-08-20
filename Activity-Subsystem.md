@@ -1,4 +1,6 @@
-_mint.sm-meta.action.td.12 / Leon Starr / Version 0.4.0_
+_mint.sm-meta.action.td.12 / Leon Starr / Version 0.6.0_
+
+_NOTE: Relationship descriptions in progress_
 
 Here we model the various types of Activities
 
