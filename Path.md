@@ -5,8 +5,7 @@ Given an Instance Flow, a destination Class in the same Domain may be reached by
 Rather than characterize a Path as a type of navigation Action, we can think of it as an aspect of the Class Model. There are a finite number of navigation paths within any given Domain. For model execution purposes, we are interested only in those accessed in some Activity. In fact, one can imagine defining an alias for a defined Path and then accessing it from multiple Actions in the same Domain.
 
 ### Identifiers
-1. **Name** + **Domain**
-2. **Alias** + **Domain**
+1. Name + Domain
 
 ### Attributes
 
@@ -16,9 +15,3 @@ The name composed as a series of relationship numbers leading to a destination C
 If you are using Scrall notation, a name might be initialized as `/R5/R7/R18/Cabin`. 
 
 Type: Path Name
-
-#### Alias
-
-A descriptive name to make the Action Language more readable. This can particularly useful for long, commonly accessed Paths.
-
-Type: Path Alias
