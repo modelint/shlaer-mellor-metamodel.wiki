@@ -14,4 +14,4 @@ The name composed as a series of relationship numbers leading to a destination C
 
 If you are using Scrall notation, a name might be initialized as `/R5/R7/R18/Cabin`. 
 
-Type: Path Name
+**Type:** Path Name
