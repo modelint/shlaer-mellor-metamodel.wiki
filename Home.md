@@ -14,4 +14,6 @@ Developing out the parsers (in python) and the database (sql-lite) should help s
 
 This is still a work in progress, but I am doing my best to get to the point where we are in a release cycle so that we can get anyone interested in helping productively involved.
 
+A significant milestone will be populating the Elevator Case Study into the metamodel and then generating code for a target MX (Model Execution) environment.
+
 – Leon
