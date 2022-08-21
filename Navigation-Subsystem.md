@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.6 / Leon Starr / Version 0.3.0_
+_mint.sm-meta.action.td.6 / Leon Starr / Version 0.4.0_
 
 What information is necessary to traverse from one set of instances to another across the class model?
 
@@ -22,10 +22,14 @@ Relationship numbering range: R925-R849
 + [[To Association Class Hop]]
 + [[To Superclass Hop]]
 + [[To Subclass Hop]]
++ [[Traverse Action]]
+
 ##### Relationship descriptions
 + [[R925]]
 + [[R926]]
 + [[R927]]
++ [[R928]]
++ [[R929]]
 + [[OR938]]
 + [[R931]]
 + [[R932]]
