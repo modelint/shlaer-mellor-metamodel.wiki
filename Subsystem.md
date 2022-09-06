@@ -13,6 +13,7 @@ Ideally, these interactions are minimized by carving up Subsystems in such a way
 
 1. Name + Domain
 2. Alias + Domain
+3. First element number + Domain
 
 ### Attributes
 
