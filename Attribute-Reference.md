@@ -8,7 +8,7 @@ Essentially what we are saying by creating an Attribute Reference is: _This Attr
 
 ### Identifiers
 1. From attribute + From class + To identifier + To attribute + To class + Rnum + Domain
-2. From attribute + from class + Ref + Rnum
+2. From attribute + from class + Ref + Rnum + Domain
 
 ### Attributes
 (no non-referential attributes)
