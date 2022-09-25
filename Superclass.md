@@ -7,6 +7,8 @@ On the class diagram, a Superclass appears as the root in the Generalization Rel
 ### Identifiers
 1. Rnum + Domain
 
+There can be only one Superclass instance per Generalization.
+
 ### Attributes
 
 No non-referential attributes
