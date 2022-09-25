@@ -5,7 +5,7 @@ On the class diagram, a Superclass appears as the root in the Generalization Rel
 [[images/relationship-subsystem/superclass-10.png]]
 
 ### Identifiers
-1. Class + Rnum + Domain
+1. Rnum + Domain
 
 ### Attributes
 
