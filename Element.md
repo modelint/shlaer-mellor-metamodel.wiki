@@ -16,4 +16,4 @@ Each Element is numbered uniquely within a Domain. The number is prefixed to ind
 
 So think of `33` as the Element Number whereas the Element Label is `R33`.
 
-**Type**: Element Number based on Nominal
+**Type**: Element Label as union of Spanning Element Label and Subsystem Label types.
