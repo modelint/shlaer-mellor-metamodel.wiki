@@ -4,7 +4,7 @@ Any Element managed by a specific, designated Subsystem is a Subsystem Element. 
 
 ### Identifiers
 
-1. Number + Domain
+1. Label + Domain
 
 ### Attributes
 
