@@ -11,7 +11,6 @@ Subsystem range: 550-599
 + [[Delegation On Generalization]]
 + [[Effective Event]]
 + [[Event]]
-+ [[Event Parameter]]
 + [[Event Specification]]
 + [[Forwarded Delegated Event]]
 + [[Forwarded Effective Event]]
@@ -32,9 +31,7 @@ Subsystem range: 550-599
 + [[R557]]
 + [[R558]]
 + [[R560]]
-+ [[R563]]
++ [[R561]]
 + [[R565]]
-+ [[R567]]
-+ [[R568]]
 + [[R569]]
 ---
