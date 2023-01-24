@@ -17,6 +17,14 @@ Any Event triggering a Transition into this State must supply the same set of St
 
 ### Attributes
 
+### Name
+
+A name that describes the purpose or usage of this State Model Parameter.
+
+**Type:** Parameter Name, based on Name
+
 #### Type
 
-*Type:* Type Name
+Name of the set of possible values that can be assigned to this State Model Parameter.
+
+**Type:** Type Name, based on Name
