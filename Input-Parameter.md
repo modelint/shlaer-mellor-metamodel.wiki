@@ -1,16 +1,9 @@
-An _input parameter_ describes a value that must be available to an Activity when it executes.
-
-For State Activities, an Input Parameter corresponds to an [[Event Parameter]]. The set of Input Parameters 
-associated with a State Activity establishes a state signature that must be matched by the corresponding signature 
-of any Event Specification associated with a Transition entering the associated State.
+The inclusion of a State Model Parameter in a State Signature establishes an _input parameter_ requirement for any State that shares that State Signature.
 
 ### Identifiers
 
-1. ID + Domain
+1. Name + Signature + State model + Domain
 
 ### Attributes
 
-#### Name
-A descriptive name
-
-**Type:** Parameter Name, based on String
+No non-referential attributes
