@@ -1,4 +1,4 @@
-The set of parameters that must be supplied as input upon entry into a given State is defined by a State Signature.
+Defines the set of parameters that must be supplied as input upon entry into a given State.
 
 ### Identifiers
 1. ID + State model + Domain
