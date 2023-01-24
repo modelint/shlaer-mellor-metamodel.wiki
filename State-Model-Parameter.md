@@ -11,3 +11,12 @@ We need to enforce the constraint that any Event causing a Transition into the s
 To support this constraint, we first define our State Model Parameters as components of the State Model. Next, for any given State, we assign some subset of those State Model Parameters to that State's State Signature.
 
 Any Event triggering a Transition into this State must supply the same set of State Model Parameters as defined in the target State Signature.
+
+### Identifiers
+1. Name + State model + Domain
+
+### Attributes
+
+#### Type
+
+*Type:* Type Name
