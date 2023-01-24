@@ -1,4 +1,4 @@
-Defines the set of parameters that must be supplied as input upon entry into a given State.
+Defines the set of parameters that must be supplied as input upon entry into one or more States.
 
 ### Identifiers
 1. ID + State model + Domain
