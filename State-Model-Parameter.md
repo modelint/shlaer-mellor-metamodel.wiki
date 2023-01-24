@@ -8,6 +8,6 @@ Given a State Model, we can define any number of State Model Parameters that may
 
 We need to enforce the constraint that any Event causing a Transition into the same State must deliver the same required set of parameters as input to that State.
 
-To support this constraint, we first define our State Model Parameters as components of the State Model. Next, for any given State we assign some subset of those State Model Parameters to that State's State Signature.
+To support this constraint, we first define our State Model Parameters as components of the State Model. Next, for any given State, we assign some subset of those State Model Parameters to that State's State Signature.
 
 Any Event triggering a Transition into this State must supply the same set of State Model Parameters as defined in the target State Signature. 
