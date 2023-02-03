@@ -1,0 +1,1 @@
+A Transition that originates in a Lifecycle's Initial Pseudo State.
