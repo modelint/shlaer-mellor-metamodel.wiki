@@ -2,9 +2,7 @@ Welcome to the Shlaer-Mellor metamodel wiki!
 
 The complete metamodel is beginning to take shape. Most of the loose ends are in the Action Metamodel subsystems at this point.
 
-The current exercise is to parse Scrall action language from a variety of sources by hand. I'm doing this on a large Omnigraffle worksheet. The idea is to scan a chunk of existing Scrall, from the Elevator Case Study for example, and make sure that it is possible to account for all the parsed content somewhere in the action subsystems. If a complete AL expression can be populated into the metamodel, we're in good shape. If not, more work needs to be done.
-
-Once it looks like at least 90% of the cases are handled, we're ready to move on to the next step.
+As of 22-11-20 I have written Python code to generate a database schema from the metamodel and then populating it with the Elevator Management models. The .xmm files used in this repository to define the class models has been upgraded to the .xcm format (Executable Class Model) over in the 
 
 This involves declaring a complete rough draft of the metamodel ready subject to more rigorous testing. This will involve a lot of activity specifying a DSL (extending the existing .xmm and .xsm formats currently used to draw class and state models with Flatland.
 
