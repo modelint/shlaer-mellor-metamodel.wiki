@@ -1,8 +1,8 @@
-_mint.sm-meta.class.domain.td.2 / Leon Starr / Version 2.6.0 / 22-5-22 in progress on branch add-ee_
+_mint.sm-meta.class.domain.td.2 / Leon Starr / Version 2.8.0 / 23-2-3_
 
-Currently integrating external entities.
+In addition to specifying the Realized and Modeled Domain classes, this subsystem ties together all the model elements within a Modeled Domain. The challenge here is to establish a way to uniquely identify modeled elements within a Modeled Domain. A distinction is made between those model elements managed by Subsystem and those that span multiple Subsystems.
 
-This subsystem is lumped in with the class metamodel though its scope is wider and describes how all model elements within a domain are managed. We may split it out later, but keeping it here for now.
+With this scheme in place, it is possible to ensure that any model elements (States, Signatures, Relationships, Classes, Attributes, Methods, etc) within any of our metamodel subsystems have consistent identifier attributes.
 
 Subsystem range: 1-19
 
