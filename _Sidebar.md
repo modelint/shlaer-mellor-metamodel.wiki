@@ -27,6 +27,24 @@
 ---
 ### Action Metamodel
 [[Action Subsystem Document Register]]
+
+### Subsystems
+
+#### [[Flow Subsystem]]
+#### [[Activity Subsystem]]
+#### [[Action Subsystem]]
+#### [[Navigation Subsystem]]
+#### [[Signal Subsystem]]
+#### [[Select Subsystem]]
+#### [[Attribute Access Subsystem]]
+#### [[Create Delete Subsystem]]
+#### [[Conditional Logic Subsystem]]
+#### [[Iteration Subsystem]]
+#### [[Computation Subsystem]]
+#### [[Relational Subsystem]]
+
+---
+
 ### Technical Notes
 #### [1 Reading and Updating Attributes](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reading-and-Updating-Attributes-Tech-Note)
 #### [2 Relationship Navigation](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Relationship-Navigation-Tech-Note)
@@ -43,20 +61,6 @@
 ### Whiteboards
 #### Relationship navigation
 
-### Models
-
-#### [[Flow Subsystem]]
-#### [[Activity Subsystem]]
-#### [[Action Subsystem]]
-#### [[Navigation Subsystem]]
-#### [[Signal Subsystem]]
-#### [[Select Subsystem]]
-#### [[Attribute Access Subsystem]]
-#### [[Create Delete Subsystem]]
-#### [[Conditional Logic Subsystem]]
-#### [[Iteration Subsystem]]
-#### [[Computation Subsystem]]
-#### [[Relational Subsystem]]
 
 
 
