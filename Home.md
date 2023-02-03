@@ -2,7 +2,7 @@ Welcome to the Shlaer-Mellor metamodel wiki!
 
 The complete metamodel is beginning to take shape. Most of the loose ends are in the Action Metamodel subsystems at this point.
 
-As of 22-11-20 I have written Python code in the [class-model-dsl repository](https://github.com/modelint/class-model-dsl) to generate a database schema from the metamodel and then populate it with user models. I am using the Elevator Management models as initial test input. The .xmm files used in this repository to define the class models has been upgraded to the .xcm format (Executable Class Model) over in the 
+As of 22-11-20 I have written Python code in the [class-model-dsl repository](https://github.com/modelint/class-model-dsl) to generate a database schema from the metamodel and then populate it with user models. I am using the [Elevator Management models](https://github.com/modelint/elevator) as initial test input. The .xmm files used in this repository to define the class models has been upgraded to the .xcm format (Executable Class Model) over in the 
 
 This involves declaring a complete rough draft of the metamodel ready subject to more rigorous testing. This will involve a lot of activity specifying a DSL (extending the existing .xmm and .xsm formats currently used to draw class and state models with Flatland.
 
