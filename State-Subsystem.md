@@ -11,6 +11,7 @@ Subsystem range: 500-549
 + [[Deletion State]]
 + [[Event Response]]
 + [[Initial Pseudo State]]
++ [[Initial Transition]]
 + [[Lifecycle]]
 + [[Multiple Assigner]]
 + [[Non Deletion State]]
