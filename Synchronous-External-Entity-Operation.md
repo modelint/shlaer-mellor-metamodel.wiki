@@ -25,7 +25,7 @@ implementation mechanisms as long as the expected perception by the invoking dom
 ### Identifier
 
 1. ID + Domain
-2. Name + External Entity + Domain
+2. Name + EE + Domain
 
 ### Attributes
 
