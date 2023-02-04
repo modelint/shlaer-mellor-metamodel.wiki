@@ -2,7 +2,7 @@ A variable associated with .
 
 ### Identifiers
 
-1. Name + Signature + State model + Domain
+1. Name + Signature + Domain
 
 ### Attributes
 
