@@ -4,6 +4,8 @@ This is all going to take some time.  UPDATE: March 23, 2022, I have just posted
 
 ANOTHER UPDATE: May 22, 2022, Mid summer is coming and I'm on track to complete the metamodel by then. All major subsystems complete. In the process of consolidating the various action metamodel pieces and resolving into a functioning whole.
 
+UPDATE: February 4, 2023 The metmodel is being updated to support issues detected in the process of defining a metamodel database schema and populating it. See notes on the home wiki page.
+
 Here are all the Class and State and Domain subsystems:
 
 ## Technical Documents
