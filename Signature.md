@@ -8,4 +8,6 @@ Defines the Parameter requirements of one or more Activities.
 
 #### SIGnum
 
-**Type:** Signature Number, based on Nominal
+A numbered name like SIG1, SIG2, ...
+
+**Type:** Signature Number, based on Prefixed Nominal
