@@ -11,6 +11,6 @@ In other words, we can think of a State as representing some period of time or a
 
 A name that describes the context represented by the State.
 
-The name of an Initial Pseudo State is always `Initial`.
+The name of an Initial Pseudo State is always `Initial Pseudo State`.
 
 **Type:** State Name, based on Name
