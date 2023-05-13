@@ -4,7 +4,7 @@ Here we model External Entities and their usage as class proxies as originally p
 
 This is a significant departure from the way EE's are used as defined in [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 
-Subsystem range: 
+Subsystem range: 50-74
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/ee-subsystem/ee-cd.pdf)
 
