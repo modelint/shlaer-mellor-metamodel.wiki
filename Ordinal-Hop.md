@@ -16,4 +16,8 @@ This traversal can be expressed in Scrall like so:
 
 ### Attributes
 
-No non-referential attributes
+#### Ascending
+This indicates the direction of the hop. Instances are orded by a ranked value and one perspective is associated with the ascending direction while the other is associated with the descending direction. If the value of this attribute is `true`, the hop is toward the ascending perspective.
+
+**Type**
+Boolean
