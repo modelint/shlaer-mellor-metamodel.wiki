@@ -15,11 +15,13 @@ A Table Type is characterized by a table header consisting of a possibly empty s
 A name such as 'Pressure' (scalar), 'Cabin' (class), 'Travel Times' (table). Each name within a Domain must be unique. So you cannot name a Scalar Flow the same as some Class in the same Domain, for example.
 
 **Type**
+
 Type Name, based on Name
 
 ### Tnum
 A unique value to help us sort out all different kinds of Types within the same Domain. T<n> where <n> is 1, 2, 3...
 
 **Type**
+
 Type Number, based on Nominal
 
