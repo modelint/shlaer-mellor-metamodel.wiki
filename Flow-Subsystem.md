@@ -16,8 +16,6 @@ Relationship numbering range: R800-R824
 + [[Non Scalar Flow]]
 + [[Scalar Flow]]
 + [[Single Instance Flow]]
-+ [[Table Attribute]]
-+ [[Table Header]]
 + [[Table Flow]]
 
 
