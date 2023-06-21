@@ -1,0 +1,1 @@
+Every Data Flow is typed. In the case of an Instance Flow, the type is established by a Class. Thus, a given Instance Flow may 
