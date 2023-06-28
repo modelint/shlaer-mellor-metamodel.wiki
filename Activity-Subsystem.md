@@ -9,16 +9,13 @@ Relationship numbering range: R824-R849
 ##### Class descriptions
 + [[Activity]]
 + [[Asynchronous Activity]]
-+ [[Asynchronous External Entity Operation]]
-+ [[External Entity Operation]]
-+ [[External Entity Operation Signature]]
++ [[Operation Signature]]
 + [[Method]]
 + [[Method Signature]]
 + [[Parameter]]
 + [[Signature]]
 + [[State Activity]]
 + [[Synchronous Activity]]
-+ [[Synchronous External Entity Operation]]
 + [[Synchronous Output]]
 
 
