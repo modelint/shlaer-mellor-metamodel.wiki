@@ -5,7 +5,7 @@ The types of Hops shown below always require the determination of a Perspective 
 In the case of a From Asymmetric Association Class, the Perspective _can_ be established by specifying the destination Class in the modeler’s action language. We simplify our metamodel, however, by generalizing on the basis of Perspective knowing that we can use that information to identify the target Class as well.
 
 ### Identifiers
-1. **Hop** + **Path** + **Domain**
+1. **Number** + **Path** + **Domain**
 
 ### Attributes
 
