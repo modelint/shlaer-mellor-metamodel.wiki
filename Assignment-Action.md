@@ -7,3 +7,7 @@ Consider an example assignment in Scrall:
     destination heights #= ((requested stops.(Floor, Shaft) + requested floors) ## Floor[Name >> Floor]).(Floor, Height)
 
 Here we are using the `#=` table assignment operator to place a table value in the `destination heights` variable.
+
+On the right hand side of the assignment there is a nested expression consisting of multiple operands and operators that ultimately yield the assigned value.
+
+The metamodel action semantics must be independent of any action language. To accomplish this, we think in terms of data flow semantics. So what we really see in our example is set of computational operations UNION (+), JOIN (##) and some relational restriction, projection, and attribute rename (>>) operations.
