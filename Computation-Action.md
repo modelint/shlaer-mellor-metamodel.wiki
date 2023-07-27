@@ -14,7 +14,9 @@ The metamodel action semantics must be independent of any action language. To ac
 
 Note that the outputs of many of these operations are unlabeled. It is only the final result of the RHS expression that is assigned a name on the LHS.
 
-In data flow terms, we can think of each operator defining some computation that takes one or more data flow inputs. Each such input may be either a variable in which case we think of it as a labeled data flow, or the result of some other computation which is an unlabled data flow output. Think of each nested operation as yielding an labeld result.
+In data flow terms, we can think of each operator defining some computation that takes one or more data flow inputs. Each such input may be either a variable in which case we think of it as a labeled data flow, or the result of some other computation which is an unlabled data flow output. Think of each nested operation as yielding an labeled result.
+
+The parenthetic nesting, however, is an artifiact of textual representation. If we think in terms of a data flow diagram, we realize that the process of assignment is not really an Action. Assignment as we think of it in a textual action langauge is simply the labeling of a data flow output. All non-labeled outputs correspond to a level of parenthetical nesting.
 
 ### Identifiers
 1. ID + Activity + Domain
