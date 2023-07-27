@@ -10,12 +10,12 @@ Relationship numbering range: R1100-R1124
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/computation-subsystem/computation-cd.pdf)
 
 ##### Class descriptions
-+ [[Assignment Action]]
-+ [[Expression]]
 + [[Computation]]
-+ [[Computation Output]]
 + [[Operand]]
++ [[Result]]
 
 ##### Relationship descriptions
 + [[R1100]]
 + [[R1101]]
++ [[R1102]]
++ [[R1103]]
