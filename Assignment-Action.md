@@ -1,0 +1,1 @@
+A collection of computational operations that taken together yields a single named result ia an *assignment*.
