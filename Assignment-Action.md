@@ -16,8 +16,8 @@ Note that the outputs of many of these operations are unlabeled. It is only the 
 
 In data flow terms, we can think of each operator defining some computation that takes one or more data flow inputs. Each such input may be either a variable in which case we think of it as a labeled data flow, or the result of some other computation which is an unlabled data flow output. Think of each nested operation as yielding an labeld result.
 
-## Identifiers
+### Identifiers
 1. ID + Activity + Domain
 
-## Attributes
+### Attributes
 (No non-referential attributes)
