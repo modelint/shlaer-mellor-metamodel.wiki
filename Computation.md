@@ -22,4 +22,7 @@ The parenthetic nesting, however, is an artifiact of textual representation. If 
 1. ID + Activity + Domain
 
 ### Attributes
-(No non-referential attributes)
+#### Operator
+A name or symbol that identifies a specific type of computation.
+
+**Type:** Operator Name, based on Name
