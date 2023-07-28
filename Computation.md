@@ -23,6 +23,6 @@ The parenthetic nesting, however, is an artifiact of textual representation. If 
 
 ### Attributes
 #### Operator
-A name or symbol that identifies a specific type of computation.
+A name or symbol that identifies a specific type of computation. This name corresponds to a computation defined outside the metamodel in a typing system.
 
 **Type:** Operator Name, based on Name
