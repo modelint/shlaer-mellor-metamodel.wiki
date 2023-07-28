@@ -1,4 +1,4 @@
-We define an Action that applies an operator such as +, -, JOIN, and so forth to values provided by one or more Data Flows and yields a single output Data Flow as a Computation. We can't use the term [Operation] as it is already defined on External Entities.
+We define an Action that applies an operator such as +, -, JOIN, and so forth to values provided by one or more Data Flows and yields a single output Data Flow as a Computation. We can't use the term [[Operation]] as it is already defined on External Entities.
 
 When describing an Activity textually in a language such as Scrall, we use local variables to collect intermediate results.
 
