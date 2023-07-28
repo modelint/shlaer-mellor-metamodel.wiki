@@ -1,4 +1,4 @@
-The requirement of a value input to a Computation Action.
+A given Computation is defined to operate on one or more required Data Flows. Each such Data Flow defines an *operand*.
 
 ### Identifiers
 1. Flow + Activity + Domain
