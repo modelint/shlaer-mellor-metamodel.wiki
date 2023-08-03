@@ -15,5 +15,5 @@ The particular case that motivated this generalization is the definition of a re
 
 ### Attributes
 
-No non-referential attributes
+#### Name
 
