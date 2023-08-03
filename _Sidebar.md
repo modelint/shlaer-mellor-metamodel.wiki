@@ -42,7 +42,6 @@
 #### [[Conditional Logic Subsystem]]
 #### [[Iteration Subsystem]]
 #### [[Computation Subsystem]]
-#### [[Relational Subsystem]]
 #### [[Type Subsystem]]
 
 
