@@ -23,4 +23,4 @@ A name that establishes the purpose or meaning of the Attribute or perhaps some 
 #### Table
 A class name or a table type name.
 
-*Type:* Union of Class.Name and Type.Name
+*Type:* Union of [[Class]].Name and [[Type]].Name
