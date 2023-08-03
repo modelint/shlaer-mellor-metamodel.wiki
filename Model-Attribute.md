@@ -6,5 +6,14 @@ Class Attributes and Table Attributes are named using the same rules and are eac
 
 So we define a *model attribute* as either a Table Attribute or a (class) Attribute.
 
-Were it not for the Shlaer-Mellor legacy, we might be inclined to say that an attribute is either a table or class attribute. Informally, that's fine. But the term 'Attribute' means a class attribute by default, so rather than rock the boat, we introduce the term Model Attribute to refer to the general concept of an Attribute as a name and a type.
+Were it not for the Shlaer-Mellor legacy, we might be inclined to say that an attribute is either a table or class attribute. Informally, that's fine. But the term 'Attribute' is so ingrained in the Shlaer-Mellor community that, we introduce the term Model Attribute to refer to the general concept of an Attribute as a name and a type.
+
+The particular case that motivated this generalization is the definition of a relational restriction (selection). Both a Table Restriction and an instance Selection Action must specify selection criteria. A [[Criterion]] doesn't distinguish between table or class attributes, so it is helpful to abstract a Model Attribute instead of having to build identical criterion models for classes and tables.
+
+### Identifiers
+1. Name + Table + Domain
+
+### Attributes
+
+No non-referential attributes
 
