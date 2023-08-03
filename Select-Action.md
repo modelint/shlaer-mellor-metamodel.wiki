@@ -1,7 +1,7 @@
 We use the term _select_ to refer to the selection of zero or more instances from a single Class's instance population.
 The output of this action will always be an Instance Flow.
 
-This is not to be confused with a relational restriction operation which takes a table as input and yields a table
+This is not to be confused with a [[Table Restrict Action]] which takes a table as input and yields a table
 flow. It need not operate on data characterizing an instance population.
 
 The criteria consists of a cardinality and optional Selection Criteria. If the user does not supply any
