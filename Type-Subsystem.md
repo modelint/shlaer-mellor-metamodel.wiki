@@ -12,6 +12,7 @@ Relationship numbering range: R1125-1149
 
 ##### Class descriptions
 + [[Class Type]]
++ [[Model Attribute]]
 + [[Scalar Type]]
 + [[Table Attribute]]
 + [[Table Type]]
