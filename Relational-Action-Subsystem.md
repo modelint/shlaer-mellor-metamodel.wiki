@@ -1,8 +1,8 @@
-_mint.sm-meta.action.td.14 / Leon Starr / Version 0.2.0_
+_mint.sm-meta.action.td.14 / Leon Starr / Version 0.3.0_
 
 Here we model the input and output requirements of table (relation) operations.
 
-Relationship numbering range: R1200-1299
+Relationship numbering range: R1150-1199
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/relational-subsystem/relational-cd.pdf)
 
