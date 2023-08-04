@@ -8,4 +8,13 @@ One Criterion compares the `Aircraft.Speed` Attribute against a Scalar Flow labl
 
 The other is a Ranking Criterion which chooses all tuples with the highest value of the `Aircraft.Altitude` attribute.
 
-The two criteria are AND'ed together to define the Restrict Action.
+The two criteria are AND'ed together to define a predicate expression in the Restrict Action.
+
+### Identifiers
+1. ID + Restrict action + Activity + Domain
+
+### Attributes
+#### ID
+A number unique within the Restrict Action that does not imply any ordering (1, 2, 3...)
+
+*Type:* Criterion ID, based on Nominal
