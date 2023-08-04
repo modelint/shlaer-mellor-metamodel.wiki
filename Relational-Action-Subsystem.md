@@ -4,7 +4,7 @@ Here we model the input and output requirements of table (relation) operations.
 
 Relationship numbering range: R1150-1199
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/relational-subsystem/relational-cd.pdf)
+#### [Class Diagram](action)
 
 ##### Class descriptions
 + [[Criterion]]
