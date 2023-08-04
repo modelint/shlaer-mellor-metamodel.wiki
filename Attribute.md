@@ -14,7 +14,4 @@ No two Attributes share the same name within a Class.
 
 ### Attributes
 
-#### Name
-A name that establishes the purpose or meaning of the Attribute or perhaps some commonly used and understood term relative to the modeled subject matter.
-
-**Type:** Attribute Name, based on Name
+No non-referential attributes
