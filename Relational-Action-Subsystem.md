@@ -7,22 +7,22 @@ Relationship numbering range: R1150-1199
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/relational-action-subsystem/relational-action-cd.pdf)
 
 ##### Class descriptions
++ [[Class Restriction Condition]]
 + [[Criterion]]
 + [[Comparison Criterion]]
 + [[Equivalence Criterion]]
 + [[Extend Action]]
 + [[Extension Attribute Access]]
 + [[Extension Scalar Input]]
-+ [[Join Action]]
 + [[Project Action]]
 + [[Projected Attribute]]
 + [[Ranking Criterion]]
 + [[Relational Action]]
 + [[Rename Action]]
 + [[Restrict Action]]
++ [[Restriction Condition]]
 + [[Set Action]]
-+ [[Table Restrict]]
-
++ [[Table Restriction Condition]]
 
 ##### Relationship descriptions
 + [[R1150]]
