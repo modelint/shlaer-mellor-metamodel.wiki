@@ -1,0 +1,1 @@
+A Restrict Action applies the relational RESTRICT operation to a 
