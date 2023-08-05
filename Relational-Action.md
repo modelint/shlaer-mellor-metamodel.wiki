@@ -6,4 +6,6 @@ In this metamodel we refer to the head of a relation as a Table. A Table Flow de
 
 A Relational Action makes it possible to operate on a subset of a Class's Attributes and a subset of a Class's instances. Especially when combined, Relational Actions can perform powerful operations on data in a Class model. Since relational theory is a branch of mathematics, we can make use of them without biasing ourselves toward any particular computational platform.
 
-In fact, all operations on data in a Shlaer-Mellor model are inherently relational. The non-relational Actions
+In fact, all operations on data in a Shlaer-Mellor model are inherently relational. The non-relational Actions provide an object-oriented view to data manipulation that is often sufficient. For example, we can use the Select Action in combination with an Identifier value to obtain an instance where we would like to direct an signal with the Signal Action. Behind the scenes, the Select Action applies a relational RESTRICT operation by means of a Class Restriction Condition. But the user need not deal with the relational mechanics.
+
+There are many times, however, when the simplest way to perform a computation involves the direct application of relational operations and Table Flows. Relation Actions make it possible to perform such computations while avoding unnecessarily awkward or complicated object-oriented actions.
