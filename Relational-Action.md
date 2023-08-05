@@ -9,3 +9,10 @@ A Relational Action makes it possible to operate on a subset of a Class's Attrib
 In fact, all operations on data in a Shlaer-Mellor model are inherently relational. The non-relational Actions provide an object-oriented view to data manipulation that is often sufficient. For example, we can use the Select Action in combination with an Identifier value to obtain an instance where we would like to direct an signal with the Signal Action. Behind the scenes, the Select Action applies a relational RESTRICT operation by means of a Class Restriction Condition. But the user need not deal with the relational mechanics.
 
 There are many times, however, when the simplest way to perform a computation involves the direct application of relational operations and Table Flows. Relation Actions make it possible to perform such computations while avoding unnecessarily awkward or complicated object-oriented actions.
+
+### Identifiers
+1. ID + Activity + Domain
+
+### Attributes
+
+No non-referential attributes
