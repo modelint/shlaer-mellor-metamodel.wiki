@@ -10,6 +10,8 @@ In fact, all operations on data in a Shlaer-Mellor model are inherently relation
 
 There are many times, however, when the simplest way to perform a computation involves the direct application of relational operations and Table Flows. Relation Actions make it possible to perform such computations while avoding unnecessarily awkward or complicated object-oriented actions.
 
+Reference [RTCP](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#rtcp-relational-theory-for-computer-professionals-cjdate) is highly recommended for anyone who would like to better understand the available Relational Actions and how to use them effectively.
+
 ### Identifiers
 1. ID + Activity + Domain
 
