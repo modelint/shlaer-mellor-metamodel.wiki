@@ -11,7 +11,7 @@ Relationship numbering range: R1200-1224
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/set-action-subsystem/set-cd.pdf)
 
 ##### Class descriptions
-+ [[Set Action]]
++ [[Instance Set Action]]
 
 ##### Relationship descriptions
 + [[R1200]]
