@@ -11,16 +11,14 @@ Relationship numbering range: R1125-1149
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/type-subsystem/type-cd.pdf)
 
 ##### Class descriptions
-+ [[Class Type]]
 + [[Model Attribute]]
-+ [[Scalar Type]]
++ [[Scalar]]
 + [[Table Attribute]]
-+ [[Table Type]]
++ [[Table]]
 + [[Type]]
 
 ##### Relationship descriptions
 + [[R1125]]
-+ [[R1126]]
 + [[R1127]]
 + [[R1128]]
 + [[R1129]]
