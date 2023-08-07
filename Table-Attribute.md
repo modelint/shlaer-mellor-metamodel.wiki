@@ -4,3 +4,7 @@ Attribute with the exception that it is not defined as part of a Class.
 ### Identifiers
 1. Name + Table + Domain
 
+### Attributes
+
+No non-referential attributes
+
