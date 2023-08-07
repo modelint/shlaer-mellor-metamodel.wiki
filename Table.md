@@ -6,3 +6,16 @@ In fact, it is a Table Flow (a populated table) that is scoped entirely within a
 
 ### Note about Table naming
 
+Unlike Scalars and Classes, Tables are tricky to name. Scalar types are named when they are defined in some external typing systems and then we just map those names into the metamodel as a Type Name. Class names are defined in the class model.
+
+But when and where do we name a Table?
+Sometimes we do it when we assing a labeled Table Flow. Here's an example:
+
+    lower level floor heights #= Floor( Height < middle height ).Height
+
+But we aren't really naming the Table with the name on the left of the assignment. We are simply attaching a [[Label]] to the [[Table Flow]].
+
+And if we perform a computation, we end up with unlabeled Table Flows such as:
+
+    destination heights #= ((requested stops.(Floor, Shaft) + requested floors) ## Floor[Name >> Floor]).(Floor, Height)
+
