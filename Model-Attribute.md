@@ -2,7 +2,7 @@ A Shlaer-Mellor [[Attribute]] is defined as a characteristic of a Class. When we
 
 For the purpose of a given computation, however, we may want to grab the values a subset of a Class's Attributes and hold them in a temporary table. We can then use relational actions to process that table, possibly yielding multiple intermediate tables before we obtain a computed result. To do this we need to define the structure of a temporary table and we do this by defining a Table Type consisting of a set of Table Attributes.
 
-Class Attributes and Table Attributes are named using the same rules and are each defined by a Scalar Type.
+Class Attributes and Table Attributes are named using the same rules and are each defined by a Scalar type.
 
 So we define a *model attribute* as either a Table Attribute or a (class) Attribute.
 
@@ -11,7 +11,7 @@ Were it not for the Shlaer-Mellor legacy, we might be inclined to say that an at
 The particular case that motivated this generalization is the definition of a relational restriction (selection). Both a Table Restriction and an instance Selection Action must specify selection criteria. A [[Criterion]] doesn't distinguish between table or class attributes, so it is helpful to abstract a Model Attribute instead of having to build identical criterion models for classes and tables.
 
 ### Identifiers
-1. Name + Table + Domain
+1. Name + Non Scalar Type + Domain
 
 ### Attributes
 
@@ -20,7 +20,7 @@ A name that establishes the purpose or meaning of the Attribute or perhaps some 
 
 **Type:** Attribute Name, based on Name
 
-#### Table
-A class name or a table type name.
+#### Non Scalar Type
+A class or a table name.
 
-*Type:* Union of [[Class]].Name and [[Type]].Name
+*Type:* Union of [[Class]].Name and [[Table]].Name
