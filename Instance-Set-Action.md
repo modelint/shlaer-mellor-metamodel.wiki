@@ -11,6 +11,6 @@ All of the set operations accepts two Instance Flows and outputs a third all typ
 
 ### Attributes
 #### Set operation
-The name of the operation
+A symbolic name as described below.
 
 **Type:** Set Operation as enumeration: [ UNION | INTERSECT | DIFFERENCE ]
