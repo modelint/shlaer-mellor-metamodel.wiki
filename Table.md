@@ -15,7 +15,7 @@ Sometimes we do it when we assing a labeled Table Flow. Here's an example:
 
 But we aren't really naming the Table with the name on the left of the assignment. We are simply attaching a [[Label]] to the [[Table Flow]].
 
-And if we perform a computation, we end up with unlabeled Table Flows such as these three on the right hand side of the statement below:
+And if we perform a computation, we end up with unlabeled Table Flows such as these on the right hand side of the statement below:
 
     destination heights #= ((requested stops.(Floor, Shaft) + requested floors) ## Floor[Name >> Floor]).(Floor, Height)
 
@@ -25,9 +25,11 @@ So the table in our first statement could be named:
 
     Height_Distance
 
-Following this pattern, the names of the three in the second statement example would be:
+Following this pattern, the names of the two in the second statement example would be:
 
     Floor_Level Name_Shaft_Shaft ID and Floor_Level Name_Height_Distance
+
+There are only two since the two Table Flows in the union (+) operation must be of the same type and hence each share the same table header. The operand to the right of the join (##) operation does have a distinct Table type.
 
     
 
