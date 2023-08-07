@@ -13,6 +13,8 @@ A Table is characterized by a table header consisting of a possibly empty set of
 ### Name
 A name such as 'Pressure' (scalar), 'Cabin' (class), 'Travel Times' (table). Each name within a Domain must be unique. So you cannot name a Scalar Flow the same as some Class in the same Domain, for example.
 
+See note about naming tables in the [[Table]] description.
+
 **Type**
 
 Type Name, based on Name
