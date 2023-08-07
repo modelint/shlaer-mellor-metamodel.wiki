@@ -27,6 +27,8 @@ So the table in our first statement could be named:
 
 Following this pattern, the names of the three in the second statement example would be:
 
+    Floor_Level Name_Shaft_Shaft ID and Floor_Level Name_Height_Distance
+
     
 
 
