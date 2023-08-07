@@ -1,4 +1,4 @@
-The supported set operations are UNION, INTERSECT, and DIFFERENCE.  Here's an example in Scrall:
+The supported set operations are union, intersect, and difference.  Here's an example in Scrall:
 
    too high ..= Aircraft( Altitude > ceiling )
    too low ..= Aircraft ( Altitude < floor )
