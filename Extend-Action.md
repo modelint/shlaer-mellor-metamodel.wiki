@@ -1,0 +1,1 @@
+The relational extend operation adds a Table Attribute to some Table Flow and sets the value of that Table Attribute for each tuple by evaluating a supplied expression.
