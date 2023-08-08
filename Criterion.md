@@ -13,7 +13,7 @@ The rightmost Criterion is a Ranking Criterion that evaluates to true for any in
 The two criteria are AND'ed together (;) to define a predicate expression in the Restrict Action.
 
 ### Identifiers
-1. ID + Restrict action + Activity + Domain
+1. ID + Action + Activity + Domain
 
 ### Attributes
 #### ID
