@@ -9,4 +9,4 @@ We call this an *equivalence criterion* since the only legal comparisons against
 
 No input Scalar Flow is defined as is the case with a Comparison Criterion. Instead we set the Equivalence Criterion.Value attribute to the compared value and note the associated Scalar type.
 
-Constants are forbidden in our metamodel, so the associated Scalar type must be either a boolean or enumeration Scalar.
+Note that constants other than boolean or enumeration values are forbidden in our metamodel, so the associated Scalar type must be either Boolean or some enumeration Scalar.
