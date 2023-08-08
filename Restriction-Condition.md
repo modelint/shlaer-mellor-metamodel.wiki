@@ -1,0 +1,21 @@
+
+
+
+
+
+
+#### Selection cardinality
+
+By default, the `ALL` value is assumed. Thus all instances matching the Selection Criteria are selected. If no Selection
+Criteria is provided, all instances are selected.
+
+If a numeric cardinality is supplied, typically `1`, a maximum number of instances matching the Selection Criteria up to
+this cardinality are returned. If cardinality of found instances is greater than the selection cardinality, only a
+proper subset of those will be selected. If the number of found instances is less than the selection cardinality, all of
+those that are found will be returned.
+
+It is always possible that zero instances will be returned.
+
+If the selection cardinality is `0`, the empty set will be returned.
+
+**Type:** Cardinality, a positive integer greater or equal to zero or `ALL`
