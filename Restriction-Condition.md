@@ -1,9 +1,12 @@
 
 
+description
 
 
+### Identifiers
+1. ID + Activity + Domain
 
-
+### Attributes
 #### Selection cardinality
 
 By default, the `ALL` value is assumed. Thus all instances matching the Selection Criteria are selected. If no Selection
