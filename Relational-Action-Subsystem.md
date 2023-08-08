@@ -14,15 +14,18 @@ Relationship numbering range: R1150-1199
 + [[Extend Action]]
 + [[Extension Attribute Access]]
 + [[Extension Scalar Input]]
++ [[Extract Action]]
 + [[Project Action]]
 + [[Projected Attribute]]
 + [[Ranking Criterion]]
++ [[Table Action]]
 + [[Relational Action]]
 + [[Rename Action]]
 + [[Restrict Action]]
 + [[Restriction Condition]]
 + [[Set Action]]
 + [[Table Restriction Condition]]
+
 
 ##### Relationship descriptions
 + [[R1150]]
