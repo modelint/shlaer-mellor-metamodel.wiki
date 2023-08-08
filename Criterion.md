@@ -4,13 +4,13 @@ A *criterion*, then, is a boolean evaluation on some Attribute of a Class or Tab
 
 Here is an example Select Action consisting of two criteria:
 
-    Aircraft(Speed > max speed, ^+Altitude)
+    Aircraft(Speed > max speed; ^+Altitude)
 
 The leftmost Criterion evaluates a comparison between an instance's value for `Aircraft.Speed` against the Scalar Flow labled as `max speed`. This constitutes a Comparison Criterion.
 
 The rightmost Criterion is a Ranking Criterion that evaluates to true for any instance where that instance's value of Altitude is greater than or equal to those of all of the other instances in the Class. This may be the case for more than one instance.
 
-The two criteria are AND'ed together to define a predicate expression in the Restrict Action.
+The two criteria are AND'ed together (;) to define a predicate expression in the Restrict Action.
 
 ### Identifiers
 1. ID + Restrict action + Activity + Domain
