@@ -2,7 +2,7 @@ We compare an Attribute against some Scalar Value using a comparison operation s
 equal, and so forth. The criteria evaluates to either true or false.
 
 ### Identifiers
-1. ID + Select action + Activity + Class + Domain
+1. ID + Action + Activity + Domain
 
 ### Attributes
 #### Comparison
