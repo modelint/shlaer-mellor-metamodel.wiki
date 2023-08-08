@@ -2,7 +2,7 @@ The relational extend operation creates an output Table Flow by adding a new Tab
 
 Here is a Scrall example:
 
-    going up cabins #= Cabin( Direction: _up )[>> Delay .Estimate delay( Floor: dest floor, Direction: _up )]
+    going up cabins #= Cabin( Direction: _up )[>> Delay (.Estimate delay( Floor: dest floor, Direction: _up )) ]
 
 This statement creates a new Table Flow named `going up cabins` by selecting all Cabin instances whose attribute matches the enumeration value `_up` and then adding a `Delay` attribute to those attributes already defined on the Cabin class. The delay time for each instance of Cabin is computed by invoking the `Cabin.Estimate Delay( Floor, Direction)` method on each instance.
 
