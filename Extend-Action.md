@@ -13,4 +13,4 @@ This statement creates a new Table Flow named `going up cabins` by selecting all
 #### Extension
 An expression that can be evaluated to yield a value for the added Table Attribute.
 
-**Type:** Expression
+**Type:** Expression, based on String
