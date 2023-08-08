@@ -10,3 +10,17 @@ We call this an *equivalence criterion* since the only legal comparisons against
 No input Scalar Flow is defined as is the case with a Comparison Criterion. Instead we set the Equivalence Criterion.Value attribute to the compared value and note the associated Scalar type.
 
 Note that constants other than boolean or enumeration values are forbidden in our metamodel, so the associated Scalar type must be either Boolean or some enumeration Scalar.
+
+### Identifiers
+1. ID + Action + Activity + Domain
+
+### Attributes
+#### Value
+The compared boolean (true or false) or some enumeration Scalar value.
+
+**Type:** Value Representation, based on String
+
+#### Operation
+Either EQUAL or NOT EQUAL
+
+**Type:** [ EQUAL | NOT EQUAL ] as enumeration
