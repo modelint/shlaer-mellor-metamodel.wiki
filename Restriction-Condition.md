@@ -10,7 +10,7 @@ description
 #### ID
 Either a Select or Restrict Action ID
 
-**Type:** Action ID
+**Type:** Action ID, see [[Action]]
 
 #### Selection cardinality
 
