@@ -21,6 +21,6 @@ The compared boolean (true or false) or some enumeration Scalar value.
 **Type:** Value Representation, based on String
 
 #### Operation
-Either EQUAL or NOT EQUAL
+Either EQUAL (eq) or NOT EQUAL (ne)
 
-**Type:** [ EQUAL | NOT EQUAL ] as enumeration
+**Type:** [ eq | ne ] as enumeration
