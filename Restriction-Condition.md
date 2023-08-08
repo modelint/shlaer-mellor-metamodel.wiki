@@ -7,6 +7,11 @@ description
 1. ID + Activity + Domain
 
 ### Attributes
+#### ID
+Either a Select or Restrict Action ID
+
+**Type:** Action ID
+
 #### Selection cardinality
 
 By default, the `ALL` value is assumed. Thus all instances matching the Selection Criteria are selected. If no Selection
