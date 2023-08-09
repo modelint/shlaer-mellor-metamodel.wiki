@@ -1,7 +1,8 @@
-The relational RESTRICT operation is performed by evaluating a predicate on each tuple in a relation. That predicate will yield a true or false result for each tuple under consideration.
+The relational RESTRICT operation evaluates a predicate on each tuple in a relation. That predicate will yield a true or false result for each tuple. The output relation consists of those tuples that evaluated with the true result.
 
-description
+A *restriction condition* defines a predicate that can be applied to either a set of tuples or a set of instances depending on [[R1152]].
 
+The Restriction Condition consists of a set of criteria of various types (equivalence, comparison, ranking, ...?) all assembled into a predicate expression.
 
 ### Identifiers
 1. ID + Activity + Domain
