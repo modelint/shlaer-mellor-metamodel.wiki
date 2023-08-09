@@ -20,16 +20,22 @@ Consider the following example:
 
 #### Selection cardinality
 
-By default, the `ALL` value is assumed. Thus all instances matching the Selection Criteria are selected. If no Selection
-Criteria is provided, all instances are selected.
+By default, the `ALL` value is assumed. Thus all instances or tuples matching the Restriction Condition are selected. If no criteria
+are provided, all instances are selected.
 
-If a numeric cardinality is supplied, typically `1`, a maximum number of instances matching the Selection Criteria up to
-this cardinality are returned. If cardinality of found instances is greater than the selection cardinality, only a
-proper subset of those will be selected. If the number of found instances is less than the selection cardinality, all of
-those that are found will be returned.
+In some cases it may be desirable to yield a single tuple or instance even if multiple tuples or instances satisfy the Restriction Condition. A combination of Ranking and Comparison Criterion that choose the highest priority `Tasks`, for example, might want to only choose one. If `1` cardinality is specified, at most one tuple or instances will result. Note that zero is always a possibility.
 
-It is always possible that zero instances will be returned.
+It is also possible to insist on `0` instances or tuples as a result. In effect, the empty set is obtained which has a variety of uses in certain computations. Consider the following:
 
-If the selection cardinality is `0`, the empty set will be returned.
+    ready for takeoff ..= Aircraft(0)
+
+In the above statement a Multiple Instance Flow labeled as `ready for takeoff` flowing the empty set of Aircraft. This may appear to do nothing, but, in fact, we have established the Type of the Instance Flow as `Aircraft`. Later on, we could say:
+
+    ready for takeoff += aircraft in position
+
+Here we have added the instances on the right hand side to the left hand side.
+
+
+
 
 **Type:** Cardinality, a positive integer greater or equal to zero or `ALL`
