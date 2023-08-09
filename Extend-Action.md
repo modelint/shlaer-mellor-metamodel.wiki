@@ -10,7 +10,5 @@ This statement creates a new Table Flow named `going up cabins` by selecting all
 1. ID + Activity + Domain
 
 ### Attributes
-#### Extension
-An expression that can be evaluated to yield a value for the added Table Attribute.
 
-**Type:** Expression, based on String
+No non-referential attributes
