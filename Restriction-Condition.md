@@ -1,4 +1,4 @@
-
+The relational RESTRICT operation is performed by evaluating a predicate on each tuple in a relation. That predicate will yield a true or false result for each tuple under consideration.
 
 description
 
