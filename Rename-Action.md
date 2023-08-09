@@ -1,1 +1,3 @@
-A relational RENAME operation takes an input relation with some Table Attribute X and no Table Attribute Y and produces an output relation with a Table Attribute Y that replaces Table Attribute X. The body of the output Table Flow is identical to the body of the input Table Flow or dereferenced Class population of the input Instance Flow.
+A relational RENAME operation takes an input relation with some attribute X and no attribute Y and produces an output relation with an attribute Y that replaces attribute X. The body of the output relation is identical to that of the input relation and the headers are identical with the exception that attribute Y in the output replaces attribute X in the input.
+
+The *rename action* 
