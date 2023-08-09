@@ -5,4 +5,6 @@ A Flow with an explicit name associated with it is a *labeled flow*.
 
 ### Attributes
 #### Name
+A descriptive name
 
+**Type:** Flow Name, based on String
