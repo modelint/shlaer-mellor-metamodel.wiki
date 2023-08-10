@@ -15,9 +15,4 @@ Attribute may or may not correspond to any given class Attribute.
 
 ### Attributes
 
-#### Tuple
-
-If true, this Table Flow is constrained to have a cardinality of 0 or 1. In other words, it may consist of at most 
-one row.
-
-**Type**: Boolean
+No non-referential attributes
