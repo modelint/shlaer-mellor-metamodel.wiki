@@ -15,9 +15,11 @@ Relationship numbering range: R800-R824
 + [[Labeled Flow]]
 + [[Multiple Instance Flow]]
 + [[Non Scalar Flow]]
++ [[Relation Flow]]
 + [[Scalar Flow]]
 + [[Single Instance Flow]]
 + [[Table Flow]]
++ [[Tuple Flow]]
 + [[Unlabeled Flow]]
 
 
