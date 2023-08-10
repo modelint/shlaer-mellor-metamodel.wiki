@@ -1,4 +1,4 @@
-The union, difference, and intersection operations are provided by means of the *Set Action*.
+The union, difference, and intersection operations are provided by means of the *set action*.
 
 ### Identifiers
 1. ID + Activity + Domain
