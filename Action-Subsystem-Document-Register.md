@@ -40,8 +40,8 @@ For class models, the **Other** column shows the relationship numbering range.
 | #   | Title | Author | Creation | Modification | Version | Native | Other |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :--    | :--   |
 | 1   | Signal Action Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2022-5-1 | 0.6.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/signal-action-subsystem) | 850-874
-| 2   | Flow Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2023-6-20 | 1.5.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/flow-subsystem) | 800-824
-| 3   | Select Action Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2023-8-2 | 1.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/select-action-subsystem) | 875-899 |
+| 2   | Flow Subsystem <br /> Class Model | Leon Starr | 2021-9-10 | 2023-8-10 | 1.9.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/flow-subsystem) | 800-824
+| 3   | Select Action Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2023-8-10 | 1.4.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/select-action-subsystem) | 875-899 |
 | 5   | Action Subsystem <br /> Class Model | Leon Starr | 2021-11-87 | 2022-8-25 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/action-subsystem) | 900-924 |
 | 6   | Navigation Subsystem <br /> Class Model | Leon Starr | 2021-9-11 | 2022-3-25 | 0.3.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/navigation-subsystem) | 925-949
 | 7   | Migration Subsystem <br /> Class Model | Leon Starr | 2021-9-25 | 2021-11-25 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/migrate-action-subsystem) | 950-974 |
@@ -51,7 +51,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | 11   | Iteration Subsystem <br /> Class Model | Leon Starr | 2022-5-20 | 2022-5-22 | 0.7.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/iteration-action-subsystem) | 1025-1049 |
 | 12   | Activity Subsystem <br /> Class Model | Leon Starr | 2022-8-14 | 2023-2-4 | 0.7.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/activity-subsystem) | 825-849 |
 | 13   | Computation Subsystem <br /> Class Model | Leon Starr | 2022-8-14 | 2023-7-27 | 0.2.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/computation-subsystem) | 1100-1124 |
-| 14   | Relational Action Subsystem <br /> Class Model | Leon Starr | 2022-8-22 | 2023-8-3 | 0.2.2 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/relational-action-subsystem) | 1150-1199 | 
+| 14   | Relational Action Subsystem <br /> Class Model | Leon Starr | 2022-8-22 | 2023-8-10 | 0.5.4 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/relational-action-subsystem) | 1150-1199 | 
 | 15   | Type Subsystem <br /> Class Model | Leon Starr | 2023-6-20 | 2023-6-23 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/type-subsystem) | 1125-1149 |
 | 16   | Set Action Subsystem <br /> Class Model | Leon Starr | 2023-8-7 | 2023-8-7 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/set-action-subsystem) | 1200-1224 |
 
