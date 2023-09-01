@@ -1,6 +1,6 @@
-The values of one or more attributes of a single Class are accessed by a _read action_.
+The values of one or more Attributes of a single instance of a Class are accessed by a _read action_.
 
-As shown below, the Read Action takes a single instance as input along with a set of Attributes to be read.
+As shown below, the Read Action takes a [[Single Instance Flow]] as input along with a set of [[Attribute]]s to be read.
 
 [[images/attribute-access-subsystem/read-action-10.png]]
 
