@@ -1,6 +1,6 @@
 _mint.sm-meta.action.td.8 / Leon Starr / 2023-8-31 / Version 0.4.0_
 
-Here we model the primitive select action.
+Here we model the primitive actions that read and write attribute values.
 
 Relationship numbering range: R1000-R1024
 
