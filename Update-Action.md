@@ -1,4 +1,4 @@
-The values of one or more Attributes in one or more instances of the same Class are written by an _update action_.
+The values of one or more Attributes in one or more instances of the same Class are written by a _write action_.
 
 [[images/attribute-access-subsystem/update-action-10.png]]
 
