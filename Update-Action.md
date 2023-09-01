@@ -1,6 +1,6 @@
 The values of one or more Attributes in one or more instances of the same Class are written by a _write action_.
 
-[[images/attribute-access-subsystem/update-action-10.png]]
+[[images/attribute-access-subsystem/write-action-10.png]]
 
 The Scrall could be:
 
