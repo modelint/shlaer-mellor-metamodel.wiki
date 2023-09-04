@@ -28,6 +28,7 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | 10   | [Loose Ends Inventory](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-action-10-Loose-Ends-Inventory-Tech-Note) | Leon Starr | 2022-8-7 | 2022-8-7 | 0.1.0 in progress | Wiki |
 | 11   | Parse Experiments | Leon Starr | 2022-8-20 | 2022-8-20 | 0.1.0 in progress | [OmniGraffle](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/technical-notes/mint-sm-meta-action-tn-11.graffle) |
 | 12   | Flow Conversion | Leon Starr | 2023-8-5 | 2023-8-5 | 0.1.0 in progress | [OmniGraffle](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/technical-notes/mint-sm-meta-action-tn-12.graffle) |
+| 13   | Action Inventory | Leon Starr | 2023-8-10 | 2023-9-4 | 0.1.0 in progress | [OmniGraffle](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/technical-notes/mint-sm-meta-action-tn-13.graffle) |
 
      
 
