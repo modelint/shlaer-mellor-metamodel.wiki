@@ -1,6 +1,6 @@
-A Table Flow that contains any number of tuples in its body other than one is a *relation flow*.
+A Relation Flow that may have any cardinality (number of tuples) is a Table Flow.
 
-This is a bit of a misnomer as every Table Flow conveys a relation. But `Relation Flow` is a bit easier to say than `Not a single tuple flow`.
+This name was chosen to distinguish it from a Tuple Flow, also a Relation Flow, whose cardinality is always one.
 
 ### Identifiers
 1. ID + Activity + Domain
