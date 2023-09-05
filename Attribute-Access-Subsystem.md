@@ -10,7 +10,7 @@ Relationship numbering range: R1000-R1024
 + [[Attribute Read Access]]
 + [[Attribute Write Access]]
 + [[Read Action]]
-+ [[Update Action]]
++ [[Write Action]]
 
 ##### Relationship descriptions
 + [[R1000]]
