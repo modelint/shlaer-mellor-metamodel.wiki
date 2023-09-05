@@ -1,6 +1,6 @@
-A Tuple Flow is a Relation Flow populated by exactly one tuple.  In other words, exactly one value is supplied for each Table Attribute in the defining Table.
+A Tuple Flow conveys a Relation populated by exactly one tuple. In other words, the cardinality of a Relation in a Tuple Flow is one.
 
-We have to be careful not confuse the term 'tuple' with a Tuple Flow. A Relation is populated with a set of one or more tuples. So a Tuple Flow conveys a Relation, but the cardinality of that Relation is one.
+This distinction is critical to the Extract Action, for example, which requires a Tuple Flow as input.
 
 ### Identifiers
 1. ID + Activity + Domain
