@@ -7,6 +7,6 @@ An enumeration value that, if matched, triggers the associated Case.
 
 No non-referential attributes.
 
-#### Name
+#### Value
 
 **Type:** Enumeration Value, based on String
