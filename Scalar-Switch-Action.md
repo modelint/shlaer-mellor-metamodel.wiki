@@ -16,8 +16,4 @@ The above example takes its input from the `valve position` temporary variable a
 
 ### Attributes
 
-#### Enumerated type
-
-The type of the supplied scalar value.
-
-**Type:** Type Name
+No non-referential attributes
