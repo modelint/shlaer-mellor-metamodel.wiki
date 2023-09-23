@@ -1,4 +1,5 @@
-A specific enumerated value in a Scalar Flow can enable a set of Actions as a _case_.
+When any value in a set of one or more enumerated values delivered by an input Scalar Flow is matched, it
+enables a set of Actions as a _case_.
 
 ### Identifiers
 1. Flow + Activity + Domain
