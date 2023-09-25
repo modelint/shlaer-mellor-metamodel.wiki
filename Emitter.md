@@ -8,6 +8,11 @@ Finally, let's consider a situation where the completion of multiple upstream Ac
 
 So let's assume we are stuck with a single Activity. We can feed the various Sequence Flows from the upstream Actions into an _emitter_ which outputs a single Sequence Flow only when all of the input Sequence Flows have been enabled. This single output Sequence Flow can then be fed into multiple downstream Actions.
 
+Here is an example of this last scenario both in Scrall and as a data flow diagram:
+
+[[images/conditional-logic-subsystem/emitter-10.png]]
+
+
 ### Identifiers
 1. Output flow + Activity + Domain
 
