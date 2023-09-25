@@ -4,7 +4,7 @@ A _data flow switch_ takes a set of two or more input Data Flows each conveying 
 
 All Data Flows in and out of a Data Flow Switch are by necessity of the same Type. Here is an example of a Data Flow Switch shown both in Scrall and as a data flow diagram:
 
-[[images/flow-subsystem/data-switch-10.png]]
+[[images/flow-subsystem/data-flow-switch-10.png]]
 
 
 ### Identifiers
