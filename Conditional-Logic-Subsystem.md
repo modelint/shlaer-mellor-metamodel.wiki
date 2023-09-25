@@ -11,6 +11,8 @@ Relationship numbering range: R1050-1099
 + [[Control Dependency]]
 + [[Decision Action]]
 + [[Decision Input]]
++ [[Emitter]]
++ [[Emitter Input]]
 + [[Match Value]]
 + [[Result]]
 + [[Scalar Switch Action]]
