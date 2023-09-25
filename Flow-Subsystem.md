@@ -9,9 +9,8 @@ Relationship numbering range: R800-R824
 ##### Class descriptions
 + [[Control Flow]]
 + [[Data Flow]]
++ [[Data Flow Switch]]
 + [[Flow]]
-+ [[Gate]]
-+ [[Gated Flow]]
 + [[Instance Flow]]
 + [[Labeled Flow]]
 + [[Multiple Instance Flow]]
@@ -19,6 +18,7 @@ Relationship numbering range: R800-R824
 + [[Relation Flow]]
 + [[Scalar Flow]]
 + [[Single Instance Flow]]
++ [[Switched Data Flow]]
 + [[Table Flow]]
 + [[Tuple Flow]]
 + [[Unlabeled Flow]]
