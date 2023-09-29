@@ -4,6 +4,16 @@ Often this input is the output of some other Action. But we often perform a sele
 
 Specifically, for a given Class, an Multiple Instance Flow is output which conveys a set of instance references to the entire population of that Class. This output can be the input to a Select Action that applies selection criteria to the entire population of a Class.
 
+### Identifiers
+1. ID + Activity + Domain
+2. Class + Activity + Domain
+3. Output flow + Activity + Domain
+
+#### 1
+A Class Accessor has a unique Action ID within an Activity
+#### 2
+A Class is either Accc
+
 ### Attributes
 
 No non-referential attributes.
