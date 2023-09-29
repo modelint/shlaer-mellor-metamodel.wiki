@@ -8,11 +8,6 @@ Specifically, for a given Class, an Multiple Instance Flow is output which conve
 1. Class + Activity + Domain
 2. Output flow + Activity + Domain
 
-#### 1
-A Class is or is not Accessed within a given Activity
-#### 2
-A Class Accessor outputs a single Multiple Instance Flow
-
 ### Attributes
 
 No non-referential attributes.
