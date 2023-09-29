@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.2 / Leon Starr / Version 2.0.0_
+_mint.sm-meta.action.td.2 / Leon Starr / Version 2.1.0_
 
 Here we model data and control flows.
 
@@ -7,6 +7,7 @@ Relationship numbering range: R800-R824
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/flow-subsystem/flow-cd.pdf)
 
 ##### Class descriptions
++ [[Class Accessor]]
 + [[Control Flow]]
 + [[Data Flow]]
 + [[Data Flow Switch]]
@@ -37,3 +38,5 @@ Relationship numbering range: R800-R824
 + [[R809]]
 + [[R810]]
 + [[R811]]
++ [[R883]]
++ [[R884]]
