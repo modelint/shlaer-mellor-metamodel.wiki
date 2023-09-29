@@ -7,7 +7,3 @@ Specifically, for a given Class, an Multiple Instance Flow is output which conve
 ### Attributes
 
 No non-referential attributes.
-
-#### Name
-
-**Type:** X, based on String
