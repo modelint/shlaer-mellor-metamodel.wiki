@@ -7,6 +7,7 @@ Relationship numbering range: R875-R899
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/select-action-subsystem/select-action-cd.pdf)
 
 ##### Class descriptions
++ [[Class Accessor]]
 + [[Identifier Select]]
 + [[Many Select]]
 + [[Select Action]]
@@ -20,3 +21,5 @@ Relationship numbering range: R875-R899
 + [[R879]]
 + [[R880]]
 + [[R882]]
++ [[R883]]
++ [[R884]]
