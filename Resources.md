@@ -30,6 +30,8 @@ Here are some links to documents that inform the metamodel development effort.
 
 ##### [BB94] [Building Bridges: A Preliminary Report](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/bldbridg.pdf)
 
+##### [BB99] [Avoid Explcit Bridging Project Technology Presentation](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/pt-half-table-presentation.pdf)
+
 ##### [LSSYNC] [Time and Synchronization in Executable UML](https://www.modelint.com/time-and-synchronization-in-executable-uml)
 
 ## Model Realization (Andrew Mangogna)
