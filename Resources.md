@@ -51,5 +51,8 @@ Specific notes on translating action language to micca actions
 ##### [Bridging](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/upld_bleclient.pdf)
 Andrew has some useful notes on implementing implicit bridges between a Remote Sensor Upload and a Bluetooth domain.
 
+##### [Implicit Bridging Notes](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/implicit-bridging.pdf)
+More notes on external entities and bridging from Andrew Mangogna.
+
 ##### NEW!!! [CTM] [Code to Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micro_bottom_up.pdf)
 Here is an early draft of Andrew's Code to Models Book
