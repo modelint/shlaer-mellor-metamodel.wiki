@@ -4,7 +4,9 @@ The System is also the outer boundary of the metamodel scope. That said, we can 
 
 Rather than model more than one System at a time, domain libraries and such, we limit ourselves to a single System when we think about populating the metamodel.
 
-That said, a libary of reusable domains can be accomplished by defining a number of Systems each contaning a single Modeled Domain. These mini-systems are really just library components that can be copied or otherwise processed to contribute to a separate real System with multiple Domain components.
+That said, a libary of reusable domains can be accomplished by defining a number of Systems each contaning a single Modeled Domain. These mini-systems would serve as  library components to be copied or otherwise processed to contribute to a separate real System with multiple Domain components.
+
+At any rate, each complete populated metamodel can be thought of as a single populated System.
 
 ### Identifiers
 1. Name
