@@ -6,7 +6,7 @@ With this scheme in place, it is possible to ensure that any model elements (Sta
 
 Subsystem range: 1-19
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/domain-subsystem/domain-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/class-metamodel/domain-subsystem/domain.pdf)
 
 ##### Class descriptions
 + [[Domain]]
