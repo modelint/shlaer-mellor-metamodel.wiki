@@ -46,6 +46,14 @@
 #### [[Type Subsystem]]
 
 
+---
+
+### Execution
+
+### [[Context Subsystem]]
+### [[Execution Subsystem]]
+
+
 
 ### Technical Notes
 #### [1 Reading and Updating Attributes](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Reading-and-Updating-Attributes-Tech-Note)
