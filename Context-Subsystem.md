@@ -6,9 +6,9 @@ You can define a minimal Context where no Classes are instantiated. In this situ
 
 When we save the aggregate state of a system, we can think of saving its context. When we think about running a scenario against a populated system, we can define an initial Context to be supplied to that scenario.
 
-Subsystem range: 2000-2099
+Subsystem range: 2000-2049
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/execution/context-subsystem/context-cd.pdf)
 
 ##### Class descriptions
 + [[Instance]]
