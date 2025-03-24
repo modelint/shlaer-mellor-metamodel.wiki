@@ -10,6 +10,10 @@ Subsystem range: 2000-2099
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/execution/execution-subsystem/execution_cd.pdf)
 
+#### State machine diagrams
+
+##### [State Machine]()
+
 ##### Class descriptions
 
 + [[Action Execution]]
