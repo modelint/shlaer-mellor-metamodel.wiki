@@ -50,7 +50,6 @@
 
 ### Metamodel Execution
 
-#### [[Context Subsystem]]
 #### [[Execution Subsystem]]
 
 ---
