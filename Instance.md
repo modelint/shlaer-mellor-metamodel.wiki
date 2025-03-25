@@ -18,7 +18,7 @@ Each Class has its own local Instance numbering scope.
 
 #### ID
 
-This ID is not to be confused with the [[Identifier]] of the Class. Instead, this is a single numeric name such as I1, I2, ...
+This ID is not to be confused with the [[Identifier]] of the Class. Instead, this is a single numeric name such as `I1`, `I2`, ...
 
 It serves to uniquely distinguish Instances of ANY Class and exists at the metamodel level beyond the reach of
 any user model. This ID is invisible to any Actions, for example, which use [[Identifier]] value instead.
