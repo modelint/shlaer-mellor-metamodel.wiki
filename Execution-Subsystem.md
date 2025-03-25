@@ -1,6 +1,8 @@
 _mint.sm-meta.xe.td.1 / Leon Starr / Version 0.1.0 / 2025-3-24_
 
-The vast bulk of the Shlaer-Mellor Metamodel subsystems are concerned with specifying modeling language semantics. They define the building blocks and the rules for combining them to specify the logic and dynamics of a user's software system.
+The vast bulk of the Shlaer-Mellor Metamodel subsystems are concerned with specifying modeling language semantics. They define the building blocks and the rules for combining these components to define the logic and dynamics of a user's software system.
+
+Let's say that you are a user defining the Elevator Case Study system, for example. The building blocks of the modeling language give you classes, attributes, relationships of various types, lifecycles, assigners, and so forth.
 
 Here, in this very small subsystem, we model the dynamic properties of populated running models.
 
