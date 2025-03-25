@@ -6,6 +6,7 @@ We often represent an instance as a row of a table with a value supplied for eac
 
 Here are our six example instances:
 
+[[images/execution-subsystem/instance_01.png]]
 
 
 ### Identifiers
