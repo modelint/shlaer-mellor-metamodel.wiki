@@ -5,6 +5,7 @@ See [[R2016]] for a detailed explanation.
 
 ### Identifiers
 1. Instance + Method + Class + Domain
+2. Activity execution + Domain
 
 ### Attributes
 
