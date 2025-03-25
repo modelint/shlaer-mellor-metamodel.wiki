@@ -14,8 +14,13 @@ Here are our six example instances:
 
 ### Attributes
 
-No non-referential attributes.
+#### ID
 
-#### Name
+This ID is not to be confused with the [[Identifier]] of the Class. Instead, this is a single numeric name such as I1, I2, ...
 
-**Type:** X, based on String
+It serves to uniquely distinguish Instances of ANY Class using the same naming system and exists at the metamodel level beyond the reach of
+any user model. This ID is invisible to any Actions, for example, which use [[Identifier]] value instead.
+
+We use this ID attribute to organize dynamic metamodel compoents such as State Machines. 
+
+**Type:** Instance ID, based on Nominal
