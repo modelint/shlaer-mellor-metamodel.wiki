@@ -4,7 +4,7 @@ This results in the execution of all Actions defined in that Method.
 See [[R2016]] for a detailed explanation.
 
 ### Identifiers
-1. Instance + Anum + Class + Domain
+1. Instance + Method + Class + Domain
 
 ### Attributes
 
