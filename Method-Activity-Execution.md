@@ -1,4 +1,5 @@
-This is a Method being executed by an Instance of the same Class where the Method is defined.
+When a Method is called it is directed at some Instance of the Class where the Method is defined.
+This results in the execution of all Actions defined in that Method.
 
 See [[R2016]] for a detailed explanation.
 
