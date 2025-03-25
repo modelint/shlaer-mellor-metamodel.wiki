@@ -2,7 +2,11 @@ _mint.sm-meta.xe.td.1 / Leon Starr / Version 0.1.0 / 2025-3-24_
 
 The vast bulk of the Shlaer-Mellor Metamodel subsystems are concerned with specifying modeling language semantics. They define the building blocks and the rules for combining these components to define the logic and dynamics of a user's software system.
 
-Let's say that you are a user defining the Elevator Case Study system, for example. The building blocks of the modeling language give you classes, attributes, relationships of various types, lifecycles, assigners, and so forth.
+Let's say that you are a user defining the Elevator Case Study system, for example. The building blocks of the modeling language give you classes, attributes, relationships of various types, lifecycles, assigners, actions, and so forth. You name and combine these to create a model of the Elevator domain.
+
+To breathe life into that elevator model, you need to populated the classes with instances: shafts, cabins, floors and such. For each instance of a class with a lifecycle defined, you want to put that instance in an initial state. And then you want to trigger events to kick the system into action and watch the instances move through their states executing actions.
+
+
 
 Here, in this very small subsystem, we model the dynamic properties of populated running models.
 
