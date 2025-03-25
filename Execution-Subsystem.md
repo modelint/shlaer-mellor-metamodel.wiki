@@ -14,6 +14,8 @@ This is the one subystem where we'll actually need to create state machines to e
 
 By design, the Shlaer-Mellor methodology keeps the rules of dynamic behavior to a bare minimum. This philosophy puts the spotlight on the user's system structure, logic, and behavior rather than on intricate mechanics of a modeling language.
 
+Consequently, we need only this one small and simple subsystem to express the dynamic rules of our entire modeling language.
+
 
 Subsystem range: 2000-2099
 
