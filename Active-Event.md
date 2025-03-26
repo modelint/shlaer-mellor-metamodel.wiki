@@ -7,6 +7,9 @@ A State Machine processes a single Dispatched Event at a time. The one currently
 
 #### Response
 
-The Shlaer-Mellor modeling language specifies exactly three possible responses to any Dispatched Event: transition to some state, ignore the event, can't happen
+The Shlaer-Mellor modeling language specifies exactly three possible responses to any Dispatched Event: transition to some state, ignore the event, can't happen.
+
+The response is determined from a state table where we look up the current state and the incoming Dispatched Event.  The state table is defined by [[R505]].
+
 
 **Type:** Event Response`:: [ T | IGN | CH ]
