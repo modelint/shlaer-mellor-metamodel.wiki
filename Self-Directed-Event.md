@@ -4,8 +4,6 @@
 
 ### Attributes
 
-No non-referential attributes.
+#### Order
 
-#### Name
-
-**Type:** X, based on String
+**Type:** Ordinal, based on Natural Number
