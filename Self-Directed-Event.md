@@ -20,10 +20,9 @@ finshed the first part -> me
 
 Here a number of actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we simply wait and do nothing.
 
+These are the ONLY intended use cases for self directed events.
 
-These are the ONLY intended use case for self directed events.
-
-This means that a delayed event to self should be treated like any non-self directed event.
+Now consider a case where an instance supplies an explicit [[Delivery Time]] on an event sent to itself. This event will be dispatched as a Non Self Directed Event, since it should be treated like any non-self directed event.
 
 ### Identifiers
 1. ID + State Machine + Domain
