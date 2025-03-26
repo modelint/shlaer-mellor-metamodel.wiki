@@ -11,7 +11,17 @@ In the action language above we evaluate an input scalar flow named `too hot` an
 
 For this logic to work correctly it is critical that no intervening Non Self Directed Event be selected prior to completing our logic and that means that we always process all Self Directed Events before processing any Non Self Directed Event.
 
-This is the ONLY intended use case for self directed events.
+Another use case simply splits a big state into two smaller states like so:
+
+```
+// various actions inserted here and then...
+finshed the first part -> me
+```
+
+Here a number of actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we simply wait and do nothing.
+
+
+These are the ONLY intended use case for self directed events.
 
 This means that a delayed event to self should be treated like any non-self directed event.
 
