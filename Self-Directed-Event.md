@@ -1,3 +1,17 @@
+The purpose of a Self Directed Event is to handle complex conditional logic using multiple sequential Real States.
+
+Typically you might have an action like this:
+
+```
+too hot?
+    initiate cooling -> : sit comfortably -> me
+```
+
+In the action language above we evaluate an input scalar flow named `too hot` and signal one of two possible events to self.
+
+For this logic to work correctly it is critical that no intervening Non Self Directed Event be selected prior to completing our logic and that means that we always process all Self Directed Events before processing any Non Self Directed Event.
+
+
 ### Identifiers
 1. ID + State Machine + Domain
 2. Order + State Machine + Domain
