@@ -34,7 +34,7 @@ Subsystem range: 2000-2099
 + [[Dispatched Event]]
 + [[Instance]]
 + [[Instance State Machine]]
-+ [[Method Activity Execution]]
++ [[Method Execution]]
 + [[Multiple Assigner State Machine]]
 + [[Non Self Directed Event]]
 + [[Self Directed Event]]
