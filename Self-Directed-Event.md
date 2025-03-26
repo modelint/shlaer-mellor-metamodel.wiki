@@ -6,4 +6,4 @@
 
 #### Order
 
-**Type:** Ordinal, based on Natural Number
+**Type:** Ordinal, based on Positive Integer
