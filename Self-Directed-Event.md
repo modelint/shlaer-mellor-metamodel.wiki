@@ -13,8 +13,7 @@ For this logic to work correctly it is critical that no intervening Non Self Dir
 
 This is the ONLY intended use case for self directed events.
 
-Thus, we treat delayed events to self as 
-
+This means that a delayed event to self should be treated like any non-self directed event.
 
 ### Identifiers
 1. ID + State Machine + Domain
