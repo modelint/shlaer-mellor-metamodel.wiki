@@ -1,4 +1,4 @@
-The behavior of each Instance of a Class defining a Lifecycle is managed by a distinct Instance State Machine.
+The behavior of each [[Instance]] of a [[Class]] defining a [[Lifecycle]] is managed by a distinct Instance State Machine.
 
 
 ### Identifiers
