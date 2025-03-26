@@ -11,6 +11,10 @@ In the action language above we evaluate an input scalar flow named `too hot` an
 
 For this logic to work correctly it is critical that no intervening Non Self Directed Event be selected prior to completing our logic and that means that we always process all Self Directed Events before processing any Non Self Directed Event.
 
+This is the ONLY intended use case for self directed events.
+
+Thus, we treat delayed events to self as 
+
 
 ### Identifiers
 1. ID + State Machine + Domain
