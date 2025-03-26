@@ -1,4 +1,4 @@
-A Single Assigner defines only one State Machine for the [[Association]] it manages.
+A Single Assigner defines only one [[State Machine]] for the [[Association]] it manages.
 
 
 ### Identifiers
