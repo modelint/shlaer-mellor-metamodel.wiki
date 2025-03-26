@@ -7,7 +7,7 @@ too hot?
     initiate cooling -> : sit comfortably -> me
 ```
 
-In the action language above we evaluate an input scalar flow named `too hot` and signal one of two possible events to self.
+In the action language above we evaluate an input scalar flow named `too hot` and signal one of two possible events to self. Presumably, each of these self directed events triggers a Transition to a different Real State where appropriate action is taken.
 
 For this logic to work correctly it is critical that no intervening Non Self Directed Event be selected prior to completing our logic and that means that we always process all Self Directed Events before processing any Non Self Directed Event.
 
