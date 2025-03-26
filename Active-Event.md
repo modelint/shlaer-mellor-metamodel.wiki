@@ -12,4 +12,4 @@ The Shlaer-Mellor modeling language specifies exactly three possible responses t
 The response is determined from a state table where we look up the current state and the incoming Dispatched Event.  The state table is defined by [[R505]].
 
 
-**Type:** Event Response`:: [ T | IGN | CH ]
+**Type:** Event Response`:: [ T | IGN | CH ]`
