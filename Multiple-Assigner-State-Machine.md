@@ -1,4 +1,4 @@
-
+A [[Multiple Assigner]] requires a distinct State Machine for each partitioning Instance.
 
 ### Identifiers
 1. ID + Domain
