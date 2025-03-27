@@ -5,7 +5,7 @@
 
 No non-referential attributes.
 
-#### Value
+#### Text value
 
 Each value has a distinct [[Type]], but it may be helpful to show the value in string form for diagnostic purposes.
 
