@@ -1,3 +1,5 @@
+The value actually supplied for a [[Required Parameter Value]] in the associated [[Event Specification]].
+
 ### Identifiers
 1. Event + State machine + Parameter + State signature + Domain
 
