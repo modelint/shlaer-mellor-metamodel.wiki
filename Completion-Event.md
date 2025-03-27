@@ -50,7 +50,6 @@ If a Completion Event is pending for some State Machine and another is dispatche
 
 ### Identifiers
 1. ID + State Machine + Domain
-2. Order + State Machine + Domain
 
 ### Attributes
 
