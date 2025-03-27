@@ -20,7 +20,9 @@ finshed the first part -> me
 
 Here a number of actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we just wait.
 
-In the 
+A distinction has historically been made in Shlaer-Mellor between the handling of self directed and non-self directed events. It has always been understood that any self directed event will be processed before any non self directed event.
+
+But the self vs. non-self naming has let to much confusion in a number of edge cases.
 
 
 These are the ONLY intended use cases for self directed events.
