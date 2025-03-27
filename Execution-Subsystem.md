@@ -34,7 +34,7 @@ Subsystem range: 2000-2099
 + [[Destination State]]
 + [[Dispatched Event]]
 + [[Instance]]
-+ [[Instance State Machine]]
++ [[Lifecycle State Machine]]
 + [[Method Execution]]
 + [[Multiple Assigner State Machine]]
 + [[Signaled Event]]
