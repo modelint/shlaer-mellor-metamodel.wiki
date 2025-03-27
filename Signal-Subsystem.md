@@ -16,7 +16,7 @@ Relationship numbering range: R850-R874
 + [[Signal Creation Action]]
 + [[Signal EE Action]]
 + [[Signal Instance Set Action]]
-+ [[Supplied Parameter Value]]
++ [[Required Parameter Value]]
 
 ##### Relationship descriptions
 + [[R850]]
