@@ -22,12 +22,29 @@ Here a number of actions are processed and then we send a self directed event so
 
 A distinction has historically been made in Shlaer-Mellor between the handling of self directed and non-self directed events. It has always been understood that any self directed event will be processed before any non self directed event.
 
-But the self vs. non-self naming has let to much confusion in a number of edge cases.
+But the self vs. non-self naming has let to some confusion when boundaries of the originally intended use cases are pushed to absurdity.
 
+For example, let's say you have a State Activity that sends multiple self directed events like this:
 
-These are the ONLY intended use cases for self directed events.
+```
+   go1 -> me
+   go2 -> me
+   go3 -> me
+```
 
-Now consider a case where an instance supplies an explicit [[Delivery Time]] on an event sent to itself. This event will be dispatched as a Non Self Directed Event, since it should be treated like any non-self directed event.
+Here we end up dispatching multiple self directed events while in the same Real State. This will just complicate our state model logic with no benefit. In fact, there should never be more than one Completion Event pending for a given State Machine at any time.
+
+And what does it mean to send a delayed event to self?
+
+```
+    continue -> me @ some delay
+```
+
+This is certainly not in keeping with our logic completion goals.
+
+To avoid all this nonsense, we refer to a self directed event instead as a Completion Event.
+All other Dispatched Events are Signaled either from and to the same instance or from some external Activity.
+
 
 ### Identifiers
 1. ID + State Machine + Domain
