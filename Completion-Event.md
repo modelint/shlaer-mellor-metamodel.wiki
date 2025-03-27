@@ -1,6 +1,6 @@
-The purpose of a Self Directed Event is to handle complex conditional logic using multiple sequential Real States.
+The purpose of a Completion Event is to make it easy to handle conditional logic or to simplify a State Activity by splitting it across one or more Real States.
 
-Typically you might have an action like this:
+In the first use case you might have an action like this:
 
 ```
 too hot?
@@ -9,16 +9,19 @@ too hot?
 
 In the action language above we evaluate an input scalar flow named `too hot` and signal one of two possible events to self. Presumably, each of these self directed events triggers a Transition to a different Real State where appropriate action is taken.
 
-For this logic to work correctly it is critical that no intervening Non Self Directed Event be selected prior to completing our logic and that means that we always process all Self Directed Events before processing any Non Self Directed Event.
+For this logic to work correctly, no arriving Signaled Event should be processed until completing our logic. So if a `disable cooling` event were to be signaled from somewhere and available after we complete the State Activity, we would first resolve the conditional logic by selecting the self directed event and transitioning to any destination state first.
 
 Another use case simply splits a big state into two smaller states like so:
 
 ```
-// various actions inserted here and then...
+// various actions of the first state here and then...
 finshed the first part -> me
 ```
 
-Here a number of actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we simply wait and do nothing.
+Here a number of actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we just wait.
+
+In the 
+
 
 These are the ONLY intended use cases for self directed events.
 
