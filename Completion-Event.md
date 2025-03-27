@@ -45,6 +45,8 @@ This is certainly not in keeping with our logic completion goals.
 To avoid all this nonsense, we refer to a self directed event instead as a Completion Event.
 All other Dispatched Events are Signaled either from and to the same instance or from some external Activity.
 
+If a Completion Event is pending for some State Machine and another is dispatched to the same State Machine, this will result in a model execution error.
+
 
 ### Identifiers
 1. ID + State Machine + Domain
