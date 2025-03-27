@@ -7,6 +7,6 @@ No non-referential attributes.
 
 #### Value
 
-Each value has a distinct type, but it may be helpful to show the value in string form regardless of type for diagnostic purposes.
+Each value has a distinct type, but it may be helpful to show the value in string form regardless of [[Type]] for diagnostic purposes.
 
 **Type:** Value Representation, based on String
