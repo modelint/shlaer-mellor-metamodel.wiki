@@ -37,7 +37,7 @@ Subsystem range: 2000-2099
 + [[Instance State Machine]]
 + [[Method Execution]]
 + [[Multiple Assigner State Machine]]
-+ [[Non Self Directed Event]]
++ [[Signaled Event]]
 + [[State Activity Execution]]
 + [[Single Assigner State Machine]]
 + [[State Machine]]
