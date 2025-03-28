@@ -42,7 +42,6 @@ Subsystem range: 2000-2099
 + [[State Activity Execution]]
 + [[Single Assigner State Machine]]
 + [[State Machine]]
-+ [[Supplied Parameter Value]]
 
 
 ##### Relationship descriptions
@@ -59,7 +58,6 @@ Subsystem range: 2000-2099
 + [[R2010]]
 + [[R2011]]
 + [[R2012]]
-+ [[R2013]]
 + [[R2014]]
 + [[R2015]]
 + [[R2016]]
