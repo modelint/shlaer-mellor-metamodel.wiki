@@ -9,4 +9,8 @@ Typically a Signaled Event originates from a State Activity in some other State 
 
 ### Attributes
 
-No non-referential attributes.
+#### Arrival time
+
+The time at which this Dispatched Event happened, not when it is later selected for processing. Thus we set the time value upon creation of the Dispatched Event and do not adjust it later.
+
+**Type:** Time
