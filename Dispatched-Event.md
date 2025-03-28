@@ -5,8 +5,4 @@ Whereas an [[Event]] defines something that can potentially happen, a *Dispatche
 
 ### Attributes
 
-#### Arrival time
-
-The time at which this Dispatched Event happened, not when it is later selected for processing. Thus we set the time value upon creation of the Dispatched Event and do not adjust it later.
-
-**Type:** Time
+No non-referential attributes.
