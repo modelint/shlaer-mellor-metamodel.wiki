@@ -37,6 +37,7 @@ Subsystem range: 2000-2099
 + [[Lifecycle State Machine]]
 + [[Method Execution]]
 + [[Multiple Assigner State Machine]]
++ [[Sender]]
 + [[Signaled Event]]
 + [[State Activity Execution]]
 + [[Single Assigner State Machine]]
