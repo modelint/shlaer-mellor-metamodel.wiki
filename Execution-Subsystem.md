@@ -16,6 +16,8 @@ By design, the Shlaer-Mellor methodology keeps the rules of dynamic behavior to 
 
 Consequently, we need only this one small and simple subsystem to express the dynamic rules of our entire modeling language.
 
+*Note: Well, maybe two small subsystems if we split Activity Execution out*
+
 
 Subsystem range: 2000-2099
 
