@@ -9,7 +9,7 @@ too hot?
 
 In the action language above we evaluate an input scalar flow named `too hot` and signal one of two possible events to self. Presumably, each of these self directed events triggers a Transition to a different Real State where appropriate action is taken.
 
-For this logic to work correctly, no arriving Signaled Event should be processed until completing our logic. So if a `disable cooling` event were to be signaled from somewhere and available after we complete the State Activity, we would first resolve the conditional logic by selecting the self directed event and transitioning to any destination state first.
+For this logic to work correctly, no arriving [[Interaction Event]] should be processed until completing our logic. So if a `disable cooling` event were to be signaled from somewhere and available after we complete the State Activity, we would first resolve the conditional logic by selecting the self directed event and transitioning to any destination state first.
 
 Another use case simply splits a big state into two smaller states like so:
 
@@ -18,7 +18,7 @@ Another use case simply splits a big state into two smaller states like so:
 finshed the first part -> me
 ```
 
-Here a number of actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we just wait.
+Here a number of Actions are processed and then we send a self directed event so that we can move on to the next State where we either continue with more actions or, and this is fairly common, simply land on a state where we just wait.
 
 A distinction has historically been made in Shlaer-Mellor between the handling of self directed and non-self directed events. It has always been understood that any self directed event will be processed before any non self directed event.
 
