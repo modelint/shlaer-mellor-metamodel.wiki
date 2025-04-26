@@ -14,6 +14,7 @@ Relationship numbering range: R975-R999
 + [[Delegated Create Action]]
 + [[Delegated Facet Instantiation]]
 + [[Delete Action]]
+* [[Deletion Flow]]
 + [[Explicit Initialization]]
 + [[Facet Create In State]]
 + [[Facet Instantiation]]
