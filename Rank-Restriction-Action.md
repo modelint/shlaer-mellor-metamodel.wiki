@@ -10,6 +10,8 @@ The Scrall `^+` symbol indicates that we want a single highest value of Altitude
 
 (If you are familiar with the Scrall syntax it may seem that the ..= select many assigner is redundant, but more than one ranked comparison may appear in the same select statement, so we still specify the distinct cardinalities, one for the overall selection and one per ordered attribute selection).
 
+Without our convenience action, we would need to break this statement down into the following data flow diagram:
+
 
 
 ### Identifiers
