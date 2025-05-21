@@ -24,6 +24,8 @@ It's data flow diagram looks like this:
 
 [[images/relational-action-subsystem/rank-restrict-action-20.png]]
 
+Here the RANK, RESTRICT, and PROJECT are condensed into the single RANK RESTRICT Relational Action.
+
 
 
 
