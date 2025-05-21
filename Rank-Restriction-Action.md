@@ -24,9 +24,13 @@ It's data flow diagram looks like this:
 
 [[images/relational-action-subsystem/rank-restrict-action-20.png]]
 
-Here the RANK, RESTRICT, and PROJECT are condensed into the single RANK RESTRICT Relational Action.
+Here the RANK, RESTRICT, and PROJECT are condensed into the single RANK RESTRICT Relational Action. This is particularly helpful since the whole `_rank` addition, manipulation, and removal is now transparent so that the modeler can focus on the real goal which is simply to choose the greatest or least value or values.
 
+To get our second statement,
 
+    lowest flyers ..= Aircraft(^^-Altitude)
+
+where we want potentially multiple instances, we just change the cardinality input to RANK RESTRICT from ONE to ALL. For now at least, the intermediate values (like the top or bottom two) are not supported.
 
 
 ### Identifiers
