@@ -14,6 +14,8 @@ Without our convenience action, we would need to break this statement down into 
 
 [[images/relational-action-subsystem/rank-restrict-action-10.png]]
 
+The first select uses a [[Class Accessor]]
+
 ### Identifiers
 1. ID + Activity + Domain
 
