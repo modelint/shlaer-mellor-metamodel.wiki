@@ -38,28 +38,16 @@ where we want potentially multiple instances, we just change the cardinality inp
 
 ### Attributes
 
-#### Order
+#### Extent
 
+Here you ask for the greatest or least of the input values. This is not to be confused with the choice of ranking which will be either ascending (in the case of least) and descending to select the greatest value.
 
-**Type:** Ascending Descending `:: [ ascending | descending ]`
+**Type:** Greatest Least `:: [ greatest | least ]`
 
 #### Selection cardinality
 
-By default, the `ALL` value is assumed. Thus all instances or tuples matching the Restriction Condition are selected. If no criteria
-are provided, all instances are selected.
+When multiple matching input values at either extreme (many highest aircraft at the same altitude, or possibly all aircraft at the same altitude) the cardinality determines whether one or all instances with matching values are returned.  
 
-In some cases it may be desirable to yield a single tuple or instance even if multiple tuples or instances satisfy the Restriction Condition. A combination of Ranking and Comparison Criterion that choose the highest priority `Tasks`, for example, might want to only choose one. If `1` cardinality is specified, at most one tuple or instances will result. Note that zero is always a possibility.
+If the cardinality is one, the tuple selected among many matching values is indeterminate. If this matters, the modeler must supply further restriction criteria to the Restrict Action.
 
-It is also possible to insist on `0` instances or tuples as a result. In effect, the empty set is obtained which has a variety of uses in certain computations. Consider the following:
-
-    ready for takeoff ..= Aircraft(0)
-
-In the above statement a Multiple Instance Flow labeled as `ready for takeoff` flowing the empty set of Aircraft. This may appear to do nothing, but, in fact, we have established the Type of the Instance Flow as `Aircraft`. Later on, we could say:
-
-    ready for takeoff += aircraft in position
-
-Here we have added the instances on the right hand side to the left hand side.
-
-Notice also that the `ready for takeoff` label is now a name that refers to two distinct Instance Flows, the flow from the Selection Action and the flow from the Instance Set Action (ADD).
-
-**Type:** Cardinality, a positive integer greater or equal to zero or `ALL`
+**Type:** Selection Cardinality `:: [ one | all ]`
