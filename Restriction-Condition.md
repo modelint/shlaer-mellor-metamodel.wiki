@@ -40,7 +40,4 @@ Here we have added the instances on the right hand side to the left hand side.
 
 Notice also that the `ready for takeoff` label is now a name that refers to two distinct Instance Flows, the flow from the Selection Action and the flow from the Instance Set Action (ADD).
 
-
-
-
 **Type:** Cardinality, a positive integer greater or equal to zero or `ALL`
