@@ -12,7 +12,7 @@ The Scrall `^+` symbol indicates that we want a single highest value of Altitude
 
 Without our convenience action, we would need to break this statement down into the following data flow diagram:
 
-[[images/rank-restrict-action.png]]
+[[images/rank-restrict-action-10.png]]
 
 ### Identifiers
 1. ID + Activity + Domain
