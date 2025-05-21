@@ -14,7 +14,7 @@ Without our convenience action, we would need to break this statement down into 
 
 [[images/relational-action-subsystem/rank-restrict-action-10.png]]
 
-The first select uses a [[Class Accessor]] to flow all of the Aircraft instances into the RANK action which performs an implicit EXTEND adding a Table Attribute named `_rank` where all Aircraft tuples are ranked by increasing (ascending) Altitude. The resulting relation is fed into a RESTRICT action which grabs the _rank value 1 (there can be only one even if there are multiple Aircraft at the same lowest altitude since _rank is a key).
+A [[Class Accessor]] flows all of the Aircraft instances into the RANK action which performs an implicit EXTEND adding a Table Attribute named `_rank` where all Aircraft tuples are ranked by increasing (ascending) Altitude. The resulting relation is fed into a RESTRICT action which grabs the _rank value 1 (there can be only one even if there are multiple Aircraft at the same lowest altitude since _rank is a key).
 
 This single tuple flows into a PROJECT ([[Project Action]]) which passes all Attributes through except for `_rank`. This output is then assigned to lowest flyers after being cast back to an instance flow as directed by the `..=` assignment operator.
 
