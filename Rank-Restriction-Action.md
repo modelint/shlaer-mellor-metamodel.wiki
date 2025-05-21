@@ -1,8 +1,16 @@
 Sometimes you need to select the tuple or instance with the greatest or least value of some Attribute.
 
-For example, here is a Scrall statement that selects an instance of Aircraft at the lowest Altitude:
+For example, here is a Scrall statement that selects one instance of Aircraft at the lowest Altitude:
 
-    lowest flyer .= Aircraft(1, ^+Altitude)
+    lowest flyer .= Aircraft(^+Altitude)
+
+The Scrall `^+` symbol indicates that we want a single highest value of Altitude. If we wanted all Aircraft at the same greatest Altitude, we might have written:
+
+    lowest filyers ..= Aircraft(^^+Altitude)
+
+(If you are familiar with the Scrall syntax it may seem that the ..= select many assigner is redundant, but more than one ranked comparison may appear in the same select statement, so we still specify the distinct cardinalities, one for the overall selection and one per ordered attribute selection).
+
+
 
 
 
