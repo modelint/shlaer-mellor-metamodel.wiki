@@ -1,6 +1,6 @@
-A Tuple Flow conveys a Relation populated by exactly one tuple. In other words, the cardinality of a Relation in a Tuple Flow is one.
+A Tuple Flow conveys a Relation populated by zero or one tuple.
 
-This distinction is critical to the [[Extract Action]], for example, which requires a Tuple Flow as input.
+Any Action, such as the the [[Extract Action]] that requires a tuple input must still verify that a tuple is present.
 
 Certain Relational Actions such as [[Rank Restrict Action]] and [[Restrict Action]] are capable of outputting either a [[Table Flow]] or a Tuple Flow.
 
