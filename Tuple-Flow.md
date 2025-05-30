@@ -1,12 +1,10 @@
-A Tuple Flow conveys a Relation populated by zero or one tuple.
-
-Any Action, such as the the [[Extract Action]] that requires a tuple input must still verify that a tuple is present.
-
 Certain Relational Actions such as [[Rank Restrict Action]] and [[Restrict Action]] are capable of outputting either a [[Table Flow]] or a Tuple Flow.
 
-Care must be taken when defining an Activity that produces intermediate Tuple Flows. If for example, during runtime, a restriction that specifies a Tuple Flow output yields no tuple (zero tuples) the Action receiving the Tuple Flow as input may raise an exception.
+A Tuple Flow is emitted when the selection cardinality is ONE. And this cardinality only guarantees that zero or one tuple will be generated as output.
 
-So if zero is a possibility, the producer should output a Table Flow instead.
+Any Action, such as the the [[Extract Action]] that receives a Tuple Flow must then verify that a tuple input is present at runtime and then throw an exception if the Tuple Flow is empty.
+
+So care must be taken when defining an Activity that produces intermediate Tuple Flows. In empty Tuple Flow might be enabled, an intermediate [[Decision Action]] could test the value to avoid a downstream exception.
 
 ### Identifiers
 1. ID + Activity + Domain
