@@ -2,6 +2,8 @@ _mint.sm-meta.action.td.9 / Leon Starr / 2022-5-11 / Version 2.1.1_
 
 Here we model the primitive create and delete actions.
 
+The 🖼️ icon next to any link lets you know that it leads to a potentially useful illustration.
+
 Relationship numbering range: R975-R999
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/create-delete-subsystem/create-delete-cd.pdf)
