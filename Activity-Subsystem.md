@@ -8,6 +8,7 @@ Relationship numbering range: R824-R849
 
 ##### Class descriptions
 + [[Activity]]
++ [[Activity Input]]
 + [[Asynchronous Activity]]
 + [[Operation Signature]]
 + [[Method]]
