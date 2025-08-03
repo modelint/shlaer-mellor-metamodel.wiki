@@ -8,7 +8,7 @@ Here we traverse from the executing instance to a related instance of `Bank Leve
 
 As we can see, any number of required Parameter values must be supplied.
 
-[[action/activity/method-call-01.png]]
+[[images/action/activity/method-call-01.png]]
 
 ### Identifiers
 1. ID + Activity + Domain
