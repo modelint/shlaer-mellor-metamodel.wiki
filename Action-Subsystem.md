@@ -8,7 +8,10 @@ Relationship numbering range: R900-R924
 
 ##### Class descriptions
 + [[Action]]
++ [[Flow Dependency]]
 + [[Wave]]
++ [[Wave Assignment]]
+
 
 ##### Relationship descriptions
 + [[R900]]
