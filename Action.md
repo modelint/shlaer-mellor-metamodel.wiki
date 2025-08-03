@@ -1,0 +1,1 @@
+Statements in an action language such as Scrall must be parsed into a set of Actions.
