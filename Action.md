@@ -1,5 +1,11 @@
 Statements in an action language such as Scrall must be parsed into a set of Actions.
 
+An Action is a unit of computation that takes a set of inputs and produces a set of outputs. The empty set is possible in either or both cases.
+
+Each input and output is a Flow and the required Flows and flow types (Data, Control, Instance, etc) are defined by each Action.
+
+Typically, each Action is defined either in its own class model subsystem or as a component of some class model subsystem.
+
 ### Identifiers
 1. ID + Activity + Domain
 
