@@ -56,6 +56,7 @@ For class models, the **Other** column shows the relationship numbering range.
 | 15   | Type Subsystem <br /> Class Model | Leon Starr | 2023-6-20 | 2023-8-7 | 0.5.1 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/type-subsystem) | 1125-1149 |
 | 16   | Set Action Subsystem <br /> Class Model | Leon Starr | 2023-8-7 | 2023-8-7 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/set-action-subsystem) | 1200-1224 |
 | 17   | Method Call Subsystem <br /> Class Model | Leon Starr | 2025-8-13 | 2023-8-13 | 0.2.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/method-call-subsystem) | 1225-1249 |
+| 18   | Scalar Action Subsystem <br /> Class Model | Leon Starr | 2025-7-4 | 2023-7-4 | 0.1.0 | [Flatland](https://github.com/modelint/shlaer-mellor-metamodel/tree/main/action-language-metamodel/scalar-action-subsystem) | 1250-1274 |
 
 
 
