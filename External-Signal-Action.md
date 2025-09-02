@@ -1,8 +1,8 @@
 _Signals can be defined for external entities..._ [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources)
 
-In this metamodel we have moved on to an implicit bridging solution that does not require the concept of an external entity.
+We have moved on to an implicit bridging solution that does not require the concept of an external entity in our metamodel.
 
-Nonetheless,  we retain the notion of a signal generated locally, but handled externally in some other Domain.
+Nonetheless, we retain the notion of a signal generated locally, but handled externally in some other Domain. We call this an [[External Signal]] defined  by an [[External Event Specification]] and an [[External Signature]].
 
 
 
