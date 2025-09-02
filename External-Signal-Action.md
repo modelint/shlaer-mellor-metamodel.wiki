@@ -4,19 +4,9 @@ We have moved on to an implicit bridging solution that does not require the conc
 
 Nonetheless, we retain the notion of a signal generated locally, but handled externally in some other Domain. We call this an [[External Signal]] defined  by an [[External Event Specification]] and an [[External Signature]].
 
+The External Signal Action fills out the signature parameter values and then signals its availability to whatever mechanism we use to map that External Event over to a conterpart instance of the originating class in the target Domain(s). So we get the effect of issuing an asynchronous signal to an unknown (as far as the originating domain is concerned) external service.
 
-
- by some counterpart to the class instance that generated the signal.
-
-Our solution to bridging across Domains promotes implicit bridging and has lead to the elimination of external entities from the metamodel.
-
-That said, we do define an external Signal, issued asynchronously like any other Signal except that it is handled by a designated counterpart in some external Domain.
-
-An External Signal Action issues a signal defined on a Lifecycle. T
-
-
-
-Here we simply specify the name of some External Entity in our Domain and a signal is delivered to it.
+The originating domain must define the associated [[External Event Specification]] on some [[Class]] which may or may not have a [[Lifecycle]] defined on it. It is then up to the bridge wiring to map the sending [[Instance]] to the corresponding modeled or realized element in the target [[Domain]].
 
 ### Identifiers
 1. Action + Activity + Domain
