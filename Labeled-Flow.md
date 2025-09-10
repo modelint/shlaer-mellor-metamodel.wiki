@@ -24,6 +24,6 @@ For example, a Decision Action may propagate two distinct flows, one if the true
 
     fwd dest? dest aslev .= fwd dest : dest aslev .= rev dest
 
-Here we will have two distinct Labeled Flows each named `dest aslev` since there are two distinct assignments. Both Flows are fed into a Gate Action since only one of the two assignments will fire in any given execution of the enclosing Activity.
+Here we will have two distinct Labeled Flows each named `dest aslev` since there are two distinct assignments. Both Flows are fed into a Gate Action since only one of the two assignments will fire in any given execution of the enclosing Activity. The Gate Action will pass its output to yet a third Labled Flow, also named `dest aslev`.  Conceptually there is only one piece of data flowing, but the resultant data flow diagram must still account for two possible assignments.
 
 **Type:** Flow Name, based on String
