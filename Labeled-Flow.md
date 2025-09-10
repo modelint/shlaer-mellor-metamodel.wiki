@@ -6,9 +6,10 @@ In Scrall, for example we might see:
 
     cabin in shaft .= /R2/Cabin
 
-In this case the output of a relationship traversal is labled on the left hand side of an assignment.
+Here the output of a relationship traversal is labeled on the left hand side of an assignment.
 
-
+Not all Flows need to be labeled. We'll often see a series of Actions propagating data on unlabeled flows since
+ew only care about the final result.
 
 ### Identifiers
 1. ID + Activity + Domain
