@@ -16,11 +16,14 @@ ew only care about the final result.
 
 ### Attributes
 #### Name
-The user
+A descriptive name defined by the user in some action language.
 
+While the Labeled Flows within the same Activity are often unique, there are some cases where it is helpful to reuse the same name.
 
-A descriptive name. Flow names need not be unique. This is helpful when a flow is modified by adding or removing instances or tuples by some Action.  See [[Restriction Condition]] for an example.
+For example, a Decision Action may propagate two distinct flows, one if the true case fires and another on the false case. In either case, the same label name is used. For example:
 
-All flow label names within an Activity must be unique. As with any Flow, the same Labeled Flow may be the source for many destinations, so, when drawn as a data flow diagram, you may see the same name flowing out on multiple arrows emanating from the same source. But this is still a single flow with a single label.
+    fwd dest? dest aslev .= fwd dest : dest aslev .= rev dest
+
+Here we will have two distinct Labeled Flows each named `dest aslev` since there are two distinct assignments. Both Flows are fed into a Gate Action since only one of the two assignments will fire in any given execution of the enclosing Activity.
 
 **Type:** Flow Name, based on String
