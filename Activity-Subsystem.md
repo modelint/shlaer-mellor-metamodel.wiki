@@ -2,7 +2,7 @@ _mint.sm-meta.action.td.12 / Leon Starr / Version 2.4.1_
 
 Here we model the various types of Activities.
 
-*Progress Note: I've made a lot of changes to this subsystem recently as a consequence of factoring out the Method Call Subsystem as well as incorporating information necessary to support the delegated creation of of instances (creating an instance by sending an event from some other state model).  I will be updating these descriptions soon.  -LS 25-9-16*
+*Progress Note: I've made a lot of changes to this subsystem recently as a consequence of factoring out the Method Call Subsystem, eliminating external entities, and  incorporating information necessary to support the delegated creation of of instances (creating an instance by sending an event from some other state model).  I will be updating these descriptions soon.  -LS 25-9-16*
 
 ✍🏻  after description indicates that it is in progress and incomplete - don't trust it!
 
