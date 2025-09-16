@@ -2,6 +2,8 @@ _mint.sm-meta.action.td.12 / Leon Starr / Version 1.5.2_
 
 Here we model the various types of Activities
 
+* after description indicates that it is in progress and incomplete - don't trust it!
+
 Relationship numbering range: R824-R849
 
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/activity-subsystem/activity-cd.pdf)
