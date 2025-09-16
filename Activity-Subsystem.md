@@ -11,17 +11,19 @@ Relationship numbering range: R824-R849
 ##### Class descriptions
 + [[Activity]]
 + [[Activity Input]]
-+ [[Asynchronous Activity]]
++ [[Delegated Creation Activity]]
++ [[External Event Specification]]
++ [[External Signature]]
++ [[Initialization Source]]
 + [[Lifecycle Activity]]
 + [[Method]]
 + [[Method Signature]]
 + [[Multiple Assigner Activity]]
-+ [[Operation Signature]]
 + [[Parameter]]
++ [[Real State Activity]]
 + [[Signature]]
 + [[Single Assigner Activity]]
 + [[State Activity]]
-+ [[Synchronous Activity]]
 + [[Synchronous Output]]
 
 
