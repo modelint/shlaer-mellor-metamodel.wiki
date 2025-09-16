@@ -7,7 +7,7 @@ Relationship numbering range: R1225-1249
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/method-call-subsystem/method-call.pdf)
 
 ##### Class descriptions
-+ [[Method Call]]
++ [[Method Call]]  🖼️ 
 + [[Method Call Output]]
 + [[Method Call Parameter]]
 
