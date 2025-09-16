@@ -2,7 +2,7 @@ _mint.sm-meta.action.td.12 / Leon Starr / Version 1.5.2_
 
 Here we model the various types of Activities
 
-* after description indicates that it is in progress and incomplete - don't trust it!
+✍🏻  after description indicates that it is in progress and incomplete - don't trust it!
 
 Relationship numbering range: R824-R849
 
@@ -26,8 +26,8 @@ Relationship numbering range: R824-R849
 
 
 ##### Relationship descriptions
-+ [[R825]] *
-+ [[R826]] *
++ [[R825]] ✍🏻 
++ [[R826]] ✍🏻 
 + [[R827]]
 + [[R828]]
 + [[R829]]
