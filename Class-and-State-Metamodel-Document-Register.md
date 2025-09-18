@@ -2,7 +2,11 @@ I am in the progress of migrating the miUML metamodel that I built back in 2006-
 
 UPDATE: September 18, 2025
 
-The metamodel is in active use, particularly in the [make-xuml-repo](https://github.com/modelint/xuml-populate) and [xuml-populate](https://github.com/modelint/make-xuml-repo) github repositories.  
+The metamodel is in active use, particularly in the [make-xuml-repo](https://github.com/modelint/xuml-populate) and [xuml-populate](https://github.com/modelint/make-xuml-repo) github repositories.
+
+In make-xuml-repo, I have copied in a subset of the metamodel to populate it into a relational repository database. It is in this github repo where I make updates to the metamodel as I gain insights from development putting the focus on the details.  When I get something working, I copy it back here into this github repo and update the wiki documentation.
+
+The xuml-populate github repo loads the metamodel database and populates it with models copied (and modified) from the [elevator case study]() github repo.
 
 Here are all the Class and State and Domain subsystems:
 
