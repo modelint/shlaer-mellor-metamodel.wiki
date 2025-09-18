@@ -1,6 +1,12 @@
 _mint.sm-meta.action.td.19 / Leon Starr / 2025-9-18 / Version 0.1.1_
 
-This is a small subsystem defining the External Call action.
+Andrew Mangogna and I are working on an improved definition bridging that puts the emphasis in implicit mappings from one Domain to another.
+
+In the process we have done away with Shlaer-Mellor external entities, but retained the original intentions.
+
+This subsystem represents are current progress and representing what we need in a Domain to support both implicit and explicit bridging solutions.
+
+This is a work in progress and there will be updates.
 
 Relationship numbering range: R1250-1274
 
