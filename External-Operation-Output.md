@@ -4,7 +4,7 @@ Note that the Type cannot be a [[Class]] since the external domain has no knowle
 
 So it must be either a [[Scalar]] or [[Table]] Type.
 
-*This constraint is not currently enforced in the metamodel, but is should be -LS 25-9-18*
+*This constraint is not currently enforced in the metamodel, but it should be -LS 25-9-18*
 
 
 ### Identifiers
