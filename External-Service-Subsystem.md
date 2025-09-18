@@ -6,7 +6,7 @@ An implicit mapping example might be an instance entering a State which automati
 
 An explicit mapping, on the other hand, would be a named event or operation (asynchronous or synchronous service) invoked aa an [[Action]] in an [[Activity]] that is realized in an external Domain.
 
-In the process we have done away with Shlaer-Mellor external entities, but retained the original intentions.
+In the process, we have done away with Shlaer-Mellor external entities, but retained the original intentions.
 
 This subsystem represents are current progress and representing what we need in a Domain to support both implicit and explicit bridging solutions.
 
