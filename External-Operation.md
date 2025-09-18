@@ -2,7 +2,7 @@ An External Operation is a named operation processed synchronously outside of th
 
 The calling Domain knows nothing about the implementation of the External Operation.
 
-An External Operation may only be issued by a Lifecycle so that the calling instance, domain, operation name, and any supplied Parameters may be available to the mapping solution.
+An External Operation may only be issued by a Lifecycle or Method so that the calling instance, domain, operation name, and any supplied Parameters may be available to the bridge mapping solution.
 
 
 
