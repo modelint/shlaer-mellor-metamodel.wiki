@@ -1,6 +1,6 @@
 _mint.sm-meta.action.td.19 / Leon Starr / 2025-9-18 / Version 0.1.1_
 
-Andrew Mangogna and I are working on an improved definition bridging that puts the emphasis in implicit mappings from one Domain to another.
+Andrew Mangogna and I are working on an improved definition of bridging within a [[System]] that puts the emphasis in implicit mappings from one Domain to another.
 
 In the process we have done away with Shlaer-Mellor external entities, but retained the original intentions.
 
