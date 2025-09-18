@@ -10,12 +10,9 @@
 
 #### [[Class and Attribute Subsystem]]
 
-
 #### [[Relationship Subsystem]]
 
 #### [[Formalization Subsystem]]
-
-#### [[External Entity Subsystem]]
 
 ---
 ### State Metamodel
