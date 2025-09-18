@@ -8,9 +8,9 @@ An explicit mapping, on the other hand, would be a named event or operation (asy
 
 In the process, we have done away with Shlaer-Mellor external entities, but retained the original intentions.
 
-This subsystem represents are current progress and representing what we need in a Domain to support both implicit and explicit bridging solutions.
+This subsystem is work in progress representing what we need in a Domain to support both implicit and explicit bridging solutions.
 
-This is a work in progress and there will be updates.
+Expect many updates.
 
 Relationship numbering range: R1250-1274
 
