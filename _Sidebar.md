@@ -14,6 +14,8 @@
 
 #### [[Formalization Subsystem]]
 
+*External Entities are deprecated - see the [[External Service Subsystem]] below*
+
 ---
 ### State Metamodel
 #### [[State Subsystem]]
