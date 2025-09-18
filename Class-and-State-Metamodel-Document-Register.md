@@ -1,10 +1,8 @@
 I am in the progress of migrating the miUML metamodel that I built back in 2006-2011. I am converting the diagrams from Omnigraffle to Flatland and copying text in Pages to the Github wiki. In the process I will be re-thinking a lot of this work and modifying as I go.
 
-This is all going to take some time.  UPDATE: March 23, 2022, I have just posted a completed Event Subsystem which is the last major piece of the Class and State facets. That just leaves the Action Metamodel. With any luck the action subsystems will be ready to view by mid summer.
+UPDATE: September 18, 2025
 
-ANOTHER UPDATE: May 22, 2022, Mid summer is coming and I'm on track to complete the metamodel by then. All major subsystems complete. In the process of consolidating the various action metamodel pieces and resolving into a functioning whole.
-
-UPDATE: February 4, 2023 The metmodel is being updated to support issues detected in the process of defining a metamodel database schema and populating it. See notes on the home wiki page.
+The metamodel is in active use, particularly in the make-xuml-repo and xuml-populate github repositories.  
 
 Here are all the Class and State and Domain subsystems:
 
