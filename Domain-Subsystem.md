@@ -1,4 +1,4 @@
-_mint.sm-meta.class.domain.td.2 / Leon Starr / Version 2.8.1 / 25-3-20_
+_mint.sm-meta.class.domain.td.2 / Leon Starr / Version 2.8.2 / 25-9-18_
 
 In addition to specifying the Realized and Modeled Domain classes, this subsystem ties together all the model elements within a Modeled Domain. The challenge here is to establish a way to uniquely identify modeled elements within a Modeled Domain. A distinction is made between those model elements managed by Subsystem and those that span multiple Subsystems.
 
