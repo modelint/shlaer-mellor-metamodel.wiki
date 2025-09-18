@@ -2,7 +2,7 @@ I am in the progress of migrating the miUML metamodel that I built back in 2006-
 
 UPDATE: September 18, 2025
 
-The metamodel is in active use, particularly in the make-xuml-repo and xuml-populate github repositories.  
+The metamodel is in active use, particularly in the [make-xuml-repo](https://github.com/modelint/xuml-populate) and xuml-populate github repositories.  
 
 Here are all the Class and State and Domain subsystems:
 
