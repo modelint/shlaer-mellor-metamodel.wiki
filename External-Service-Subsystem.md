@@ -4,7 +4,7 @@ Andrew Mangogna and I are working on an improved definition of bridging within a
 
 An implicit mapping example might be an instance entering a State which automatically triggers a response in some other Domain. For example, a elevator cabin door instance enters a certain state in the elevator management domain triggering a physical signal or command to be generated in the signal IO Domain which opens the correponding real world door.
 
-An explicit mapping, on the other hand, would be an event or operation (asynchronous or synchronous service) that is realized in an external Domain.
+An explicit mapping, on the other hand, would be a named event or operation (asynchronous or synchronous service) invoked aa an [[Action]] in an [[Activity]] that is realized in an external Domain.
 
 In the process we have done away with Shlaer-Mellor external entities, but retained the original intentions.
 
