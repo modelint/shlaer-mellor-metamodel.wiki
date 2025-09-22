@@ -4,11 +4,9 @@ Here we model the signal action which communicates with state machines.
 
 Relationship numbering range: R850-R874
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/signal-action-subsystem/signal-action-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/signal-action-subsystem/signal-action.pdf)
 
 ##### Class descriptions
-+ [[Absolute Delivery Time]]
-+ [[Delivery Time]]
 + [[Multiple Assigner Partition Instance]]
 + [[Relative Delivery Time]]
 + [[Signal Action]]
