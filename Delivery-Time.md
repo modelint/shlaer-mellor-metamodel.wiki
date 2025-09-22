@@ -5,4 +5,8 @@ If a signal must be delivered at some point in the future, rather than immediate
 
 ### Attributes
 
-No non-referential attributes
+#### Relative
+
+Whether or not the time to deliver is specified as a duration or an absolute time. True if its a duration.
+
+**Type:** Boolean
