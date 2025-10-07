@@ -1,5 +1,7 @@
 _mint.sm-meta.event.td.5 / Leon Starr / Version 3.9.1_
 
+_UPDATE: I am in the process of refreshing the writing here, some of it is out of date or inconsistent. - LS 25-10-7_
+
 Here we look at how simple and polymorphic events are specified for state models.
 
 Subsystem range: 550-599
