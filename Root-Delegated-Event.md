@@ -17,7 +17,7 @@ Since A is defined on a Superclass, it must delegate to the B and C events. In o
 
 We consider A to be the Root Delegated Event since no event delegates to it.
 
-Every Polymorphic Event Specification will designated one such Root Delegated Event to initiate the chain of delegation.
+Every Polymorphic Event Specification designates one such Root Delegated Event to initiate the chain of delegation.
 
 ### Identifiers
 1. Name + Class + Domain
