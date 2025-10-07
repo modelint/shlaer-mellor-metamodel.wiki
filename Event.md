@@ -1,4 +1,4 @@
-It is important to distinguish between an occurrence and the specification of something that can happen. An Event specifies a kind of thing that can happen, Door opened, for example. This is what would be defined on the State Model for the Door Class.
+We distinguish between an occurrence and the specification of something that can happen. An Event specifies a kind of thing that can happen, Door opened, for example. This is what would be defined on the State Model for the Door Class.
 
 During runtime, this Event may occur multiple times, for one or more Door instances, `Door opened` on `Door 3` on Tuesday at `15:17:03.21`, could be one occurrence of the `Door opened` Event, for example. So the term ‘event’ as defined here is a part of its specification. The terms ‘occurrence’ or ‘instance’ should be used to clarify a particular occurrence of an Event.
 
