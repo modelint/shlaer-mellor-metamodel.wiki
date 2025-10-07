@@ -18,7 +18,6 @@ Subsystem range: 550-599
 + [[Monomorphic Event]]
 + [[Monomorphic Event Specification]]
 + [[Monomorphic Effective Event]]
-+ [[Non Delegated Event]]
 + [[Polymorphic Event Specification]]
 + [[Root Delegated Event]]
 
