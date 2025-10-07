@@ -2,7 +2,7 @@ The name and set of parameters delivered with an Event are established by an _ev
 
 For Monomorphic (non polymorphic) Events, the specification of an Event is fairly simple. Consider the Event Specification `Accessible Shaft Level:Floor calling( dir: Direction )` from the [Elevator Case Study](https://github.com/modelint/elevator/wiki). This specification defines an Event addressed to, and processed on the `Accessible Shaft Level` Lifecycle State Model. The correspondence between this specification and the `Floor calling` Event is one to one.
 
-In fact, were it not for Polymorphic Events, we wouldn't need to distinguish the event and specification as separate concepts. But let's see what happens with a polymorphic Event Specification.
+In fact, were it not for polymorphic events, we wouldn't need to distinguish the event and specification as separate concepts. But let's see what happens with a polymorphic Event Specification.
 
 In the bank account example we define a Polymorphic Event specification `Account:Open( Balance: Money )`. This one specification corresponds to multiple Events on multiple classes. We start with the `Open` Event on the `Account` Class which has no State Model. This Event delegates to a separate `Open` Event defined on each Subclass.
 
