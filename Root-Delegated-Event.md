@@ -8,7 +8,7 @@ In the example above, the Polymorphic Event Specification designates one Event o
 
 Each other Event defined by that same `Open` specification is a target of delegation.
 
-Consider three polymorphic events A, B, and C, each conforming to the same Polymorphic Event Specification. All three events share the same name and Event Signature.
+In general terms, consider three polymorphic events A, B, and C, each conforming to the same Polymorphic Event Specification. All three events share the same name and Event Signature.
 These events are defined on a Generalization G consisting of one Superclass and two Subclasses.
 
 Now let's say that A is defined on the Superclass with B defined on one Subclass and C on the other.
