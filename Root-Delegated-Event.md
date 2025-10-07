@@ -6,7 +6,7 @@ Here's what this looks like in an example:
 
 In the example above, the Polymorphic Event Specification designates one Event on one Superclass as the Root Delegated Event.
 
-Each other Event defined by that same `Open` specification are targets of delegation.
+Each other Event defined by that same `Open` specification is a target of delegation.
 
 In more general terms, consider three polymorphic events A, B, and C each conforming to the same Polymorphic Event Specification. All three events share the same name and Event Signature.
 These events are defined on a Generalization G consisting of one Superclass and two Subclasses.
