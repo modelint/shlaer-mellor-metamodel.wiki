@@ -16,12 +16,12 @@ Subsystem range: 550-599
 + [[Event Specification]]
 + [[Forwarded Delegated Event]]
 + [[Forwarded Effective Event]]
-+ [[Forwarded Event]]
++ [[Forwarded Event]] 🖼️ 
 + [[Monomorphic Event]]
 + [[Monomorphic Event Specification]]
 + [[Monomorphic Effective Event]]
 + [[Polymorphic Event Specification]]
-+ [[Root Delegated Event]] 🖼️ 
++ [[Root Delegated Event]] 🖼️ 👀 
 
 ##### Relationship descriptions
 + [[R550]]
