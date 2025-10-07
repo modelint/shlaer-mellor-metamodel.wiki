@@ -15,7 +15,7 @@ Now let's say that A is defined on the Superclass with B defined on one Subclass
 
 Since A is defined on a Superclass, it must delegate to the B and C events. In other words, a signal addressed to A will be forwarded to either B or C depending on how G is instantiated.
 
-No event delegates to A since it is at the highest level. We consider A to be the Root Delegated Event since no event delegates to it.
+We consider A to be the Root Delegated Event since no event delegates to it.
 
 Every Polymorphic Event Specification will designated one such Root Delegated Event to initiate the chain of delegation.
 
