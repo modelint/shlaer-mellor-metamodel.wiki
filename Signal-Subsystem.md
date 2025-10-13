@@ -8,8 +8,6 @@ Relationship numbering range: R850-R874
 
 ##### Class descriptions
 + [[Cancel Delayed Signal Action]]
-+ [[Cancel Delayed Completion Signal]]
-+ [[Cancel Delayed Interaction Signal]]
 + [[Delivery Time]]
 + [[Initial Signal Action]]
 + [[Interaction Signal Action]]
