@@ -12,7 +12,7 @@ We could later do this:
 
 which cancels the signal emission so that the delayed Event does not occur.
 
-Shlaer-Mellor rules ensure that there can never be more than one pending Event corresponding to the same Event Specification to the same target instance.
+Shlaer-Mellor specifies that there may never be more than one pending Event corresponding to the same Event Specification to the same target instance.
 
 ### Identifiers
 1. ID + Activity + Domain
