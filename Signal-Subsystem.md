@@ -32,6 +32,5 @@ Relationship numbering range: R850-R874
 + [[R858]]
 + [[R859]]
 + [[R860]]
-+ [[R861]]
 + [[R862]]
 + [[R863]]
