@@ -14,9 +14,7 @@ which cancels the signal emission so that the delayed Event does not occur.
 
 Shlaer-Mellor specifies that:
 
-There can be at most one delayed signal of a given name (an event specification) outstanding for each sender-receiver pair at any one time.
-
-[\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
+_There can be at most one delayed signal of a given name (an event specification) outstanding for each sender-receiver pair at any one time._ [\[MB\]](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#mb-executable-uml-a-foundation-for-model-driven-architecture-stephen-mellor-mark-balcer-addison-wesley-2002)
 
 ### Identifiers
 1. ID + Activity + Domain
