@@ -1,5 +1,7 @@
 A Signal Instance Action that sends a non-delayed signal to itself (either an instance of a [[Lifecycle]], a [[Single Assigner]], or a partition of a [[Multiple Assigner]] [[State Model]]) is a _signal completion action_.
 
+This is classically referred to as an 'event to self', but there is some nuance beyond that to consider. A delayed Event to self is handled like any other interaction Event. Non-delayed self directed Events are a bit special in that they represent the completion of an Activity such that a Transition out of the enclosing State is effected as soon as the Activity completes without any chance that any other Event will be processed first.
+
 ### Identifiers
 1. ID + Activity + Domain
 
