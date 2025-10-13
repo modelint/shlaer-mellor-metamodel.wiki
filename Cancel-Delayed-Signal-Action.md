@@ -8,6 +8,8 @@ We could later do this:
 
     Check temperature *> me
 
+which cancels the signal emission so that the delayed Event does not occur.
+
 ### Identifiers
 1. ID + Activity + Domain
 
