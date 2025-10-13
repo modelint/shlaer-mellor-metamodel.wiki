@@ -2,7 +2,13 @@ To cancel a delayed completion signal, it is sufficient to name the signal to be
 
 For example:
 
+    Delete -> me @shutdown
 
+And then:
+
+    Delete ->*
+
+to cancel.
 
 
 ### Identifiers
