@@ -10,14 +10,14 @@ Relationship numbering range: R850-R874
 + [[Cancel Delayed Signal Action]]
 + [[Delivery Time]]
 + [[Initial Signal Action]]
-+ [[Interaction Signal Action]]
 + [[Multiple Assigner Partition Instance]]
 + [[Signal Action]]
 + [[Signal Assigner Action]]
++ [[Send Signal Action]]
 + [[Signal Completion Action]]
 + [[Signal Instance Action]]
-+ [[Signal Instance Set Action]]
 + [[Supplied Parameter Value]]
+
 
 ##### Relationship descriptions
 + [[R850]]
@@ -26,9 +26,9 @@ Relationship numbering range: R850-R874
 + [[R853]]
 + [[R854]]
 + [[R855]]
++ [[R856]]
 + [[R857]]
 + [[R858]]
 + [[R859]]
 + [[R860]]
 + [[R862]]
-+ [[R863]]
