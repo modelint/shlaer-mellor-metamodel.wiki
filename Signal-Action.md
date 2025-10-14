@@ -1,4 +1,4 @@
-This Action issues signal as defined by an Event Specification to each supplied Destination. A corresponding Event will then occur at the specified Delivery Time.
+These are Actions that perform signal related functions and there are only two of these: sending a signal or canceling a delayed signal.
 
 ### Identifiers
 1. ID + Activity + Domain
