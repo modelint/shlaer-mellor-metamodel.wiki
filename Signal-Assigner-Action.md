@@ -1,4 +1,4 @@
-Here a Signal is directed at an Assigner state machine.
+Here a signal is directed at an [[Assigner]].
 
 Since an Assigner state machine is defined on and manages an Association, the destination will always be an Association's relationship name (Rnum).
 
