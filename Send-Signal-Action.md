@@ -1,4 +1,4 @@
-This Action issues a signal as defined by an Event Specification to each supplied Destination. A corresponding Event will then occur at the specified Delivery Time.
+This Action issues a signal as defined by an Event Specification, along with any required parameter values, to the appropriate type of destination.
 
 ### Identifiers
 1. ID + Activity + Domain
