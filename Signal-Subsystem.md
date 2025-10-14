@@ -1,4 +1,4 @@
-_mint.sm-meta.action.td.1 / Leon Starr / Version 0.8.2_
+_mint.sm-meta.action.td.1 / Leon Starr / Version 1.0.0_
 
 Here we model the signal action which communicates with state machines.
 
