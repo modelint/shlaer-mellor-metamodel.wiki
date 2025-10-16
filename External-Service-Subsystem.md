@@ -23,7 +23,9 @@ Relationship numbering range: R1250-1274
 + [[External Service]]
 + [[External Signal Action]]
 + [[Operation Call]]
-+ [[Operation Call Flow]]
++ [[Operation Call Output]]
++ [[Operation Call Parameter]]
+
 
 
 ##### Relationship descriptions
@@ -35,3 +37,5 @@ Relationship numbering range: R1250-1274
 + [[R1280]]
 + [[R1281]]
 + [[R1282]]
++ [[R1283]]
++ [[R1284]]
