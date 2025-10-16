@@ -14,4 +14,4 @@ So it must be either a [[Scalar]] or [[Table]] Type.
 
 #### Name
 
-A name that describes the purpose or meaning of the output. In the Elevator Case Study, for example, the `Go to floor` External Operation outputs a boolean value indicating whether or not it is physically possible for the elevator cabin in motion to stop at the desired floor. Just knowing the type of the output, Boolean, doesn't tell us the meaning of the value. A name like `stopping`, for example, tells us that the output indicates whether or not the cabin will be stopping at the requested floor.
+A name that describes the purpose or meaning of the output. In the [Elevator Case Study](https://github.com/modelint/elevator/wiki), for example, the `Go to floor` External Operation outputs a boolean value indicating whether or not it is physically possible for the elevator cabin in motion to stop at the desired floor. Just knowing the type of the output, Boolean, doesn't tell us the meaning of the value. A name like `stopping`, for example, tells us that the output indicates whether or not the cabin will be stopping at the requested floor.
