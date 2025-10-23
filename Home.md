@@ -2,6 +2,9 @@ Welcome to the Shlaer-Mellor metamodel wiki!
 
 The complete metamodel is beginning to take shape. Most of the loose ends are in the Action Metamodel subsystems at this point.
 
+UPDATE: 25-10-22
+Making great progress populating the metamodel database with all of the executable action semantics parsed from Scrall. This is exciting because once all of those semantics are populated, we're well on our way to having a complete model execution environment. This activity is happening in the [xuml-populate](https://github.com/modelint/xuml-populate) repo which populates the subset and improved version of this metamodel defined in the [make-xuml-repo](https://github.com/modelint/make-xuml-repo) repo.
+
 UPDATE: 23-6-20
 I am now deeply focused on the task of populating the Activity Subsystem, making necessary changes to that subsystem in this repository along the way. These semantics are the result of parsing Scrall action language and then converting the parsed actions into a population of the relevant Activity Subsystems. Thus my focus is in the model database repository mentioned below, but it is having an impact, as anticipated, here.
 
