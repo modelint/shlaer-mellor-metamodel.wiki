@@ -10,8 +10,8 @@ Relationship numbering range: R1100-R1124
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/computation-subsystem/computation.pdf)
 
 ##### Class descriptions
-+ [[Computation]]
-+ [[Operand]]
++ [[Computation Action]]
++ [[Computation Input]]
 
 ##### Relationship descriptions
 + [[R1100]]
