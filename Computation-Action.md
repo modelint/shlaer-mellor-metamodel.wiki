@@ -12,4 +12,10 @@ During execution, the data flow values, along with the computational expression 
 
 #### Expression
 
+Let's say that we have three input flows evaluated with boolean logic. Such an expression might be represented like this:
+
+    <F3> and (not <F4> or <F8> or <F3>)
+
+Each input data flow is rerpesented with its Flow ID value enclosed in the parsed expression with all parentheses and operation names retained.
+
 **Type:** Computation -> String
