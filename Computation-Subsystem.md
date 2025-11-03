@@ -12,10 +12,7 @@ Relationship numbering range: R1100-R1124
 ##### Class descriptions
 + [[Computation]]
 + [[Operand]]
-+ [[Computed Result]]
 
 ##### Relationship descriptions
 + [[R1100]]
 + [[R1101]]
-+ [[R1102]]
-+ [[R1103]]
