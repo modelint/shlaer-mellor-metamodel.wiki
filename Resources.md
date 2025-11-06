@@ -30,7 +30,7 @@ Here are some links to documents that inform the metamodel development effort.
 
 ##### [BB94] [Building Bridges: A Preliminary Report](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/bldbridg.pdf)
 
-##### [WORM96] [Bridges and Wormholes](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/Wormhole96.pdf)
+##### [WORM96] [Bridges and Wormholes, Sally Shlaer, Stephen J. Mellor](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/Wormhole96.pdf)
 
 ##### [BB99] [Avoid Explcit Bridging Project Technology Presentation](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/pt-half-table-presentation.pdf)
 
