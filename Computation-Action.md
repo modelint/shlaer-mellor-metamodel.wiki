@@ -1,3 +1,7 @@
+The Computation Action gathers any number of Data Flow inputs participating in an expression that applies such non-model defined operations. The position of each input within a parsed expression is provided as a string.
+
+During execution, the data flow values, along with the computational expression can be passed on to type specific operators for evaluation. We assume, then, that a type system along with mechanisms for executing type specific operators will be available to the model execution environment.
+
 The metamodel provides predefined Actions that execute operations fundamental to the Shlaer-Mellor modeling language such as Select, Signal, Traverse and so forth.  But there are many computations that involve the execution of math and other type specific operations on input data. Consider the following expression:
 
 y = b.power(3) + c - d * e.abs
@@ -17,17 +21,12 @@ is likely to provide those functions as well?  Assuming that's the case, we coul
 
 [[images/computation-subsystem/computation-20.png]]
 
-Note that the expression supplied to the Computation Action includes both the input flow ids and the names of the mapped operations.
+The expression supplied to the Computation Action includes both the input flow ids and the names of the mapped operations.
 
 The execution environment can then execute the math directly, but it has to replace the named operations, abs and power, with the corresponding functions it has available as indicated by that dictionary we built on the side.
 
+We can also see that the value name `3` in the type selector, `int[3]` is replaced by the selected value in the generated expression fed into the Computation Action.
 
-
-The mechanics of such operations is outside the scope of Shlaer-Mellor.
-
-The Computation Action gathers any number of Data Flow inputs participating in an expression that applies such non-model defined operations. The position of each input within a parsed expression is provided as a string.
-
-During execution, the data flow values, along with the computational expression can be passed on to type specific operators for evaluation. We assume, then, that a type system along with mechanisms for executing type specific operators will be available to the model execution environment.
 
 
 ### Identifiers
