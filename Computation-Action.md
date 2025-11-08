@@ -17,7 +17,7 @@ is likely to provide those functions as well?  Assuming that's the case, we coul
 
 [[images/computation-subsystem/computation-20.png]]
 
-
+Note that the expression supplied to the Computation Action includes both the input flow ids and the names of the mapped operations.
 
 
 
