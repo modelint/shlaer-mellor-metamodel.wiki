@@ -12,6 +12,11 @@ Let's first break down the Scrall statement at the top. Scrall doesn't provide a
 
 We then package all of the scalar inputs into the Computation Action and supply the complete expression which replaces the variable names with scalar flow ids.
 
+But why did we pass along the simple math operators and manage the power and absolute functions ourselves? Surely the target platfrom can
+is likely to provide those functions as well?  Assuming that's the case, we could supply a dictionary mapping commonly available functions like `power` and `abs` and let the target platform fill these in.  If so, we could generate a much simpler data flow diagram like so:
+
+[[images/computation-subsystem/computation-20.png]]
+
 
 
 
