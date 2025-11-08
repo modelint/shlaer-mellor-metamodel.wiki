@@ -6,7 +6,7 @@ We assume that our target programming language, be it in the compiled output of 
 
 Here's an example data flow diagram that we would  
 
-[images/computation-subsystem/computation-10.png]
+[[images/computation-subsystem/computation-10.png]]
 
 
 
