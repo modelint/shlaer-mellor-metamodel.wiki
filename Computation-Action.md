@@ -4,9 +4,11 @@ y = b.power(3) + c - d * e.abs
 
 We assume that our target programming language, be it in the compiled output of a model or in a runtime model interpreter is perfectly capable of evaluating mathematical expressions. The role of our data flow diagram is simply to gather the inputs together (b, c, d and e) and flow them, along with there enclosing math expression so that they are available for execution.
 
-Here's an example data flow diagram that we would  
+Assuming the standard math operators like +, -, *, / will be available this data flow diagram packages up the rest into a computation like so:
 
 [[images/computation-subsystem/computation-10.png]]
+
+
 
 
 
