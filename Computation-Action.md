@@ -1,4 +1,16 @@
-The metamodel provides predefined Actions that execute operations fundamental to the Shlaer-Mellor modeling language such as Select, Signal, Traverse and so forth.  But there are many computations that involve the execution of math and other type specific operations on input data. The mechanics of such operations is outside the scope of Shlaer-Mellor.
+The metamodel provides predefined Actions that execute operations fundamental to the Shlaer-Mellor modeling language such as Select, Signal, Traverse and so forth.  But there are many computations that involve the execution of math and other type specific operations on input data. Consider the following expression:
+
+y = b.power(3) + c - d * e.abs
+
+We assume that our target programming language, be it in the compiled output of a model or in a runtime model interpreter is perfectly capable of evaluating mathematical expressions. The role of our data flow diagram is simply to gather the inputs together (b, c, d and e) and flow them, along with there enclosing math expression so that they are available for execution.
+
+Here's an example data flow diagram that we would  
+
+
+
+
+
+The mechanics of such operations is outside the scope of Shlaer-Mellor.
 
 The Computation Action gathers any number of Data Flow inputs participating in an expression that applies such non-model defined operations. The position of each input within a parsed expression is provided as a string.
 
