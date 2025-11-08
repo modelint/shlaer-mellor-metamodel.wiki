@@ -19,6 +19,8 @@ is likely to provide those functions as well?  Assuming that's the case, we coul
 
 Note that the expression supplied to the Computation Action includes both the input flow ids and the names of the mapped operations.
 
+The execution environment can then execute the math directly, but it has to replace the named operations, abs and power, with the corresponding functions it has available as indicated by that dictionary we built on the side.
+
 
 
 The mechanics of such operations is outside the scope of Shlaer-Mellor.
