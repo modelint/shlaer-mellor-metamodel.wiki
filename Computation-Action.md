@@ -4,9 +4,15 @@ y = b.power(3) + c - d * e.abs
 
 We assume that our target programming language, be it in the compiled output of a model or in a runtime model interpreter is perfectly capable of evaluating mathematical expressions. The role of our data flow diagram is simply to gather the inputs together (b, c, d and e) and flow them, along with there enclosing math expression so that they are available for execution.
 
-Here's an example data flow diagram that we would  
+Assuming the standard math operators like +, -, *, / will be available this data flow diagram packages up the rest into a computation like so:
 
-[images/computation-subsystem/computation-10.png]
+[[images/computation-subsystem/computation-10.png]]
+
+Let's first break down the Scrall statement at the top. Scrall doesn't provide an exponent operator, at present anyway, so the power Type Action is supplied. We want to cube the value of b, so we supply 3 as the argument to the power opertion. But Scrall does not permit literal values so we use a type selector to grab the value 3 from the set of integers. Similarly we provide a Type Action for the absolute operator.
+
+We then package all of the scalar inputs into the Computation Action and supply the complete expression which replaces the variable names with scalar flow ids.
+
+
 
 
 
