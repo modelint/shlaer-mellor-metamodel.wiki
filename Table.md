@@ -11,7 +11,7 @@ Sometimes we do it when we assign a labeled Table Flow. Here's an example:
 
     lower level floor heights #= Floor( Height < middle height ).Height
 
-But we aren't really naming the Table with the name on the left of the assignment. We are simply attaching a [[Label]] to the [[Table Flow]].
+But we aren't really naming the Table with the name on the left of the assignment. We are simply attaching a [[Labeled Flow]] to the [[Table Flow]].
 
 And if we perform a computation, we end up with unlabeled Table Flows such as these on the right hand side of the statement below:
 
