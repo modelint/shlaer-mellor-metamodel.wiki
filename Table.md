@@ -4,7 +4,7 @@ Structurally, we define a Class similarly, but a Table is meant to hold intermed
 
 In fact, it is a Table Flow (a populated table) that is scoped entirely within an Activity. A Table definition, however, may be associated with a parameter definition, a method output and in any place a Type can be applied. So while a Table Flow exists in a single Activity, a Table definition (type) may be used in the context of multiple Activities.
 
-Unlike Scalars and Classes, Tables are tricky to name. Scalar types are named when they are defined in some external typing systems and then we just map those names into the metamodel as a Type Name. Class names are defined in the class model.
+Unlike Scalars and Classes, Tables are tricky to name. Scalar types are named when they are defined in some external typing systems and then we just map those names into the metamodel as a Type Name. Class names are defined here in the meta model.
 
 But when and where do we name a Table?
 Sometimes we do it when we assing a labeled Table Flow. Here's an example:
