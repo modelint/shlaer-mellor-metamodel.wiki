@@ -4,7 +4,7 @@ Here's an example in Scrall:
 
     t #= Floor[Name >> Floor]
 
-The `Floor` Class from our elevator example has the attributes `Name` and `Height` and is populated by some number of `Floor` instances, let's say. The statement specifies that we produce a [[Table Flow]] `t` 
+The `Floor` Class from our elevator example has the attributes `Name` and `Height` and is populated by some number of `Floor` instances, let's say. The statement specifies that we produce a [[Table Flow]] `t` with the Table Attributes `Name` and `Height` where `Floor` values become `Name` values.
 
 The *rename action* takes a Non Scalar Flow as input and outputs a Table Flow.
 
