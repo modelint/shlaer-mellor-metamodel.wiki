@@ -2,7 +2,9 @@ A relational RENAME operation takes an input relation with some attribute X and 
 
 Here's an example in Scrall:
 
-    Floor[Name >> Floor]
+    t #= Floor[Name >> Floor]
+
+The `Floor` Class from our elevator example has the attributes `Name` and `Height` and is populated by some number of `Floor` instances, let's say. The statement specifies that we produce a [[Table Flow]] `t` 
 
 The *rename action* takes a Non Scalar Flow as input and outputs a Table Flow.
 
