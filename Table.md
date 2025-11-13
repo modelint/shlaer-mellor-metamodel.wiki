@@ -31,6 +31,15 @@ Following this pattern, the names of the two in the second statement example wou
 
 There are only two since the two Table Flows in the union (+) operation must be of the same type and hence each share the same table header. The operand to the right of the join (##) operation does have a distinct Table type.
 
-    
+### Identifiers
+1. Name + Domain
+
+### Attributes
+
+#### Name
+
+**Type:** Type Name -> String
+
+
 
 
