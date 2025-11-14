@@ -10,7 +10,7 @@ Relationship numbering range: R1150-1199
 + [[Class Restriction Condition]]
 + [[Criterion]]
 + [[Comparison Criterion]] 🖼️ 
-+ [[Equivalence Criterion]]
++ [[Equivalence Criterion]] 🖼️ 
 + [[Extend Action]]
 + [[Extension Scalar Input]]
 + [[Extract Action]] 🖼️ 
