@@ -19,7 +19,7 @@ Relationship numbering range: R1150-1199
 + [[Relational Action]]
 + [[Rename Action]]
 + [[Restrict Action]] 🖼️ 
-+ [[Restriction Condition]]
++ [[Restriction Condition]] 🖼️ 
 + [[Set Action]]
 + [[Source Tuple Attribute Access]]
 + [[Table Action]]
