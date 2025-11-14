@@ -15,7 +15,7 @@ Relationship numbering range: R1150-1199
 + [[Extract Action]] 🖼️ 
 + [[Project Action]] 🖼️ 
 + [[Projected Attribute]]
-+ [[Rank Restrict Action]]
++ [[Rank Restrict Action]] 🖼️ 
 + [[Relational Action]]
 + [[Rename Action]]
 + [[Restrict Action]]
