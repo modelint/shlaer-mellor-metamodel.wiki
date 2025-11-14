@@ -4,7 +4,7 @@ Here we model the primitive Select Action. This Action is a bit different as mos
 
 Relationship numbering range: R875-R899
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/select-action-subsystem/select-action-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/select-action-subsystem/select-action.pdf)
 
 ##### Class descriptions
 + [[Identifier Select]]
