@@ -12,7 +12,6 @@ Relationship numbering range: R1150-1199
 + [[Comparison Criterion]] 🖼️ 
 + [[Equivalence Criterion]] 🖼️ 
 + [[Extend Action]]
-+ [[Extension Scalar Input]] ✍🏻 
 + [[Extract Action]] 🖼️ 
 + [[Project Action]]
 + [[Projected Attribute]]
