@@ -12,7 +12,19 @@ Without a preceding boolean expression, we would need to do:
     ^call dir == up and cabin height <= calling height
 
 which is not as clear. Fine if you are writing code, but one of the primary reasons for modeling is to
- clarify the logic, 
+ clarify the logic,
+
+We could also get the same result by doing:
+
+    calling up = ^call dir == up
+    calling down = not calling up
+
+(Or just doing the first statement and then writing:
+
+    cabin low and not calling up?
+        // actions
+
+So the Boolean Paritition is not truly essential, but it is a nice convenience.
 
 
 
