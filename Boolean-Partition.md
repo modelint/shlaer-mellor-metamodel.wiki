@@ -7,6 +7,14 @@ The booelan predicate on the right of the assignment operator is evaluated and, 
     cabin low and calling up?
         // actions
 
+Without a preceding boolean expression, we would need to do:
+
+    ^call dir == up and cabin height <= calling height
+
+which is not as clear. Fine if you are writing code, but one of the primary reasons for modeling is to
+ clarify the logic, 
+
+
 
 ### Identifiers
 1. ID + Activity + Domain
