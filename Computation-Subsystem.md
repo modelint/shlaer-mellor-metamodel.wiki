@@ -10,7 +10,7 @@ Relationship numbering range: R1100-R1124
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/computation-subsystem/computation.pdf)
 
 ##### Class descriptions
-+ [[Boolean Partition]]
++ [[Boolean Partition]] 👀 
 + [[Computation Action]] 🖼️ 👀 
 + [[Computation Input]]
 + [[General Computation]]
