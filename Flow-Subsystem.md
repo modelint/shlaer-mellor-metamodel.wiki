@@ -12,9 +12,9 @@ Relationship numbering range: R800-R824
 + [[Data Flow]]
 + [[Data Flow Switch]]
 + [[Flow]]
-+ [[Flow Connector]]
-+ [[Gate Action]]
-+ [[Gate Input]]
++ [[Flow Connector]] ✍🏻 
++ [[Gate Action]] ✍🏻 
++ [[Gate Input]] ✍🏻 
 + [[Identifier Projection]]
 + [[Instance Flow]]
 + [[Labeled Flow]]
