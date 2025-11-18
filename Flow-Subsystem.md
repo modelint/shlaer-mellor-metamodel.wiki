@@ -4,7 +4,7 @@ Here we model data and control flows.
 
 Relationship numbering range: R800-R824
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/flow-subsystem/flow-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/flow-subsystem/flow.pdf)
 
 ##### Class descriptions
 + [[Class Accessor]]
@@ -12,6 +12,7 @@ Relationship numbering range: R800-R824
 + [[Data Flow]]
 + [[Data Flow Switch]]
 + [[Flow]]
++ [[Identifier Projection]]
 + [[Instance Flow]]
 + [[Labeled Flow]]
 + [[Multiple Instance Flow]]
@@ -40,3 +41,7 @@ Relationship numbering range: R800-R824
 + [[R811]]
 + [[R812]]
 + [[R813]]
++ [[R814]]
++ [[R815]]
++ [[R816]]
++ [[R817]]
