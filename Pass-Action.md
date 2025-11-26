@@ -13,6 +13,8 @@ Here the value of [[Labeled Flow]] named `top floor height` is assigned to the `
 
 We use a [[Control Dependency]] to connect a [[Control Flow]] from the Decision Action to some Action that effects each assignment. That Action is a Pass Action.
 
+A Pass Action simply passes the value obtained from an input Data Flow to an output Data Flow. Both Data Flows must share identical [[Type]]s.
+
 
 
 ### Identifiers
