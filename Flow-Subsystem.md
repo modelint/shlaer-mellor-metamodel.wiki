@@ -20,7 +20,7 @@ Relationship numbering range: R800-R824
 + [[Labeled Flow]]
 + [[Multiple Instance Flow]]
 + [[Non Scalar Flow]]
-+ [[Pass Action]] ✍🏻 
++ [[Pass Action]]
 + [[Relation Flow]]
 + [[Scalar Flow]]
 + [[Single Instance Flow]]
@@ -46,6 +46,6 @@ Relationship numbering range: R800-R824
 + [[R812]]
 + [[R813]]
 + [[R814]] ✍🏻 
-+ [[R815]] ✍🏻 
++ [[R815]] 👀 
 + [[R816]] ✍🏻 
 + [[R817]] 👀 
