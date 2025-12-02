@@ -1,3 +1,6 @@
+Conditional logic such as a [[Decision Action]] or a [[Switch Action]] may yield the same Labled Flow, but with a different input depending on which condition (true/false) or (case) was evaluated. The Gate Action lets us funnel two or more mutually exclusive Data Flow inputs into a single labeled output flow. Consider this example:
+
+
 ### Identifiers
 1. ID + Acitivty + Domain
 2. Output flow + Activity + Domain
