@@ -23,6 +23,7 @@ Relationship numbering range: R800-R824
 + [[Pass Action]]
 + [[Relation Flow]]
 + [[Scalar Flow]]
++ [[Scalar Value]]
 + [[Single Instance Flow]]
 + [[Switched Data Flow]]
 + [[Table Flow]]
