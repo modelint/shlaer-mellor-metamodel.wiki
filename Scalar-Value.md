@@ -18,13 +18,15 @@ You are, of course, free to define an alternate action langauge that does specif
 Either way, a Scalar Value represents a value known prior to model execution that does not change during execution.
 
 ### Identifiers
-1. Name + Scalar + Domain
+1 Flow + Activity + Domain
 
 ### Attributes
 
 #### Name
 
-**Type:** X, based on String
+A textual representation of the value such as `pi`, `2`, `true`
+
+**Type:** Name -> String
 
 
 
