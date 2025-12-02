@@ -1,0 +1,15 @@
+Certain values represent constants that do not change during model execution.
+
+The Scrall action language forbids most constants (or at least makes them hard to specify) for a variety of good modeling practice reasons. But the Shlaer-Mellor metamodel is independent of any action language syntax, so it does permit the specification of constant values.
+
+With Scrall, the only constants that can be directly specified are the boolean true and false values, or enumerated values such as up and down or red, green, yellow.  In Scrall, for example you can do:
+
+    Out of service = TRUE // boolean constant
+    Travel direction = _down  // enumerated value
+
+To specify any other constant in Scrall, you use a type selector operation such as:
+
+    circle area = Rational[pi] * r * r  // you could also use r.sqr
+
+Here
+
