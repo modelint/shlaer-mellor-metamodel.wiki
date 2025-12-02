@@ -24,7 +24,7 @@ Either way, a Scalar Value represents a value known prior to model execution tha
 
 #### Name
 
-A textual representation of the value such as `pi`, `2`, `true`
+A textual representation of the value such as `pi`, `2`, `true`, `97.8`
 
 **Type:** Name -> String
 
