@@ -20,6 +20,8 @@ During execution, the Gate Action does not manipulate or transform the input dat
 
 This means that each Data Flow input to a Gate Action must share the same type and multiplicity (if not Scalar) which also matches the single output Data FLow.
 
+By convention we rename the inputs to indicate the source Action with an initial underscore and use the assignment target name as the name of the output flow.
+
 ### Identifiers
 1. ID + Acitivty + Domain
 2. Output flow + Activity + Domain
