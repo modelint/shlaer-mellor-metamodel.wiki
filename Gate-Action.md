@@ -16,6 +16,10 @@ So we need a way to show that a single tuple flow is output from this switch, bu
 
 [[images/action/gate_action_10.png]]
 
+During execution, the Gate Action does not manipulate or transform the input data in any way, it merely indicates that only one of the inputs will pass through, much like a hardware multiplexer.
+
+This means that each Data Flow input to a Gate Action must share the same type and multiplicity (if not Scalar) which also matches the single output Data FLow.
+
 ### Identifiers
 1. ID + Acitivty + Domain
 2. Output flow + Activity + Domain
