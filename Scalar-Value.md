@@ -11,5 +11,20 @@ To specify any other constant in Scrall, you use a type selector operation such 
 
     circle area = Rational[pi] * r * r  // you could also use r.sqr
 
-Here we could either convert the selector into a constant during population or just leave it to execution where the type selector
+Here we could either convert the selector into a constant during population or pre-execution where the type selector is invoked to yield the selected value.
+
+You are, of course, free to define an alternate action langauge that does specify constants in the traditional way (possibly with all the traditional downfalls).
+
+Either way, a Scalar Value represents a value known prior to model execution that does not change during execution.
+
+### Identifiers
+1. Name + Flow + Activity + Domain
+
+### Attributes
+
+#### Name
+
+**Type:** X, based on String
+
+
 
