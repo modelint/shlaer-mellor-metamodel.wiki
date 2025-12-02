@@ -11,5 +11,5 @@ To specify any other constant in Scrall, you use a type selector operation such 
 
     circle area = Rational[pi] * r * r  // you could also use r.sqr
 
-Here
+Here we could either convert the selector into a constant during population or just leave it to execution where the type selector
 
