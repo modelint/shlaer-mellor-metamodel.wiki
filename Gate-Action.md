@@ -12,7 +12,7 @@ Conditional logic such as a [[Decision Action]] or a [[Switch Action]] may yield
 ```
 The tuple flow labeled `nearest dest` received a different value depending on the enumerated `_up` or `_down` value of the `dir` input parameter.
 
-So we need a way to show that a single tuple flow is output from this switch, but with a conditional input source. In the activity data flow diagram extract of the switch and its cases, a Gate Action `ACTN16` outputs the conditional input. 
+So we need a way to show that a single tuple flow is output from this switch, but with a conditional input source. In the activity data flow diagram extract of the switch and its cases, a Gate Action `ACTN16` inputs Data Flows `F16` and `F18` outputs the conditional input as Flow `F19`. 
 
 [[images/action/gate_action_10.png]]
 
