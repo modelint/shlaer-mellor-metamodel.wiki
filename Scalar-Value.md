@@ -24,7 +24,7 @@ Either way, a Scalar Value represents a value known prior to model execution tha
 
 #### Name
 
-A textual representation of the value such as `pi`, `2`, `true`, `97.8`
+A textual representation of the value such as `pi`, `2`, `true`, `97.8`. This value must be convertable into a member of the Scalar associated via [[R814]]/[[R806]].
 
 **Type:** Name -> String
 
