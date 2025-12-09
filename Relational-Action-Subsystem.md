@@ -7,6 +7,7 @@ Relationship numbering range: R1150-1199
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/relational-action-subsystem/relational-action-cd.pdf)
 
 ##### Class descriptions
++ [[Cardinality Action]]
 + [[Class Restriction Condition]]
 + [[Criterion]]
 + [[Comparison Criterion]] 🖼️ 
@@ -49,5 +50,8 @@ Relationship numbering range: R1150-1199
 + [[R1169]]
 + [[R1170]]
 + [[R1171]]
++ [[R1172]]
++ [[R1173]]
+
 
 
