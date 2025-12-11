@@ -15,4 +15,6 @@ When the value of this attribute is true, we know that this Single Instance Flow
 
 During model execution, an iterated Single Instance Flow will be enabled once per incoming instance and each downstream Action will be executed once per delivered instance.
 
+See [[Iterator Action]] for a detailed explanation of how iteration works.
+
 **Type:** Boolean
