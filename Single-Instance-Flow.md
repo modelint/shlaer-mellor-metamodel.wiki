@@ -5,4 +5,8 @@ This is an Instance Flow whose cardinality may be one or zero. Any Action taking
 
 ### Attributes
 
-No non-referential attributes
+#### Iterated
+
+Iteration is employed by a small number of Actions such as the [[Iterator Action]], [[Extend By Method]], and  [[Extend By Type Operation]].
+
+**Type:** Boolean
