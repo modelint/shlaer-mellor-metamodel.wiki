@@ -11,4 +11,8 @@ Iteration is employed by a small number of Actions such as the [[Iterator Action
 
 Such Actions take a [[Multiple Instance Flow]] as input and then parcel out each incoming instance to one or more downstream Actions.
 
+When the value of this attribute is true, we know that this Single Instance Flow is deliverying one such instance.
+
+During model execution, an iterated Single Instance Flow will be enabled once per incoming instance and each downstream Action will be executed once per delivered instance.
+
 **Type:** Boolean
