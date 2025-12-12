@@ -23,7 +23,6 @@ Relationship numbering range: R1025-1049
 
 
 + [[Iterated Action]]
-+ [[Iteration Action]]
 + [[Iteration Input]]
 + [[Reflexive Sequence]]
 + [[Ordinal Sequence]]
