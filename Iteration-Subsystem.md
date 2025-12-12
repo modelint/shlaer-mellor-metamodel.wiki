@@ -22,6 +22,7 @@ Relationship numbering range: R1025-1049
 + [[Type Operation Extender]]
 
 ##### Relationship descriptions
+
 + [[R1025]]
 + [[R1026]]
 + [[R1027]]
@@ -29,17 +30,8 @@ Relationship numbering range: R1025-1049
 + [[R1029]]
 + [[R1030]]
 + [[R1031]]
-+ [[OR1032]]
-
---
-
-+ [[R1026]]
-+ [[R1027]]
-+ [[R1028]]
-+ [[R1029]]
-+ [[R1030]]
-+ [[R1031]]
 + [[R1032]]
++ [[OR1033]]
 + [[R1034]]
 + [[R1035]]
 
