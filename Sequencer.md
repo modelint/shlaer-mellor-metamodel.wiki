@@ -8,12 +8,8 @@ CAREFUL: If what you really want to say is that a set of Actions must be execute
 
 
 ### Identifiers
-1. ID
+1. ID + Activity + Domain
 
 ### Attributes
 
 No non-referential attributes.
-
-#### Name
-
-**Type:** X, based on String
