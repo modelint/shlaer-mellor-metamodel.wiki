@@ -16,6 +16,8 @@ Relationship numbering range: R1025-1049
 + [[Sorting Attribute]]
 + [[Sequence]]
 
+
+
 ##### Relationship descriptions
 + [[R1025]]
 + [[R1026]]
@@ -25,5 +27,16 @@ Relationship numbering range: R1025-1049
 + [[R1030]]
 + [[R1031]]
 + [[OR1032]]
+
++ [[R1025]]
++ [[R1026]]
++ [[R1027]]
++ [[R1028]]
++ [[R1029]]
++ [[R1030]]
++ [[R1031]]
++ [[R1032]]
++ [[R1034]]
++ [[R1035]]
 
 
