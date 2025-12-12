@@ -16,9 +16,17 @@ Relationship numbering range: R1125-1149
 + [[Table Attribute]]
 + [[Table]]
 + [[Type]]
++ [[Type Operation]]
++ [[Selector]]
 
 ##### Relationship descriptions
 + [[R1125]]
 + [[R1127]]
 + [[R1128]]
 + [[R1129]]
++ [[R1130]]
++ [[R1131]]
++ [[R1132]]
++ [[R1133]]
+
+
