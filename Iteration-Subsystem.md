@@ -7,6 +7,19 @@ Relationship numbering range: R1025-1049
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/iteration-action-subsystem/iteration.pdf)
 
 ##### Class descriptions
+
++ [[Extender]]
++ [[Iterated Instance Flow]]
++ [[Iterator]]
++ [[Method Extender]]
++ [[Ordinal Sequencer]]
++ [[Reflexive Sequencer]]
++ [[Selection Sequencer]]
++ [[Sequencer]]
++ [[Sorting Attribute]]
++ [[Type Operation Extender]]
+
+
 + [[Iterated Action]]
 + [[Iteration Action]]
 + [[Iteration Input]]
