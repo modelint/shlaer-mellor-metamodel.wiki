@@ -21,17 +21,6 @@ Relationship numbering range: R1025-1049
 + [[Sorting Attribute]]
 + [[Type Operation Extender]]
 
-
-+ [[Iterated Action]]
-+ [[Iteration Input]]
-+ [[Reflexive Sequence]]
-+ [[Ordinal Sequence]]
-+ [[Selection Sequence]]
-+ [[Sorting Attribute]]
-+ [[Sequence]]
-
-
-
 ##### Relationship descriptions
 + [[R1025]]
 + [[R1026]]
