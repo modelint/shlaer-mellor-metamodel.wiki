@@ -1,4 +1,4 @@
-This is an [[Iterator]] that computes one or more scalar values for each input instance and then outputs a [[Table]] with one or more extra attributes each corresponding to one of the computed scalar values.
+This is an [[Iterator]] that computes a single scalar value for each input instance and then outputs a [[Table]] with an extra attribute each corresponding to the computed scalar value.
 
 ### Identifiers
 1. ID + Activity + Domain
