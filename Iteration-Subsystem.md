@@ -1,6 +1,6 @@
 _mint.sm-meta.action.td.11 / Leon Starr / 2025-12-12 / Version 0.8.0
 
-Iteration should never be used when a set operation will get the job done. In rare cases we may need to iterate a set of Actions. Here we model the iteration action.
+Iteration should never be used when a set operation will get the job done. In rare cases we may need to iterate a set of Actions. Here we model the iterator action.
 
 *ATTENTION: 25-12-12 I have done a major redraft going from version 0.7 to 0.8 and am in the process of re-writing many of the descriptions. - LS*
 
