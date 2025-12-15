@@ -11,7 +11,7 @@ Relationship numbering range: R1025-1049
 + [[Extender]]
 + [[Iterated Instance Flow]]
 + [[Iterator]]
-+ [[Method Extender]]
++ [[Method Extender]] 🖼️ 👀 
 + [[Ordinal Sequencer]]
 + [[Reflexive Sequencer]]
 + [[Selection Sequencer]]
