@@ -2,9 +2,13 @@ Sometimes you need to select the tuple or instance with the greatest or least va
 
 For example, here is a Scrall statement that selects one instance of Aircraft at the lowest Altitude:
 
-    lowest flyer .= Aircraft(^-Altitude)
+    lowest flyer .= Aircraft(1, ^-Altitude)
 
-The Scrall `^+` symbol indicates that we want a single highest value of Altitude. If we wanted all Aircraft at the same greatest Altitude, we might have written:
+
+The Scrall `^-` symbol indicates that we want those instances of Aircraft (if any exist at all) flying at the lowest altitude. An the `1` cardinality indicates that we want only one of these. So the output of the selection is zero or one instance and we can use the `.=` assigner to clarify this intention. The assignment cardinality is redundant, but when we have more complex right hand side expressions, the assignment intention is a helpful safety check and expression of the modeler's intention.
+
+
+want a single highest value of Altitude. If we wanted all Aircraft at the same greatest Altitude, we might have written:
 
     lowest flyers ..= Aircraft(^^-Altitude)
 
