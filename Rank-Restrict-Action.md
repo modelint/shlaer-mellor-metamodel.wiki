@@ -32,7 +32,7 @@ Here the RANK, RESTRICT, and PROJECT are condensed into the single RANK RESTRICT
 
 To get our second statement,
 
-    lowest flyers ..= Aircraft(^^-Altitude)
+    lowest flyers ..= Aircraft(^-Altitude)
 
 where we want potentially multiple instances, we just change the cardinality input to RANK RESTRICT from ONE to ALL. For now at least, the intermediate values (like the top or bottom two) are not supported.
 
