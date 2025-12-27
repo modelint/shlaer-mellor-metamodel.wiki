@@ -1,8 +1,8 @@
-An _synchronous output_ is a value yielded by a Synchronous Activity when its execution is complete.
+An _synchronous output_ is a value yielded by a [[Method]] when its execution is complete.
 
-This value is then available to the action that invoked the Synchronous Activity.
+This value is then available to the [[Method Call]] action that invoked the Method.
 
-The output can have any Type. A set of instances flowing out will have a Class Type, a single scalar value has a Scalar Type, and a table of scalar values has a Table Type.
+The output can be of any [[Type]]. A set of instances flowing out will have a [[Class]] type, a single scalar value has a [[Scalar]] type, and a table of scalar values has a [[Table]] type.
 
 ### Identifiers
 
