@@ -24,7 +24,7 @@ Relationship numbering range: R824-R849
 + [[Real State Activity]]
 + [[Signature]]
 + [[Single Assigner Activity]]
-+ [[State Activity]]
++ [[State Activity]] ✍🏻 
 + [[Synchronous Output]]
 
 
