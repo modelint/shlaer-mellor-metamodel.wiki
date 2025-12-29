@@ -14,7 +14,6 @@ Relationship numbering range: R824-R849
 + [[Activity]]
 + [[Activity Input]]
 + [[Delegated Creation Activity]]
-+ [[External Event Specification]]
 + [[External Signature]]
 + [[Initialization Source]]
 + [[Lifecycle Activity]]
