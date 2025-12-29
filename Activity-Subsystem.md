@@ -30,7 +30,6 @@ Relationship numbering range: R824-R849
 
 ##### Relationship descriptions
 + [[R825]]
-+ [[R826]] ✍🏻 
 + [[R827]]
 + [[R828]]
 + [[R829]]
