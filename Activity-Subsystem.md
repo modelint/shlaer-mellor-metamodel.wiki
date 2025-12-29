@@ -8,7 +8,7 @@ Here we model the various types of Activities.
 
 Relationship numbering range: R824-R849
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/activity-subsystem/activity-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/activity-subsystem/activity.pdf)
 
 ##### Class descriptions
 + [[Activity]]
