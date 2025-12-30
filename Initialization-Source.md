@@ -4,7 +4,7 @@ An _initialization source_ is exactly that: a Data Flow in the Activity where th
 
 [[images/activity-subsystem/initialization_source_10.png]]
 
-In the example above, the [[Initial Signal Action]] (`ACTN3`) triggers the `Execute` event in the destination `Transfer` class. The data flow diagram snippet is in the Activity of some [[Real State]]. Here we see that Data Flows `F2` and `F3` carry single instances necessary to determine [[Referential Attribute]] initialization on [[Association]] `R53`. Data Flow `F4` provides a scalar `Tint` enum value necessary to initialize a non-referential attribute in the instance to be created. (The Elevator Case Study doesn't actually have a `Tint` Attribute. It's just there temporarily to test non-referential attribute initialization).
+In the example above, the [[Initial Signal Action]] (`ACTN3`) triggers the `Execute` event in the destination `Transfer` class. The data flow diagram snippet is in the Activity of some [[Real State]]. Here we see that Data Flows `F2` and `F3` carry single instances necessary to determine [[Attribute Reference]] initialization on [[Association]] `R53`. Data Flow `F4` provides a scalar `Tint` enum value necessary to initialize a non-referential attribute in the instance to be created. (The Elevator Case Study doesn't actually have a `Tint` Attribute. It's just there temporarily to test non-referential attribute initialization).
 
 Data Flows `F2`, `F3`, and `F4`, then, constitute Initialization Sources necessary create the new instance.
 
