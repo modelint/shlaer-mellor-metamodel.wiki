@@ -25,7 +25,7 @@ Relationship numbering range: R824-R849
 + [[Signaled Creation]]
 + [[Signature]]
 + [[Single Assigner Activity]]
-+ [[State Activity]] ✍🏻 
++ [[State Activity]]
 + [[Synchronous Output]]
 
 
@@ -42,7 +42,7 @@ Relationship numbering range: R824-R849
 + [[R837]]
 + [[R838]]
 + [[R839]]
-+ [[R840]] ✍🏻 
++ [[R840]]
 + [[R842]]
 + [[R843]]
 + [[R844]]
