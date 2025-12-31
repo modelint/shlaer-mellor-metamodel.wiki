@@ -1,1 +1,1 @@
-Copyright © 2021–2025 Leon Starr
+Copyright © 2021–2026 Leon Starr
