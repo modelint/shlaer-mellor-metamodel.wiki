@@ -24,6 +24,8 @@ Here are some links to documents that inform the metamodel development effort.
 
 ##### [MATHDP] [Applied Mathematics for Database Professionals, Lex de Haan, Toon Koppelaars](https://link.springer.com/book/10.1007/978-1-4302-0348-3)
 
+##### [TYPE] [Type Inheritance and Relational Theory](https://www.oreilly.com/library/view/type-inheritance-and/9781491959985/)
+
 ## Papers / Articles
 
 ##### [OOA96] [The OOA96 Report, Sally Shlaer, Neil Lang](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/OOA96.pdf)
