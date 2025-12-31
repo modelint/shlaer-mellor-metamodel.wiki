@@ -13,6 +13,6 @@ Just as with any Type Action, it is the responsibility of the supporting typing 
 
 #### Name
 
-Any string of non-whitespace characters can define a value.
+Any string of non-whitespace characters can represent a value. During execution, it will be cast to the appropriate implementation type.
 
 **Value:** Value Representation -> String
