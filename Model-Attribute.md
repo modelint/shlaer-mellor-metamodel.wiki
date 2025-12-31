@@ -18,7 +18,7 @@ The particular case that motivated this generalization is the definition of a re
 #### Name
 A name that establishes the purpose or meaning of the Attribute or perhaps some commonly used and understood term relative to the modeled subject matter.
 
-**Type:** Attribute Name, based on Name
+**Type:** Attribute Name -> Name
 
 #### Non Scalar Type
 A class or a table name.
