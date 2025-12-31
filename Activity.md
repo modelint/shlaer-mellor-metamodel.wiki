@@ -6,11 +6,11 @@ An Activity can be defined on either a [[Real State]] or a [[Method]].
 
 ### Identifiers
 
-1. ID + Domain
+1. Anum + Domain
 
 ### Attributes
 
-#### ID
-A unique value such as A1, A2, etc.
+#### Anum
+Activity number: A unique value such as A1, A2, etc.
 
 **Type:** Activity ID -> Nominal
