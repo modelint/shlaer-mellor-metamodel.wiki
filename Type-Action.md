@@ -1,4 +1,4 @@
-A _type action_ represents an operation supported by a [[Scalar]] type as defined by C.J. Date here: [TYPE](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#type-type-inheritance-and-relational-theory-cj-date)
+A _type action_ represents an operation supported by a [[Scalar]] type as defined by [Date and Darwen](https://www.dcs.warwick.ac.uk/~hugh/TTM/DTATRM.pdf)
 
 
 ### Identifiers
