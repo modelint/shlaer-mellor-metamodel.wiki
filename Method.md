@@ -16,8 +16,10 @@ All Methods are instance based.
 
 ### Identifiers
 
-1. ID + Domain
+1. Anum + Domain
 2. Name + Class + Domain
+
+In addition to the Activity Number and Domain identifier, we can distinguish Methods by the method name, class name, and domain name.
 
 ### Attributes
 
