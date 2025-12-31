@@ -4,13 +4,15 @@ Date and Darwen define an operator that selects one value from the set of values
 
 The [] notation in Scrall denotes a Selector. In the first example, the value 2 is selected from the set of integers and in the second, a default approximation of pi is selected from the set of Rational numbers.
 
+Just as with any Type Action, it is the responsibility of the supporting typing system to define and support whatever operators are going to be required during execution. Here in the metamodel we are only responsible for recognizing them.
+
 ### Identifiers
 1. ID + Activity + Domain
 
 ### Attributes
 
-No non-referential attributes.
-
 #### Name
+
+
 
 **Value:** Value Representation -> String
