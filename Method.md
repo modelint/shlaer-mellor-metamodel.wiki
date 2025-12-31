@@ -25,4 +25,4 @@ In addition to the Activity Number and Domain identifier, we can distinguish Met
 
 #### Name
 
-**Type**: Method Name, based on String
+**Type**: Method Name -> Name
