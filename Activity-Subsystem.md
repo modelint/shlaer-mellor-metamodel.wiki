@@ -15,7 +15,7 @@ Relationship numbering range: R824-R849
 + [[Activity Input]]
 + [[Delegated Creation Activity]]
 + [[External Signature]]
-+ [[Initialization Source]]
++ [[Initialization Source]] 🖼️ 👀 
 + [[Lifecycle Activity]]
 + [[Method]]
 + [[Method Signature]]
@@ -45,7 +45,7 @@ Relationship numbering range: R824-R849
 + [[R840]]
 + [[R842]]
 + [[R843]]
-+ [[R844]]
++ [[R844]] 🖼️ 👀 
 + [[R845]]
 
 
