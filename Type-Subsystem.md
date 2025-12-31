@@ -17,7 +17,7 @@ Relationship numbering range: R1125-1149
 + [[Table]]
 + [[Type]]
 + [[Type Action]]
-+ [[Type Operation]]
++ [[Type Operation]] 🖼️ 
 + [[Selector]]
 
 ##### Relationship descriptions
