@@ -8,3 +8,9 @@ Instead, we take the initialization flows and linking cues provided by the initi
 
 By 'roughly' we mean that the Initial Psuedo State dosn't enclose an Activity like a [[Real State]]. But whenever a new instance of the target Class is created, this Delegated Creation Activity will execute to first create the instance. Upon completion the event triggered by the [[Initial Signal Action]] triggers the [[Transition]] matched to that Event emanating from the Initial Pseudo State.
 
+### Identifiers
+1. Anum + Domain
+
+### Attributes
+
+No non-referential attributes.
