@@ -4,7 +4,7 @@ Note, that we do have a hack for the update operator.
 
  /R38/Top Bank Level.Calling down.unset
 
-In the above Scrall statement we traverse from the executing instance to an instance of `Top Bank Level`. We then invoke the `unset` Type Operation on the value of the `Calling down` Attribute. We parse this into Read, Type Operation, and a Write Attribute actions.
+In the above Scrall statement we traverse from the executing instance to an instance of `Top Bank Level`. We then invoke the `unset` Type Operation on the value of the `Calling down` Attribute. We parse this into [[Read Attribute]], Type Operation, and a [[Write Attribute]] actions.
 
 ### Identifiers
 1. ID + Activity + Domain
