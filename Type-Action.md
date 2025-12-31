@@ -1,4 +1,4 @@
-A _type action_ represents an operation supported by a [[Scalar]] type. Date and Darwen 
+A _type action_ represents an operation supported by a [[Scalar]] type. [Date](https://github.com/modelint/shlaer-mellor-metamodel/wiki/Resources#type-type-inheritance-and-relational-theory-cj-date)
 
 
 ### Identifiers
