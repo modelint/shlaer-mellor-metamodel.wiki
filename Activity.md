@@ -8,6 +8,8 @@ An Activity can be defined on either a [[Real State]] or a [[Method]].
 
 1. Anum + Domain
 
+Activities are numbered uniquely within each Domain.
+
 ### Attributes
 
 #### Anum
