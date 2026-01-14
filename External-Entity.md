@@ -6,7 +6,7 @@ Within any given Domain, an _external entity_ (EE) represents a bundle of relate
 
 If this bundle represents all interactions with that other Domain, the EE is effectively a proxy for that Domain.
 
-
+In the Elevator Case Study, the `TRANS` External Entity appears in the `Elevator Management` application Domain as a proxy for the `Transport` service Domain.  All interactions with the `Transport` Domain from the perspective of the `Elevator Management` Domain are represented by the `TRANS` External Entity.
 
 
 In doing so, an EE has access to the identity of any given instance of the represented class. So any Operation 
