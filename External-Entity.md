@@ -1,8 +1,10 @@
 Any given Domain in a System must interact with one or more external Domains.
 
-Each such external Domain plays the role of either a client or service.
+Each such external Domain plays the role of a client or a service.
 
-Taking the perspective of any particular Domain, an _external entity_ (EE) represents a bundle of related interactions with an external Domain.
+Taking the perspective of any particular Domain, an _external entity_ (EE) represents a bundle of related interactions with an external Domain in the role of a service.
+
+_Interaction with a client domain is yet to be defined in the metamodel. - LS 26-1-14_
 
 If this bundle represents all interactions with that other Domain, the EE is effectively a proxy for that Domain.
 
