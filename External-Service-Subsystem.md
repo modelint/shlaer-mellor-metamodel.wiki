@@ -17,6 +17,7 @@ Relationship numbering range: R1250-1274
 #### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/external-service-subsystem/external.pdf)
 
 ##### Class descriptions
++ [[External Entity]]
 + [[External Event]]
 + [[External Operation]]
 + [[External Operation Output]]
@@ -25,6 +26,7 @@ Relationship numbering range: R1250-1274
 + [[Operation Call]]
 + [[Operation Call Output]]
 + [[Operation Call Parameter]]
++ [[Service Response]]
 
 
 
@@ -39,3 +41,6 @@ Relationship numbering range: R1250-1274
 + [[R1282]]
 + [[R1283]]
 + [[R1284]]
++ [[R1285]]
++ [[R1286]]
++ [[R1287]]
