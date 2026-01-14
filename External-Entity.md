@@ -1,4 +1,10 @@
-An External Entity (EE) represents some Class that interfaces implicitly, explicitly or both with an external Domain.
+Any given Domain in a System must interact with one or more external Domains.
+
+Each external Domain plays the role of either a client or service.
+
+An External Entity (EE) is a proxy for some entity outside the Domain that 
+
+
 
 In doing so, an EE has access to the identity of any given instance of the represented class. So any Operation 
 invoked on an EE by the represented Class need not supply identifier values as explicit parameter values.
