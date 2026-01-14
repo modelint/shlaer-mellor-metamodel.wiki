@@ -2,7 +2,10 @@ Any given Domain in a System must interact with one or more external Domains.
 
 Each external Domain plays the role of either a client or service.
 
-An External Entity (EE) is a proxy for some entity outside the Domain that 
+Within any given Domain, an _external entity_ (EE) represents a bundle of related interactions with an external Domain.
+
+If this bundle represents all interactions with that other Domain, the EE is effectively a proxy for that Domain.
+
 
 
 
