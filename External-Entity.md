@@ -18,6 +18,6 @@ If there are a wide variety of interactions with some external Domain, the model
 
 #### Name
 
-The name is typically a shorter, capitalized version of the represented Class.
+By convention, the name is typically a short capitalized version of the external Domain name or whatever basis by which its interactions are bundled such as `UI`, `TRANS`, `SIG_IN`, `SIG_OUT`, etc.
 
-**Type:** External Entity Name, based on Name
+**Type:** External Entity Name -> Name
