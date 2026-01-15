@@ -34,6 +34,8 @@ Here are some links to documents that inform the metamodel development effort.
 
 ##### [WORM96] [Bridges and Wormholes, Sally Shlaer, Stephen J. Mellor](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/Wormhole96.pdf)
 
+##### [WORM96-A] [Analysis of Bridges & Wormholes Paper, Michael M. Lee](https://github.com/modelint/wets-case-study/blob/main/input/wets-management/wets/library/mint.wets.tn.7.pdf)
+
 ##### [BB99] [Avoid Explcit Bridging Project Technology Presentation](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/project-technology/pt-half-table-presentation.pdf)
 
 ##### [LSSYNC] [Time and Synchronization in Executable UML](https://www.modelint.com/time-and-synchronization-in-executable-uml)
