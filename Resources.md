@@ -61,4 +61,4 @@ Andrew has some useful notes on implementing implicit bridges between a Remote S
 More notes on external entities and bridging from Andrew Mangogna.
 
 ##### [CTM] [Code to Models](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/background-docs/model-realization/micro_bottom_up.pdf)
-Here is an early draft of Andrew's Code to Models Book (updated 25-12-30)
+Here is an early draft of Andrew's Code to Models Book (updated 26-1-19)
