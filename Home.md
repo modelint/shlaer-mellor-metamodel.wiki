@@ -1,6 +1,3 @@
-Welcome to the Shlaer-Mellor metamodel wiki!
-
-The complete metamodel is beginning to take shape. Most of the loose ends are in the Action Metamodel subsystems at this point.
 
 UPDATE: 26-1-20
 The big news is that the foundational work required for execution has been completed. We now have a metamodel populated
