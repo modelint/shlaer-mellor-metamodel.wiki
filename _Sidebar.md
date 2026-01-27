@@ -23,7 +23,7 @@
 
 ### Technical Notes
 #### [1 Synchronous and Asynchronous Creation States](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Asynchronous-and-Synchronous-Creation-States)
-#### [2 Implicit attribute bridge study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-2-Implicit-attribute-bridge-study.pdf)
+#### [2 Implicit attribute bridge study]()
 ---
 ### Action Metamodel
 [[Action Subsystem Document Register]]
