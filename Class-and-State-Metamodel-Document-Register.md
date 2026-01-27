@@ -30,4 +30,4 @@ Informal notes, anything from a photo of a napkin or whiteboard sketch to a neat
 | #   | Title | Author | Creation | Modification | Version | Native |
 | :-: | :---- | :----- | :------- | :----------- | :------ | :----- |
 | 1   | [Asynchronous and Synchronous Creation States](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-1-Asynchronous-and-Synchronous-Creation-States) | Leon Starr | 2022-3-25 | 2022-4-9 | 0.4.0 | Wiki |
-| 2   | [Implicit Attribute Bridge Study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-2-Implicit-attribute-bridge-study) | Leon Starr | 2026-1-27 | 2026-1-27 | 0.1.0 | Omingraffle |
+| 2   | [Implicit attribute bridge study](https://github.com/modelint/shlaer-mellor-metamodel/wiki/tn-2-Implicit-attribute-bridge-study) | Leon Starr | 2026-1-27 | 2026-1-27 | 0.1.0 | Omingraffle |
