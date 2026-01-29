@@ -1,0 +1,13 @@
+### Description
+
+This is an Attribute that participates in a formula to compute the value of a Derived Attribute.
+
+[[images/class-attribute-subsystem/attribute-in-derivation-10.png]]
+
+### Identifiers
+
+1. Source attribute + Source class + Target attribute + Target class + Domain
+
+### Attributes
+
+(no non-referential attributes)

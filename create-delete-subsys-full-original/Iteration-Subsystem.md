@@ -1,0 +1,39 @@
+_mint.sm-meta.action.td.11 / Leon Starr / 2025-12-13 / Version 0.8.2
+
+Iteration should never be used when a set operation will get the job done. In rare cases we may need to iterate a set of Actions. Here we model the iterator action.
+
+Relationship numbering range: R1025-1049
+
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/iteration-action-subsystem/iteration.pdf)
+
+##### Class descriptions
+
++ [[Extender]]
++ [[Iterated Instance Flow]]
++ [[Iterator]]
++ [[Method Extender]] 🖼️ 👀 
++ [[Ordinal Sequencer]]
++ [[Reflexive Sequencer]]
++ [[Selection Sequencer]]
++ [[Sequencer]]
++ [[Sorting Attribute]]
++ [[Type Operation Extender]]
+
+##### Relationship descriptions
+
++ [[R1025]]
++ [[R1026]]
++ [[R1027]]
++ [[R1028]]
++ [[R1029]]
++ [[R1030]]
++ [[R1031]]
++ [[R1032]]
++ [[OR1033]]
++ [[R1034]]
++ [[R1035]]
++ [[R1036]]
++ [[R1037]]
+
+
+
