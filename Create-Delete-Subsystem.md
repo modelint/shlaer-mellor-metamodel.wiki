@@ -1,6 +1,6 @@
 _mint.sm-meta.action.td.9 / Leon Starr / 2026-1-29 / Version 3.0.0_
 
-_The full version of this subsystem has been temporarily archived and replaced with what I have actually populating in the [xuml_populate](https://github.com/modelint/xuml-populate) repository. I gutted the polymorphic creation for the moment (since this is not used in the elevator example anyway) and put the focus on local and delegated creation of single instances. In the process I made many improvements and want to reflect those here. So much of this section is being rewritten now. When I dive back into polymorphic actions, I will bring the rest back. -LS 2026-1-29_
+_The full version of this subsystem has been temporarily archived and replaced with what I have actually populating in the [xuml_populate](https://github.com/modelint/xuml-populate) repository. I gutted the polymorphic creation for the moment (since this is not used in the [elevator example](https://github.com/modelint/elevator/wiki) anyway) and put the focus on local and delegated creation of single instances. In the process I made many improvements and want to reflect those here. So much of this section is being rewritten now. When I dive back into polymorphic actions, I will bring the rest back. -LS 2026-1-29_
 
 Here we model the primitive create and delete actions.
 
