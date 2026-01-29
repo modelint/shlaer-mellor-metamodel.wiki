@@ -1,4 +1,6 @@
-_mint.sm-meta.action.td.9 / Leon Starr / 2022-5-11 / Version 2.1.1_
+_mint.sm-meta.action.td.9 / Leon Starr / 2026-1-29 / Version 3.0.0_
+
+_The full version of this subsystem has been temporarily archived and replaced with what I have actually populating in the xuml_populate repository. I gutted the polymorphic creation for the moment (since this is not used in the elevator example anyway) and put the focus on local and delegated creation of single instances. In the process I made many improvements and want to reflect those here. So much of this section is being rewritten now. When I dive back into polymorphic actions, I will bring the rest back. -LS 2026-1-29_
 
 Here we model the primitive create and delete actions.
 
@@ -6,7 +8,7 @@ The 🖼️ icon next to any link lets you know that it leads to a potentially u
 
 Relationship numbering range: R975-R999
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/create-delete-subsystem/create-delete-cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/create-delete-subsystem/create-delete.pdf)
 
 ##### Class descriptions
 + [[Attribute Initialization]]
