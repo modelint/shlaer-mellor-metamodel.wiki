@@ -20,8 +20,6 @@ Relationship numbering range: R975-R999
 + [[Instance Initialization]]
 + [[Local Create Action]]
 + [[Reference Initialization]]
-+ [[Reference Value Input]]
-
 
 ##### Relationship descriptions
 + [[R975]]
