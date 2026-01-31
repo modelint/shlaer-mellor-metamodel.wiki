@@ -1,4 +1,4 @@
-A _reference action_ is invoked whenever an instance of a Class with one or more referential attributes is created. This Action takes as input a Relationship name (R1, R2, etc) and one or more sets of instances to be referenced by the newly created instance. It then determines the correct initial value for each referential attribute tagged with the Relationship name.
+A _reference action_ is invoked whenever an instance of a [[Class]] with one or more [[Attribute Reference]]s (referential attributes) is created. This Action takes as input a [[Relationship]] name (R1, R2, etc) and one or more sets of instances to be referenced by the newly created instance. It then determines the correct initial value for each referential attribute tagged with the Relationship name.
 
 ### Identifiers
 1. Action + Activity + Domain
