@@ -8,7 +8,7 @@ The 🖼️ icon next to any link lets you know that it leads to a potentially u
 
 Relationship numbering range: R775-799
 
-#### [Class Diagram]()
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/action-language-metamodel/reference-action-subsystem/ref-action.pdf)
 
 ##### Class descriptions
 + [[From Ref Instance]]
