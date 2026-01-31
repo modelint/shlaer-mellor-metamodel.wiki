@@ -11,7 +11,30 @@ Relationship numbering range: R
 #### [Class Diagram]()
 
 ##### Class descriptions
++ [[From Ref Instance]]
++ [[New Associative Reference Action]]
++ [[New Reference Action]]
++ [[New Simple Reference Action]]
++ [[P Ref Instance]]
++ [[Reference Action]]
++ [[Referenced Instance]]
++ [[T Ref Instance]]
++ [[Target Ref Instance]]
++ [[To Ref Instance]]
++ [[Update Reference Action]]
 
 
 ##### Relationship descriptions
++ [[R781]]
++ [[R782]]
++ [[R783]]
++ [[R784]]
++ [[R785]]
++ [[R786]]
++ [[R787]]
++ [[R788]]
++ [[R789]]
++ [[R790]]
++ [[R791]]
++ [[R792]]
 
