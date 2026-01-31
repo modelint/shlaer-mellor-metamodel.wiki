@@ -6,7 +6,7 @@ Here we model the primitive create and delete actions.
 
 The 🖼️ icon next to any link lets you know that it leads to a potentially useful illustration.
 
-Relationship numbering range: R
+Relationship numbering range: R775-799
 
 #### [Class Diagram]()
 
