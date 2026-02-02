@@ -1,4 +1,4 @@
-
+This instance holds a simple reference that will be updated.
 
 
 ### Identifiers
