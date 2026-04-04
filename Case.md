@@ -1,6 +1,6 @@
 A Case is a [[Control Flow]] that conveys the resulting matching value selected by a Switch Action.
 
-For example, a [[Switch Action]] choosing an up/down direction would select either an `up` or `down` [[Maching Value]].
+For example, a [[Switch Action]] choosing an up/down direction would select either an `up` or `down` [[Match Value]].
 
 Any downstream [[Action]] receiving the Case as an input is then conditionally enabled.
 
