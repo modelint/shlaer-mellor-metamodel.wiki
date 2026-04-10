@@ -4,7 +4,7 @@ There are two signatures specified during asynchronous creation, so be careful n
 
     Execute(time: tstamp) -> *Transfer(priority: highest) &R53 cabin in shaft, destination aslev
 
-The first signature in parentheses, left to right, is a State Signature associated with the `Execute` event. It provides whatever data the transition out of the [[Initial Pseudo State]] into the initial [[Reasl State]] requires.  The second is the Creation Signature supplying attribute initialization values. Those initialiaiton values are fed into the system generated [[Delegated Creation Activity]].
+The first signature in parentheses, left to right, is a State Signature associated with the `Execute` event. It provides whatever data the transition out of the [[Initial Pseudo State]] into the initial [[Real State]] requires.  The second is the Creation Signature supplying attribute initialization values. Those initialiaiton values are fed into the system generated [[Delegated Creation Activity]].
 
 In the actual [Elevator Case Study](https://github.com/modelint/elevator/wiki) example, the Scrall looks like this:
 
