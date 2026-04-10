@@ -9,6 +9,7 @@ Relationship numbering range: R824-R849
 ##### Class descriptions
 + [[Activity]]
 + [[Activity Input]]
++ [[Creation Signature]]
 + [[Delegated Creation Activity]]
 + [[External Signature]]
 + [[Initialization Source]] 🖼️ 👀 
