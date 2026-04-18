@@ -2,7 +2,7 @@ Consider the following expression written in Scrall:
 
     calling up, calling down = ^call dir == _up
 
-The booelan predicate on the right of the assignment operator is evaluated and, if it evaluates to true, assignes (true, false) to the left hand side. Otherwise, (false, true). Downstream logic is now simplified so that we can do soemthing like:
+The boolean predicate on the right of the assignment operator is evaluated and, if it evaluates to true, assignes (true, false) to the left hand side. Otherwise, (false, true). Downstream logic is now simplified so that we can do soemthing like:
 
     cabin low and calling up?
         // actions
