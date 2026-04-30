@@ -21,7 +21,7 @@ Consequently, we need only this one small and simple subsystem to express the dy
 
 Subsystem range: 2000-2099
 
-#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/execution/execution-subsystem/execution_cd.pdf)
+#### [Class Diagram](https://github.com/modelint/shlaer-mellor-metamodel/blob/main/execution/execution-subsystem/execution.pdf)
 
 #### State machine diagrams
 
