@@ -1,4 +1,4 @@
-_mint.sm-meta.execution.td.1 / Leon Starr / Version 0.2.0 / 2025-3-28_
+_mint.sm-meta.execution.td.1 / Leon Starr / Version 0.8.0 / 2026-4-30_
 
 The vast bulk of the Shlaer-Mellor Metamodel subsystems are concerned with specifying modeling language semantics. The models in these subsystems define the building blocks and the rules for combining assembling these blocks to define the logic and dynamics of a user's software system.
 
