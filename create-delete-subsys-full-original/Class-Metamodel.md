@@ -1,1 +1,0 @@
-These are the subsystems of the class model metamodel

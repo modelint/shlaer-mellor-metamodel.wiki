@@ -1,1 +1,0 @@
-To satisfy an Extend Action expression, any number of Scalar 
