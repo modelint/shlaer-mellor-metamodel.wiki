@@ -31,7 +31,7 @@ With synchronous creation (non-self creation), the create accessor is invoked wi
 
 As defined in OOA96 and MB, asynchronous creation (self creation) requires a _creation event_ and a _creation state_. According to OOA96, The creation event 'causes' execution of a creation state's activity. Also, according to OOA96, the activity of a creation state must contain one or more actions that collectively apply the create accessor. OOA96 provides no such example, but MB features an example of a creation event/state combination as excerpted below:
 
-[[images/state-tn1/5-mb-creation-state.png]]
+[[images/state-tn1/5-mb-creation-state]]
 
 In the above example we see a number of actions initializing the values of the newly created instance's attributes. This includes the initialization of any referential attributes and, hence, required references from the newly created instance. Taken together, these actions constitute a complete create accessor as defined in OOA96. Well, except for the actual instance creation which is implied by the creation state itself.
 
